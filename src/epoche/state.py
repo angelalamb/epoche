@@ -54,6 +54,7 @@ class ComplaintState(TypedDict):
 
     # Assessment
     device_profile: dict | None  # DEV-xxx profile, loaded once a model_number is known
+    definition_docs: list[str]  # KB doc ids retrieved once for extract_elements (criteria/defs)
     elements: dict[ElementName, ElementAssessment]  # current status of all five elements
     retrieved_docs: list[str]  # KB doc ids the decision node actually cited
 
@@ -63,7 +64,8 @@ class ComplaintState(TypedDict):
 
     # Decision
     decision: Decision | None
-    rationale: str | None  # why, citing retrieved_docs
+    rationale: str | None  # why, in prose
+    governing_section: str | None  # the SOP section the decision follows from (SOP-007 Sec 2.3)
     clock: Clock | None  # which filing deadline applies, if reportable
     due_date: str | None  # ISO date computed from received_date + clock
     narrative: str | None  # drafted MDR narrative, if reportable

@@ -1,14 +1,13 @@
 """extract_elements node: LLM assessment of the six SOP-001 determination criteria.
 
-Runs before retrieve_procedure in the graph (BUILD_PLAN.md Sec 5), so this node
-retrieves for itself: a similarity search against the same KB index, scoped to
-the governing procedure and definitions, rather than the case-specific
-retrieval retrieve_procedure performs later for the decide node's citation.
+Reads the KB text the retrieve_definitions node already fetched (definition_docs)
+rather than retrieving for itself -- retrieval is a separate, visible graph node
+so the diagram matches the code (BUILD_PLAN.md Sec 5).
 
 The system prompt names criteria A-F as identifiers only and does not restate
 what any of them mean -- that content lives in SOP-001/SOP-002 and is supplied
-per call via retrieval. A prompt that embeds the procedure would make the KB
-decorative.
+per call via the retrieved text. A prompt that embeds the procedure would make
+the KB decorative.
 """
 
 import logging
@@ -17,7 +16,7 @@ from langchain_anthropic import ChatAnthropic
 from pydantic import BaseModel, Field
 
 from epoche.config import MODEL_NAME
-from epoche.kb.ingest import get_store
+from epoche.kb.ingest import fetch_kb_texts
 from epoche.state import ComplaintState, ElementAssessment, ElementName
 
 logger = logging.getLogger(__name__)
@@ -29,17 +28,6 @@ _ELEMENT_NAMES: tuple[ElementName, ...] = (
     "recurrence_severity",
     "remedial_action_required",
 )
-
-# Fixed, not case-specific: this node always needs the same governing documents
-# (the determination sequence and its definitions), unlike retrieve_procedure's
-# per-case query. k is set above the default RETRIEVAL_TOP_K to make it more
-# likely both SOP-001 and SOP-002 land in the result set.
-_PROCEDURE_QUERY = (
-    "reportability determination criteria A through F: death, serious injury, "
-    "causation, malfunction, recurrence prong, remedial action -- status "
-    "established, excluded, or unresolved"
-)
-_PROCEDURE_RETRIEVAL_K = 4
 
 _SYSTEM_PROMPT = """You are a post-market surveillance analyst assessing a \
 complaint against the reportability criteria A through F, using ONLY the \
@@ -73,11 +61,6 @@ class _ElementsOut(BaseModel):
     assessments: list[_ElementAssessmentOut]
 
 
-def _retrieve_procedure_text() -> str:
-    results = get_store().similarity_search(_PROCEDURE_QUERY, k=_PROCEDURE_RETRIEVAL_K)
-    return "\n\n---\n\n".join(f"[{doc.metadata['doc_id']}]\n{doc.page_content}" for doc in results)
-
-
 def _format_investigation_step(step: dict) -> str:
     return (
         f"- iter {step['iteration']} ({step['gap']}): "
@@ -100,7 +83,7 @@ def extract_elements(state: ComplaintState) -> dict:
     """Assess all five state elements against the retrieved governing procedure."""
     logger.debug("extract_elements enter complaint_id=%s", state.get("complaint_id"))
 
-    procedure_text = _retrieve_procedure_text()
+    procedure_text = fetch_kb_texts(state["definition_docs"])
     llm = ChatAnthropic(model=MODEL_NAME, temperature=0).with_structured_output(_ElementsOut)
     result = llm.invoke(
         [

@@ -46,6 +46,15 @@ def get_store() -> Chroma:
     return _store
 
 
+def fetch_kb_texts(doc_ids: list[str]) -> str:
+    """Fetch full text for known doc ids. Shared by every node that cites specific KB docs."""
+    if not doc_ids:
+        return "(no documents retrieved)"
+    fetched = get_store().get(ids=doc_ids)
+    pairs = zip(fetched["ids"], fetched["documents"], strict=True)
+    return "\n\n---\n\n".join(f"[{doc_id}]\n{text}" for doc_id, text in pairs)
+
+
 def build_index() -> Chroma:
     """Embed and persist all KB documents as document-level chunks."""
     ensure_data_dirs()

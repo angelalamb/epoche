@@ -12,7 +12,7 @@ from langchain_anthropic import ChatAnthropic
 from pydantic import BaseModel, Field
 
 from epoche.config import MODEL_NAME
-from epoche.kb.ingest import get_store
+from epoche.kb.ingest import fetch_kb_texts
 from epoche.state import ComplaintState, Decision
 
 logger = logging.getLogger(__name__)
@@ -26,28 +26,20 @@ Apply the retrieved determination sequence to the element assessments provided \
 and decide exactly one of: reportable, not_reportable, escalate.
 
 Cite the specific governing section of the retrieved procedure your decision \
-follows from."""
+follows from -- e.g. "SOP-001 Sec 5" -- separately from your rationale."""
 
 
 class _DecisionOut(BaseModel):
     decision: str = Field(description="one of: reportable, not_reportable, escalate")
     rationale: str
-    kb_citation: str
-
-
-def _fetch_kb_texts(doc_ids: list[str]) -> str:
-    if not doc_ids:
-        return "(no documents retrieved)"
-    fetched = get_store().get(ids=doc_ids)
-    pairs = zip(fetched["ids"], fetched["documents"], strict=True)
-    return "\n\n---\n\n".join(f"[{doc_id}]\n{text}" for doc_id, text in pairs)
+    governing_section: str = Field(description='e.g. "SOP-001 Sec 5"')
 
 
 def decide(state: ComplaintState) -> dict:
     """Produce the reportable/not_reportable/escalate decision with a KB-cited rationale."""
     logger.debug("decide enter complaint_id=%s", state.get("complaint_id"))
 
-    kb_text = _fetch_kb_texts(state["retrieved_docs"])
+    kb_text = fetch_kb_texts(state["retrieved_docs"])
     elements_summary = "\n".join(
         f"- {name}: {a['status']} -- {a['evidence']}" for name, a in state["elements"].items()
     )
@@ -59,6 +51,9 @@ def decide(state: ComplaintState) -> dict:
     result = llm.invoke([("system", _SYSTEM_PROMPT), ("human", human_prompt)])
 
     decision: Decision = result.decision  # type: ignore[assignment]
-    rationale = f"{result.rationale} (per {result.kb_citation})"
     logger.info("decide complaint_id=%s decision=%s", state.get("complaint_id"), decision)
-    return {"decision": decision, "rationale": rationale}
+    return {
+        "decision": decision,
+        "rationale": result.rationale,
+        "governing_section": result.governing_section,
+    }

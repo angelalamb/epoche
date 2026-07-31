@@ -22,6 +22,7 @@ from epoche.nodes.investigate import investigate
 from epoche.nodes.record import record
 from epoche.nodes.redaction import redact_pii
 from epoche.nodes.retrieval import retrieve_procedure
+from epoche.nodes.retrieve_definitions import retrieve_definitions
 from epoche.state import ComplaintState
 
 logger = logging.getLogger(__name__)
@@ -52,6 +53,7 @@ def build_graph(checkpointer: BaseCheckpointSaver | None = None) -> CompiledStat
 
     builder.add_node("intake", intake)
     builder.add_node("redact_pii", redact_pii)
+    builder.add_node("retrieve_definitions", retrieve_definitions)
     builder.add_node("extract_elements", extract_elements)
     builder.add_node("investigate", investigate)
     builder.add_node("retrieve_procedure", retrieve_procedure)
@@ -63,7 +65,8 @@ def build_graph(checkpointer: BaseCheckpointSaver | None = None) -> CompiledStat
 
     builder.add_edge(START, "intake")
     builder.add_edge("intake", "redact_pii")
-    builder.add_edge("redact_pii", "extract_elements")
+    builder.add_edge("redact_pii", "retrieve_definitions")
+    builder.add_edge("retrieve_definitions", "extract_elements")
     builder.add_conditional_edges(
         "extract_elements",
         _route_after_sufficiency_check,
