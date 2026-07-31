@@ -1,0 +1,99 @@
+{
+  "Pumping Stopped": {
+    "reports": 337813,
+    "counts": {
+      "Malfunction": 319734,
+      "Injury": 18078,
+      "Death": 1
+    },
+    "injury_share": 0.0535,
+    "death_share": 3e-06
+  },
+  "Charging Problem": {
+    "reports": 93501,
+    "counts": {
+      "Malfunction": 91661,
+      "Injury": 1840
+    },
+    "injury_share": 0.0197,
+    "death_share": 0.0
+  },
+  "Incorrect Measurement": {
+    "reports": 85965,
+    "counts": {
+      "Malfunction": 83416,
+      "Injury": 2548,
+      "Death": 1
+    },
+    "injury_share": 0.0296,
+    "death_share": 1.2e-05
+  },
+  "Obstruction of Flow": {
+    "reports": 77705,
+    "counts": {
+      "Malfunction": 64823,
+      "Injury": 12880,
+      "Death": 2
+    },
+    "injury_share": 0.1658,
+    "death_share": 2.6e-05
+  },
+  "Unintended Movement": {
+    "reports": 75371,
+    "counts": {
+      "Malfunction": 74497,
+      "Injury": 873,
+      "Death": 1
+    },
+    "injury_share": 0.0116,
+    "death_share": 1.3e-05
+  },
+  "Loss of or Failure to Bond": {
+    "reports": 68760,
+    "counts": {
+      "Malfunction": 68038,
+      "Injury": 722
+    },
+    "injury_share": 0.0105,
+    "death_share": 0.0
+  },
+  "Battery Problem": {
+    "reports": 67443,
+    "counts": {
+      "Malfunction": 64583,
+      "Injury": 2860
+    },
+    "injury_share": 0.0424,
+    "death_share": 0.0
+  },
+  "Communication or Transmission Problem": {
+    "reports": 57781,
+    "counts": {
+      "Malfunction": 56195,
+      "Injury": 1580,
+      "Death": 5,
+      "": 1
+    },
+    "injury_share": 0.0273,
+    "death_share": 8.7e-05
+  },
+  "Adverse Event Without Identified Device or Use Problem": {
+    "reports": 56713,
+    "counts": {
+      "Injury": 56020,
+      "Malfunction": 538,
+      "Death": 155
+    },
+    "injury_share": 0.9878,
+    "death_share": 0.002733
+  },
+  "Failure to Sense": {
+    "reports": 42257,
+    "counts": {
+      "Malfunction": 41491,
+      "Injury": 766
+    },
+    "injury_share": 0.0181,
+    "death_share": 0.0
+  }
+}

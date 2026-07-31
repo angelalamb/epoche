@@ -1,0 +1,23 @@
+{
+  "KM-100": {
+    "model_number": "KM-100",
+    "device_name": "KM-100 Ambulatory Insulin Pump",
+    "product_code": "QFG",
+    "kb_doc_id": "DEV-001",
+    "failure_modes": []
+  },
+  "KM-200": {
+    "model_number": "KM-200",
+    "device_name": "KM-200 Large Volume Pump",
+    "product_code": "QFG",
+    "kb_doc_id": "DEV-002",
+    "failure_modes": []
+  },
+  "KM-50": {
+    "model_number": "KM-50",
+    "device_name": "KM-50 Syringe Pump",
+    "product_code": "QFG",
+    "kb_doc_id": "DEV-003",
+    "failure_modes": []
+  }
+}

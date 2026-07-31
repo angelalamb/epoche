@@ -1,0 +1,59 @@
+"""Builds the Chroma index over the KB: one chunk per document, no splitter.
+
+Whole-SOP retrieval is the correct design for short, self-contained procedural
+documents (BUILD_PLAN.md Sec 11 fallback ladder, rung 1) -- chunking would
+split a procedure mid-clause and destroy the thing being retrieved.
+
+Run via: uv run python -m epoche.kb.ingest
+"""
+
+import logging
+
+from langchain_chroma import Chroma
+from langchain_community.embeddings import FastEmbedEmbeddings
+from langchain_core.documents import Document
+
+from epoche.config import CHROMA_DIR, KB_DIR, configure_logging, ensure_data_dirs
+
+logger = logging.getLogger(__name__)
+
+COLLECTION_NAME = "epoche_kb"
+EMBEDDING_MODEL = "BAAI/bge-base-en-v1.5"
+
+
+def _load_kb_documents() -> list[Document]:
+    """One Document per KB markdown file; doc_id is the filename stem (e.g. SOP-001)."""
+    docs = []
+    for path in sorted(KB_DIR.glob("*.md")):
+        doc_id = path.stem.split("_", 1)[0]
+        metadata = {"doc_id": doc_id, "source": path.name}
+        docs.append(Document(page_content=path.read_text(), metadata=metadata))
+    return docs
+
+
+def build_index() -> Chroma:
+    """Embed and persist all KB documents as document-level chunks."""
+    ensure_data_dirs()
+    documents = _load_kb_documents()
+    if not documents:
+        logger.warning("no KB documents found in %s", KB_DIR)
+
+    embeddings = FastEmbedEmbeddings(model_name=EMBEDDING_MODEL)
+    store = Chroma(
+        collection_name=COLLECTION_NAME,
+        embedding_function=embeddings,
+        persist_directory=str(CHROMA_DIR),
+    )
+    existing_ids = store.get()["ids"]
+    if existing_ids:
+        store.delete(ids=existing_ids)
+
+    ids = [doc.metadata["doc_id"] for doc in documents]
+    store.add_documents(documents, ids=ids)
+    logger.info("indexed %d KB documents into %s", len(documents), CHROMA_DIR)
+    return store
+
+
+if __name__ == "__main__":
+    configure_logging()
+    build_index()

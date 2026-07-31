@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Env / secrets
+.env
+
+# Runtime data (checkpointer DB, register DB, vector index)
+data/chroma/
+data/checkpoints.sqlite
+data/register.sqlite
+data/devices.sqlite
+
+# openFDA response cache — keep the cache itself, ignore nothing here;
+# cache lives under data/openfda_cache/ and IS committed (eval must run offline)
+
+# OS
+.DS_Store
+
+# Local tool config
+.claude/

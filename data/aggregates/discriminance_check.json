@@ -1,0 +1,43 @@
+{
+  "baseline_unfiltered": {
+    "counts": {
+      "Malfunction": 1087457,
+      "Injury": 133515,
+      "Death": 283,
+      "Other": 7,
+      "": 3
+    },
+    "total": 1221265,
+    "injury_share": 0.1093,
+    "death_share": 0.000232
+  },
+  "occlusion": {
+    "counts": {
+      "Malfunction": 130808,
+      "Injury": 18704,
+      "Death": 11
+    },
+    "total": 149523,
+    "injury_share": 0.1251,
+    "death_share": 7.4e-05
+  },
+  "free_flow": {
+    "counts": {
+      "Malfunction": 779,
+      "Injury": 76
+    },
+    "total": 855,
+    "injury_share": 0.0889,
+    "death_share": 0.0
+  },
+  "battery": {
+    "counts": {
+      "Malfunction": 149617,
+      "Injury": 8575,
+      "Death": 9
+    },
+    "total": 158201,
+    "injury_share": 0.0542,
+    "death_share": 5.7e-05
+  }
+}

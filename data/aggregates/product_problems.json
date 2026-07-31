@@ -1,0 +1,410 @@
+{
+  "meta": {
+    "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
+    "terms": "https://open.fda.gov/terms/",
+    "license": "https://open.fda.gov/license/",
+    "last_updated": "2026-07-21"
+  },
+  "results": [
+    {
+      "term": "Pumping Stopped",
+      "count": 337813
+    },
+    {
+      "term": "Charging Problem",
+      "count": 93501
+    },
+    {
+      "term": "Incorrect Measurement",
+      "count": 85965
+    },
+    {
+      "term": "Obstruction of Flow",
+      "count": 77705
+    },
+    {
+      "term": "Unintended Movement",
+      "count": 75371
+    },
+    {
+      "term": "Loss of or Failure to Bond",
+      "count": 68760
+    },
+    {
+      "term": "Battery Problem",
+      "count": 67443
+    },
+    {
+      "term": "Communication or Transmission Problem",
+      "count": 57781
+    },
+    {
+      "term": "Adverse Event Without Identified Device or Use Problem",
+      "count": 56713
+    },
+    {
+      "term": "Failure to Sense",
+      "count": 42257
+    },
+    {
+      "term": "Insufficient Device Problem Information",
+      "count": 36847
+    },
+    {
+      "term": "Mechanical Problem",
+      "count": 34402
+    },
+    {
+      "term": "Material Twisted/Bent",
+      "count": 31993
+    },
+    {
+      "term": "Filling Problem",
+      "count": 31774
+    },
+    {
+      "term": "False Alarm",
+      "count": 29889
+    },
+    {
+      "term": "Crack",
+      "count": 25391
+    },
+    {
+      "term": "Failure to Charge",
+      "count": 21394
+    },
+    {
+      "term": "Device Sensing Problem",
+      "count": 20643
+    },
+    {
+      "term": "Poor Quality Image",
+      "count": 20026
+    },
+    {
+      "term": "Fluid/Blood Leak",
+      "count": 17569
+    },
+    {
+      "term": "Date/Time-Related Software Problem",
+      "count": 16067
+    },
+    {
+      "term": "Failure to Fire",
+      "count": 15629
+    },
+    {
+      "term": "Key or Button Unresponsive/not Working",
+      "count": 14710
+    },
+    {
+      "term": "Difficult to Insert",
+      "count": 13497
+    },
+    {
+      "term": "Detachment of Device or Device Component",
+      "count": 12627
+    },
+    {
+      "term": "Break",
+      "count": 12230
+    },
+    {
+      "term": "Inappropriate or Unexpected Reset",
+      "count": 11151
+    },
+    {
+      "term": "Improper or Incorrect Procedure or Method",
+      "count": 9782
+    },
+    {
+      "term": "Data Problem",
+      "count": 9055
+    },
+    {
+      "term": "Leak/Splash",
+      "count": 8864
+    },
+    {
+      "term": "Loose or Intermittent Connection",
+      "count": 8782
+    },
+    {
+      "term": "Premature Discharge of Battery",
+      "count": 8755
+    },
+    {
+      "term": "Physical Resistance/Sticking",
+      "count": 8229
+    },
+    {
+      "term": "Use of Device Problem",
+      "count": 7367
+    },
+    {
+      "term": "Fracture",
+      "count": 7205
+    },
+    {
+      "term": "Activation, Positioning or Separation Problem",
+      "count": 6959
+    },
+    {
+      "term": "Fitting Problem",
+      "count": 6432
+    },
+    {
+      "term": "Premature Activation",
+      "count": 6158
+    },
+    {
+      "term": "Partial Blockage",
+      "count": 5850
+    },
+    {
+      "term": "Intermittent Communication Failure",
+      "count": 5184
+    },
+    {
+      "term": "Display or Visual Feedback Problem",
+      "count": 4338
+    },
+    {
+      "term": "Failure to Power Up",
+      "count": 4028
+    },
+    {
+      "term": "Overheating of Device",
+      "count": 3642
+    },
+    {
+      "term": "Retraction Problem",
+      "count": 2063
+    },
+    {
+      "term": "Priming Problem",
+      "count": 2055
+    },
+    {
+      "term": "Device Displays Incorrect Message",
+      "count": 1801
+    },
+    {
+      "term": "Improper Flow or Infusion",
+      "count": 1768
+    },
+    {
+      "term": "Failure to Infuse",
+      "count": 1637
+    },
+    {
+      "term": "Unexpected Shutdown",
+      "count": 1547
+    },
+    {
+      "term": "Air/Gas in Device",
+      "count": 1538
+    },
+    {
+      "term": "Excess Flow or Over-Infusion",
+      "count": 1509
+    },
+    {
+      "term": "Insufficient Flow or Under Infusion",
+      "count": 1421
+    },
+    {
+      "term": "Device Alarm System",
+      "count": 1339
+    },
+    {
+      "term": "Difficult or Delayed Activation",
+      "count": 1316
+    },
+    {
+      "term": "No Display/Image",
+      "count": 1175
+    },
+    {
+      "term": "Use of Incorrect Control/Treatment Settings",
+      "count": 1032
+    },
+    {
+      "term": "Image Display Error/Artifact",
+      "count": 899
+    },
+    {
+      "term": "Material Split, Cut or Torn",
+      "count": 880
+    },
+    {
+      "term": "Mechanical Jam",
+      "count": 839
+    },
+    {
+      "term": "Temperature Problem",
+      "count": 774
+    },
+    {
+      "term": "Wireless Communication Problem",
+      "count": 764
+    },
+    {
+      "term": "Imprecision",
+      "count": 729
+    },
+    {
+      "term": "No Audible Alarm",
+      "count": 695
+    },
+    {
+      "term": "Material Separation",
+      "count": 661
+    },
+    {
+      "term": "Thermal Decomposition of Device",
+      "count": 605
+    },
+    {
+      "term": "Complete Blockage",
+      "count": 573
+    },
+    {
+      "term": "Low Audible Alarm",
+      "count": 521
+    },
+    {
+      "term": "Audible Prompt/Feedback Problem",
+      "count": 515
+    },
+    {
+      "term": "Patient Device Interaction Problem",
+      "count": 507
+    },
+    {
+      "term": "Visual Prompts will not Clear",
+      "count": 463
+    },
+    {
+      "term": "Melted",
+      "count": 451
+    },
+    {
+      "term": "Scratched Material",
+      "count": 451
+    },
+    {
+      "term": "Material Frayed",
+      "count": 445
+    },
+    {
+      "term": "Power Problem",
+      "count": 404
+    },
+    {
+      "term": "Device Dislodged or Dislocated",
+      "count": 400
+    },
+    {
+      "term": "Application Program Freezes or Fails to Launch",
+      "count": 372
+    },
+    {
+      "term": "Circuit Failure",
+      "count": 350
+    },
+    {
+      "term": "Display Difficult to Read",
+      "count": 350
+    },
+    {
+      "term": "Unintended System Motion",
+      "count": 338
+    },
+    {
+      "term": "Failure to Disconnect",
+      "count": 333
+    },
+    {
+      "term": "Appropriate Device Problem Term/Code Not Available",
+      "count": 301
+    },
+    {
+      "term": "Unexpected Therapeutic Results",
+      "count": 268
+    },
+    {
+      "term": "Material Integrity Problem",
+      "count": 263
+    },
+    {
+      "term": "Erratic or Intermittent Display",
+      "count": 261
+    },
+    {
+      "term": "Failure to Auto Stop",
+      "count": 232
+    },
+    {
+      "term": "Computer Software Problem",
+      "count": 215
+    },
+    {
+      "term": "Incorrect, Inadequate or Imprecise Result or Readings",
+      "count": 210
+    },
+    {
+      "term": "Off-Label Use",
+      "count": 188
+    },
+    {
+      "term": "Moisture or Humidity Problem",
+      "count": 175
+    },
+    {
+      "term": "Application Program Problem: Dose Calculation Error",
+      "count": 174
+    },
+    {
+      "term": "Failure to Deliver",
+      "count": 165
+    },
+    {
+      "term": "Failure to Read Input Signal",
+      "count": 162
+    },
+    {
+      "term": "Smoking",
+      "count": 160
+    },
+    {
+      "term": "Moisture Damage",
+      "count": 151
+    },
+    {
+      "term": "Tactile Prompts/Feedback",
+      "count": 143
+    },
+    {
+      "term": "Device Emits Odor",
+      "count": 118
+    },
+    {
+      "term": "Inaccurate Delivery",
+      "count": 107
+    },
+    {
+      "term": "Infusion or Flow Problem",
+      "count": 104
+    },
+    {
+      "term": "Sparking",
+      "count": 103
+    },
+    {
+      "term": "Problem with Software Installation",
+      "count": 101
+    }
+  ]
+}
