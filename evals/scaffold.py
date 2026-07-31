@@ -124,7 +124,7 @@ def scaffold(report_number: str, seed: int, cache_dir: Path) -> int:
     if record is None:
         logger.error("Report %s not found in %s/maude_*.json", report_number, cache_dir)
         return 1
-    sys.stdout.write(json.dumps(build_skeleton(record, seed), indent=2) + "\n")
+    sys.stdout.write(json.dumps(build_skeleton(record, seed), indent=2, ensure_ascii=False) + "\n")
     logger.info("Scaffolded %s — strip _-prefixed fields before saving", report_number)
     return 0
 
