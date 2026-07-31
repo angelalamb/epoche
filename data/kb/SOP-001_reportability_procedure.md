@@ -4,16 +4,17 @@
 |---|---|
 | **Document** | SOP-001 |
 | **Owner** | Post-Market Surveillance |
-| **Revision** | 4 |
+| **Revision** | 5 |
 | **Effective** | 2026-01-15 |
 | **Review cycle** | Annual |
 | **Approved by** | Complaint Review Board |
-| **Supersedes** | Rev 3 (2024-11-02) |
+| **Supersedes** | Rev 4 (2026-01-15) |
 
 ### Revision history
 
 | Rev | Date | Change | Approved |
 |---|---|---|---|
+| 5 | 2026-01-15 | §4.2 non-qualifying list extended to cover patient reversion to a labelled alternative therapy route. | CRB |
 | 4 | 2026-01-15 | §7 restructured to separate clock from severity; remedial action added as a distinct assessed criterion (F). §4.5.1 bands revalidated against current distribution. | CRB |
 | 3 | 2024-11-02 | §4.2(c) clarified as necessity judgment following internal audit finding. | CRB |
 | 2 | 2023-06-20 | Investigation attempt limit introduced (§6). | CRB |
@@ -150,6 +151,8 @@ The following do **not** by themselves satisfy (c):
 - Evaluation resulting in a determination that no treatment was required
 - Patient-initiated presentation absent a clinical finding
 - Routine device replacement or reprogramming
+- Patient reversion to an alternative therapy route available under the
+  device labelling
 
 Where the record establishes that a patient sought care but does not establish
 whether intervention was clinically necessary, criterion B is **UNRESOLVED**.
