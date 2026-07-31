@@ -1,7 +1,9 @@
 """Stubbed device profile lookup, backed by data/devices.json.
 
-Feeds the recurrence prong (SOP-001 Sec 2.5): documented failure modes and their
-severity classification for a given Kettleborough model number.
+Feeds the recurrence prong (SOP-001 Sec 4.5): documented failure modes and their
+severity classification for a given Kettleborough model number. Mirrors the
+DEV-00x KB profiles the agent retrieves, including narrative synonyms, so the
+live tool and the retrieved document never disagree about the same failure mode.
 """
 
 import json
@@ -18,10 +20,11 @@ logger = logging.getLogger(__name__)
 class FailureMode(TypedDict):
     """One documented failure mode row from a DEV-xxx profile."""
 
-    name: str
+    name: str  # FDA product_problems.exact coded term, e.g. "Obstruction of Flow"
+    synonyms: list[str]  # narrative language reporters use for this coded term
     reports: int
     injury_share: float  # fraction of reports coded event_type=Injury, from openFDA
-    # per SOP-001 Sec 2.5 bands, e.g. "likely" / "unresolved" / "not likely"
+    # per SOP-001 Sec 4.5.1: "Likely" / "Indeterminate" / "Not likely"
     severity_classification: str
 
 
@@ -51,7 +54,7 @@ def lookup_device(model_number: str) -> DeviceProfile:
     """Look up a Kettleborough device's documented failure modes and severity profile.
 
     Use this to resolve the recurrence-severity element: it returns the
-    per-failure-mode injury share and SOP-001 Sec 2.5 severity classification.
+    per-failure-mode injury share and SOP-001 Sec 4.5.1 severity classification.
     """
     devices = _load_all()
     profile = devices.get(model_number)

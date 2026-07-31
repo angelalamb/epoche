@@ -1,9 +1,14 @@
-"""extract_elements node: LLM assessment of the four SOP-001 determination elements.
+"""extract_elements node: LLM assessment of the six SOP-001 determination criteria.
 
-PLACEHOLDER PROMPT: cites the general 21 CFR 803.50 elements, not SOP-001/002
-text, since those are not yet authored (BUILD_PLAN.md Sec 12 -- the decision
-node's real prompt is gated on SOP-001 landing; this node is the same gate).
-Rewire the system prompt to cite SOP-001/SOP-002 verbatim once they exist.
+Runs before retrieve_procedure in the graph (BUILD_PLAN.md Sec 5), so this node
+retrieves for itself: a similarity search against the same KB index, scoped to
+the governing procedure and definitions, rather than the case-specific
+retrieval retrieve_procedure performs later for the decide node's citation.
+
+The system prompt names criteria A-F as identifiers only and does not restate
+what any of them mean -- that content lives in SOP-001/SOP-002 and is supplied
+per call via retrieval. A prompt that embeds the procedure would make the KB
+decorative.
 """
 
 import logging
@@ -12,6 +17,7 @@ from langchain_anthropic import ChatAnthropic
 from pydantic import BaseModel, Field
 
 from epoche.config import MODEL_NAME
+from epoche.kb.ingest import get_store
 from epoche.state import ComplaintState, ElementAssessment, ElementName
 
 logger = logging.getLogger(__name__)
@@ -24,28 +30,37 @@ _ELEMENT_NAMES: tuple[ElementName, ...] = (
     "remedial_action_required",
 )
 
-_SYSTEM_PROMPT = """You are a post-market surveillance analyst at a medical device \
-manufacturer, assessing an incoming complaint against two things: 21 CFR 803.50's \
-reportability elements (death_or_serious_injury, malfunction, causation, \
-recurrence_severity), and one additional 803.53 element that determines the filing \
-clock rather than reportability itself: remedial_action_required -- does this event \
-indicate a need for remedial action beyond filing (field correction, recall, \
-customer notification)?
+# Fixed, not case-specific: this node always needs the same governing documents
+# (the determination sequence and its definitions), unlike retrieve_procedure's
+# per-case query. k is set above the default RETRIEVAL_TOP_K to make it more
+# likely both SOP-001 and SOP-002 land in the result set.
+_PROCEDURE_QUERY = (
+    "reportability determination criteria A through F: death, serious injury, "
+    "causation, malfunction, recurrence prong, remedial action -- status "
+    "established, excluded, or unresolved"
+)
+_PROCEDURE_RETRIEVAL_K = 4
 
-For each of the five elements, decide status as one of:
-- "established": the record clearly supports this element
-- "excluded": the record clearly rules this element out
-- "unresolved": the record does not say enough either way -- do NOT infer or guess
+_SYSTEM_PROMPT = """You are a post-market surveillance analyst assessing a \
+complaint against the reportability criteria A through F, using ONLY the \
+retrieved procedure excerpts below as the governing definitions and rules. Do \
+not use outside knowledge of medical device regulation beyond what is retrieved.
 
-Serious injury requires life-threatening presentation, permanent impairment, or an \
-intervention that was NECESSARY to prevent one of those -- not merely an \
-intervention that occurred. If necessity is not stated, mark unresolved.
+Map your assessment onto exactly these five keys, per the retrieved procedure's \
+own treatment of criteria A and B as a single fact:
+- death_or_serious_injury (criteria A and B)
+- causation (criterion C)
+- malfunction (criterion D)
+- recurrence_severity (criterion E)
+- remedial_action_required (criterion F)
 
-A death or injury does NOT by itself establish remedial_action_required -- that is a \
-separate question about whether the underlying defect needs a field response. Do not \
-infer remedial_action_required from severity alone.
+For each key, decide status as one of:
+- "established": the retrieved procedure's standard for this criterion is met
+- "excluded": the retrieved procedure affirmatively rules it out
+- "unresolved": the record does not say enough either way under that standard
 
-Cite the specific evidence text for each status."""
+Do not infer a status the retrieved procedure would not support. Cite the \
+specific complaint text you relied on for each status."""
 
 
 class _ElementAssessmentOut(BaseModel):
@@ -58,6 +73,11 @@ class _ElementsOut(BaseModel):
     assessments: list[_ElementAssessmentOut]
 
 
+def _retrieve_procedure_text() -> str:
+    results = get_store().similarity_search(_PROCEDURE_QUERY, k=_PROCEDURE_RETRIEVAL_K)
+    return "\n\n---\n\n".join(f"[{doc.metadata['doc_id']}]\n{doc.page_content}" for doc in results)
+
+
 def _format_investigation_step(step: dict) -> str:
     return (
         f"- iter {step['iteration']} ({step['gap']}): "
@@ -65,10 +85,11 @@ def _format_investigation_step(step: dict) -> str:
     )
 
 
-def _build_user_prompt(state: ComplaintState) -> str:
+def _build_user_prompt(state: ComplaintState, procedure_text: str) -> str:
     log_lines = "\n".join(_format_investigation_step(step) for step in state["investigation_log"])
     profile = state.get("device_profile")
     return (
+        f"Retrieved procedure:\n{procedure_text}\n\n"
         f"Complaint text:\n{state['redacted_text']}\n\n"
         f"Device profile: {profile if profile else 'not yet identified'}\n\n"
         f"Investigation so far:\n{log_lines or '(none)'}"
@@ -76,14 +97,15 @@ def _build_user_prompt(state: ComplaintState) -> str:
 
 
 def extract_elements(state: ComplaintState) -> dict:
-    """Assess all four reportability elements against the current record."""
+    """Assess all five state elements against the retrieved governing procedure."""
     logger.debug("extract_elements enter complaint_id=%s", state.get("complaint_id"))
 
+    procedure_text = _retrieve_procedure_text()
     llm = ChatAnthropic(model=MODEL_NAME, temperature=0).with_structured_output(_ElementsOut)
     result = llm.invoke(
         [
             ("system", _SYSTEM_PROMPT),
-            ("human", _build_user_prompt(state)),
+            ("human", _build_user_prompt(state, procedure_text)),
         ]
     )
 

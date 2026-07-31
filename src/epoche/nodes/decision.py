@@ -1,8 +1,9 @@
 """decide node: the three-way reportability decision, grounded in retrieved KB text.
 
-PLACEHOLDER PROMPT pending SOP-001 (BUILD_PLAN.md Sec 12) -- rewire once the
-real procedure document exists in data/kb/. Structure (decision + rationale +
-citation) should not need to change, only the system prompt content.
+The system prompt does not restate the determination sequence, its criteria,
+or the escalation triggers -- that content lives in SOP-001/SOP-004 and is
+supplied per call via the documents retrieve_procedure selected. The model
+applies whatever sequence the retrieved text actually states.
 """
 
 import logging
@@ -10,20 +11,22 @@ import logging
 from langchain_anthropic import ChatAnthropic
 from pydantic import BaseModel, Field
 
-from epoche.config import CHROMA_DIR, MODEL_NAME
-from epoche.kb.ingest import COLLECTION_NAME, EMBEDDING_MODEL
+from epoche.config import MODEL_NAME
+from epoche.kb.ingest import get_store
 from epoche.state import ComplaintState, Decision
 
 logger = logging.getLogger(__name__)
 
-_SYSTEM_PROMPT = """You are a post-market surveillance analyst deciding whether a \
-medical device complaint is reportable under 21 CFR 803.50, using ONLY the provided \
-knowledge-base excerpts as the governing procedure.
+_SYSTEM_PROMPT = """You are a post-market surveillance analyst determining \
+reportability for a medical device complaint, using ONLY the retrieved procedure \
+excerpts below as the governing rules. Do not use outside knowledge of medical \
+device regulation beyond what is retrieved.
 
-Decide exactly one of: reportable, not_reportable, escalate.
-- escalate if any required element is unresolved, or the KB procedure itself says \
-the case must go to a human adjudicator.
-Cite the specific KB document id your decision follows from."""
+Apply the retrieved determination sequence to the element assessments provided \
+and decide exactly one of: reportable, not_reportable, escalate.
+
+Cite the specific governing section of the retrieved procedure your decision \
+follows from."""
 
 
 class _DecisionOut(BaseModel):
@@ -33,17 +36,9 @@ class _DecisionOut(BaseModel):
 
 
 def _fetch_kb_texts(doc_ids: list[str]) -> str:
-    from langchain_chroma import Chroma
-    from langchain_community.embeddings import FastEmbedEmbeddings
-
     if not doc_ids:
         return "(no documents retrieved)"
-    store = Chroma(
-        collection_name=COLLECTION_NAME,
-        embedding_function=FastEmbedEmbeddings(model_name=EMBEDDING_MODEL),
-        persist_directory=str(CHROMA_DIR),
-    )
-    fetched = store.get(ids=doc_ids)
+    fetched = get_store().get(ids=doc_ids)
     pairs = zip(fetched["ids"], fetched["documents"], strict=True)
     return "\n\n---\n\n".join(f"[{doc_id}]\n{text}" for doc_id, text in pairs)
 

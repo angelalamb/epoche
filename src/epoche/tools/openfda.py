@@ -144,9 +144,32 @@ def search_precedent(product_code: str, failure_mode: str) -> PrecedentCounts:
     historical event counts rather than model intuition. Caveat: these counts
     are themselves conditioned on prior reportability decisions under Sec 803.50,
     so treat as evidence, not proof (see BUILD_PLAN.md Sec 6 circularity note).
+
+    ``failure_mode`` must be an exact product_problems.exact term (e.g.
+    "Obstruction of Flow") -- the coded taxonomy, not narrative free text. The
+    DEV profiles are built from this same coded vocabulary; using mdr_text.text
+    free-text search here would let the live tool and the KB disagree about
+    the same failure mode (mdr_text.text:occlusion vs.
+    product_problems.exact:"Obstruction of Flow" diverge by ~4 points of
+    injury share -- see data/aggregates/FINDINGS.md). Quoted phrase search on
+    mdr_text.text 404s; that is not a concern here since this field does
+    support quoted exact-match search.
     """
-    search = f"device.device_report_product_code:{product_code}+AND+mdr_text.text:{failure_mode}"
-    payload = fetch("event", search=search, count="event_type.exact")
+    search = (
+        f"device.device_report_product_code:{product_code}"
+        f'+AND+product_problems.exact:"{failure_mode}"'
+    )
+    try:
+        payload = fetch("event", search=search, count="event_type.exact")
+    except OpenFDAError:
+        logger.warning(
+            "search_precedent no precedent found product_code=%s failure_mode=%s",
+            product_code,
+            failure_mode,
+        )
+        return PrecedentCounts(
+            failure_mode=failure_mode, malfunction=0, injury=0, death=0, injury_share=0.0
+        )
     counts = {row["term"]: row["count"] for row in payload.get("results", [])}
     malfunction = counts.get("Malfunction", 0)
     injury = counts.get("Injury", 0)

@@ -1,23 +1,180 @@
 {
   "KM-100": {
     "model_number": "KM-100",
-    "device_name": "KM-100 Ambulatory Insulin Pump",
+    "device_name": "KM-100 Ambulatory Insulin Pump, tubed infusion set",
     "product_code": "QFG",
     "kb_doc_id": "DEV-001",
-    "failure_modes": []
+    "failure_modes": [
+      {
+        "name": "Obstruction of Flow",
+        "synonyms": ["occlusion", "occlusion alarm", "blockage", "kinked line", "no flow", "cartridge blocked"],
+        "reports": 77705,
+        "injury_share": 0.1658,
+        "severity_classification": "Likely"
+      },
+      {
+        "name": "Pumping Stopped",
+        "synonyms": ["stopped", "halted", "no delivery", "suspended", "malfunction alarm"],
+        "reports": 337813,
+        "injury_share": 0.0535,
+        "severity_classification": "Indeterminate"
+      },
+      {
+        "name": "Battery Problem",
+        "synonyms": ["battery depleting quickly", "rapid battery drain", "pump shutting down", "power loss", "won't hold a charge"],
+        "reports": 67443,
+        "injury_share": 0.0424,
+        "severity_classification": "Indeterminate"
+      },
+      {
+        "name": "Incorrect Measurement",
+        "synonyms": ["gauge inaccurate", "fluctuating reading", "wrong reading", "inaccurate dose"],
+        "reports": 85965,
+        "injury_share": 0.0296,
+        "severity_classification": "Indeterminate"
+      },
+      {
+        "name": "Communication or Transmission Problem",
+        "synonyms": ["lost connection", "transmitter error", "out of range", "pairing failure", "no sensor signal"],
+        "reports": 57781,
+        "injury_share": 0.0273,
+        "severity_classification": "Indeterminate"
+      },
+      {
+        "name": "Charging Problem",
+        "synonyms": ["won't charge", "charging fault", "power source alert", "dock problem", "cable problem"],
+        "reports": 93501,
+        "injury_share": 0.0197,
+        "severity_classification": "Not likely"
+      },
+      {
+        "name": "Failure to Sense",
+        "synonyms": ["screen unresponsive", "no response to input", "missed button press", "touch not registering"],
+        "reports": 42257,
+        "injury_share": 0.0181,
+        "severity_classification": "Not likely"
+      }
+    ]
   },
   "KM-200": {
     "model_number": "KM-200",
-    "device_name": "KM-200 Large Volume Pump",
+    "device_name": "KM-200 Patch Pump, tubeless, adhesive-worn",
     "product_code": "QFG",
     "kb_doc_id": "DEV-002",
-    "failure_modes": []
+    "failure_modes": [
+      {
+        "name": "Pumping Stopped",
+        "synonyms": ["stopped", "halted", "no delivery", "suspended", "malfunction alarm"],
+        "reports": 337813,
+        "injury_share": 0.0535,
+        "severity_classification": "Indeterminate"
+      },
+      {
+        "name": "Battery Problem",
+        "synonyms": ["battery depleting quickly", "rapid battery drain", "pump shutting down", "power loss", "won't hold a charge"],
+        "reports": 67443,
+        "injury_share": 0.0424,
+        "severity_classification": "Indeterminate"
+      },
+      {
+        "name": "Incorrect Measurement",
+        "synonyms": ["gauge inaccurate", "fluctuating reading", "wrong reading", "inaccurate dose"],
+        "reports": 85965,
+        "injury_share": 0.0296,
+        "severity_classification": "Indeterminate"
+      },
+      {
+        "name": "Communication or Transmission Problem",
+        "synonyms": ["lost connection", "transmitter error", "out of range", "pairing failure", "no sensor signal"],
+        "reports": 57781,
+        "injury_share": 0.0273,
+        "severity_classification": "Indeterminate"
+      },
+      {
+        "name": "Charging Problem",
+        "synonyms": ["won't charge", "charging fault", "power source alert", "dock problem", "cable problem"],
+        "reports": 93501,
+        "injury_share": 0.0197,
+        "severity_classification": "Not likely"
+      },
+      {
+        "name": "Failure to Sense",
+        "synonyms": ["screen unresponsive", "no response to input", "missed button press", "touch not registering"],
+        "reports": 42257,
+        "injury_share": 0.0181,
+        "severity_classification": "Not likely"
+      },
+      {
+        "name": "Unintended Movement",
+        "synonyms": ["shifted", "moved while worn", "repositioned", "drift"],
+        "reports": 75371,
+        "injury_share": 0.0116,
+        "severity_classification": "Not likely"
+      },
+      {
+        "name": "Loss of or Failure to Bond",
+        "synonyms": ["adhesive not secure", "detached", "came loose", "fell off", "cannula dislodged"],
+        "reports": 68760,
+        "injury_share": 0.0105,
+        "severity_classification": "Not likely"
+      }
+    ]
   },
   "KM-50": {
     "model_number": "KM-50",
-    "device_name": "KM-50 Syringe Pump",
+    "device_name": "KM-50 Ambulatory Insulin Pump, tubed infusion set, legacy, superseded by KM-100, still supported",
     "product_code": "QFG",
     "kb_doc_id": "DEV-003",
-    "failure_modes": []
+    "failure_modes": [
+      {
+        "name": "Obstruction of Flow",
+        "synonyms": ["occlusion", "occlusion alarm", "blockage", "kinked line", "no flow", "cartridge blocked"],
+        "reports": 77705,
+        "injury_share": 0.1658,
+        "severity_classification": "Likely"
+      },
+      {
+        "name": "Pumping Stopped",
+        "synonyms": ["stopped", "halted", "no delivery", "suspended", "malfunction alarm"],
+        "reports": 337813,
+        "injury_share": 0.0535,
+        "severity_classification": "Indeterminate"
+      },
+      {
+        "name": "Battery Problem",
+        "synonyms": ["battery depleting quickly", "rapid battery drain", "pump shutting down", "power loss", "won't hold a charge"],
+        "reports": 67443,
+        "injury_share": 0.0424,
+        "severity_classification": "Indeterminate"
+      },
+      {
+        "name": "Incorrect Measurement",
+        "synonyms": ["gauge inaccurate", "fluctuating reading", "wrong reading", "inaccurate dose"],
+        "reports": 85965,
+        "injury_share": 0.0296,
+        "severity_classification": "Indeterminate"
+      },
+      {
+        "name": "Communication or Transmission Problem",
+        "synonyms": ["lost connection", "transmitter error", "out of range", "pairing failure", "no sensor signal"],
+        "reports": 57781,
+        "injury_share": 0.0273,
+        "severity_classification": "Indeterminate"
+      },
+      {
+        "name": "Charging Problem",
+        "synonyms": ["won't charge", "charging fault", "power source alert", "dock problem", "cable problem"],
+        "reports": 93501,
+        "injury_share": 0.0197,
+        "severity_classification": "Not likely"
+      },
+      {
+        "name": "Failure to Sense",
+        "synonyms": ["screen unresponsive", "no response to input", "missed button press", "touch not registering"],
+        "reports": 42257,
+        "injury_share": 0.0181,
+        "severity_classification": "Not likely"
+      }
+    ]
   }
 }

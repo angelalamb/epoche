@@ -20,6 +20,8 @@ logger = logging.getLogger(__name__)
 COLLECTION_NAME = "epoche_kb"
 EMBEDDING_MODEL = "BAAI/bge-base-en-v1.5"
 
+_store: Chroma | None = None
+
 
 def _load_kb_documents() -> list[Document]:
     """One Document per KB markdown file; doc_id is the filename stem (e.g. SOP-001)."""
@@ -31,6 +33,19 @@ def _load_kb_documents() -> list[Document]:
     return docs
 
 
+def get_store() -> Chroma:
+    """Open the persisted KB index, cached process-wide. Shared by every KB-querying node."""
+    global _store
+    if _store is None:
+        embeddings = FastEmbedEmbeddings(model_name=EMBEDDING_MODEL)
+        _store = Chroma(
+            collection_name=COLLECTION_NAME,
+            embedding_function=embeddings,
+            persist_directory=str(CHROMA_DIR),
+        )
+    return _store
+
+
 def build_index() -> Chroma:
     """Embed and persist all KB documents as document-level chunks."""
     ensure_data_dirs()
@@ -38,12 +53,7 @@ def build_index() -> Chroma:
     if not documents:
         logger.warning("no KB documents found in %s", KB_DIR)
 
-    embeddings = FastEmbedEmbeddings(model_name=EMBEDDING_MODEL)
-    store = Chroma(
-        collection_name=COLLECTION_NAME,
-        embedding_function=embeddings,
-        persist_directory=str(CHROMA_DIR),
-    )
+    store = get_store()
     existing_ids = store.get()["ids"]
     if existing_ids:
         store.delete(ids=existing_ids)
