@@ -27,7 +27,7 @@ from faker import Faker
 
 logger = logging.getLogger(__name__)
 
-CACHE_DIR = Path("data")
+CACHE_DIR = Path("data/maude")
 CRITERIA = ("A", "B", "C", "D", "E", "F")
 
 # Tokens that must survive lowercasing when normalising ALL CAPS narratives.
