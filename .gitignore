@@ -28,4 +28,5 @@ BUILD_PLAN.md
 
 data/narratives.txt
 data/eval/drafts/
+data/eval/baseline_results.json
 data/openfda_cache/
