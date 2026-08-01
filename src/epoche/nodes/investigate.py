@@ -1,9 +1,10 @@
 """investigate node: the only agentic node in the graph.
 
-A bounded ReAct step. Given the first unresolved element, the model picks one
-tool call to close the gap. Capped by MAX_INVESTIGATION_ITERATIONS in the
-check_sufficiency router (BUILD_PLAN.md Sec 5) -- this node just executes one
-iteration and logs it; it does not loop internally.
+A bounded ReAct step. Given the next unresolved element not yet attempted
+this run, the model picks one tool call to close the gap. Capped by
+MAX_INVESTIGATION_ITERATIONS in the check_sufficiency router (BUILD_PLAN.md
+Sec 5) -- this node just executes one iteration and logs it; it does not
+loop internally.
 """
 
 import logging
@@ -34,16 +35,25 @@ complaint. Pick exactly one tool call that best closes the gap:
 Make the single most useful call for the stated gap. Do not call more than one tool."""
 
 
-def _first_unresolved(state: ComplaintState) -> ElementName | None:
-    for name, assessment in state["elements"].items():
-        if assessment["status"] == "unresolved":
+def _next_gap(state: ComplaintState) -> ElementName | None:
+    """Pick the next unresolved element to investigate.
+
+    Prefers a gap not yet targeted by a prior investigation attempt, so one
+    gap stuck on a dead end (e.g. causation via ask_reporter with no fixture
+    answer) cannot monopolize every iteration and starve the others. Falls
+    back to retrying the first unresolved gap only once all have had a turn.
+    """
+    already_targeted = {step["gap"] for step in state["investigation_log"]}
+    unresolved = [name for name, a in state["elements"].items() if a["status"] == "unresolved"]
+    for name in unresolved:
+        if name not in already_targeted:
             return name
-    return None
+    return unresolved[0] if unresolved else None
 
 
 def investigate(state: ComplaintState) -> dict:
     """Run one bounded tool-selection step against the first unresolved element."""
-    gap = _first_unresolved(state)
+    gap = _next_gap(state)
     iteration = state["iteration"] + 1
     complaint_id = state.get("complaint_id")
     logger.debug(
