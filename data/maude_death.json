@@ -1,0 +1,3588 @@
+{
+  "meta": {
+    "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
+    "terms": "https://open.fda.gov/terms/",
+    "license": "https://open.fda.gov/license/",
+    "last_updated": "2026-07-21",
+    "results": {
+      "skip": 0,
+      "limit": 20,
+      "total": 283
+    }
+  },
+  "results": [
+    {
+      "manufacturer_contact_zip_ext": "",
+      "manufacturer_g1_address_2": "",
+      "event_location": "I",
+      "report_to_fda": "Y",
+      "manufacturer_contact_t_name": "",
+      "manufacturer_contact_state": "",
+      "manufacturer_link_flag": "Y",
+      "manufacturer_contact_address_2": "",
+      "manufacturer_g1_city": "",
+      "manufacturer_contact_address_1": "",
+      "manufacturer_contact_pcity": "",
+      "event_type": "Death",
+      "report_number": "3013756811-2020-69158",
+      "type_of_report": [
+        "Initial submission"
+      ],
+      "product_problem_flag": "N",
+      "date_received": "20200803",
+      "manufacturer_address_2": "",
+      "pma_pmn_number": "DEN180058",
+      "date_of_event": "20200526",
+      "reprocessed_and_reused_flag": "N",
+      "manufacturer_address_1": "",
+      "exemption_number": "",
+      "manufacturer_contact_zip_code": "",
+      "reporter_occupation_code": "OTHER",
+      "manufacturer_contact_plocal": "",
+      "noe_summarized": "1",
+      "manufacturer_contact_l_name": "",
+      "source_type": [
+        "CONSUMER"
+      ],
+      "distributor_zip_code_ext": "",
+      "manufacturer_g1_postal_code": "",
+      "manufacturer_g1_state": "",
+      "reporter_country_code": "US",
+      "manufacturer_contact_area_code": "",
+      "date_added": "20200803",
+      "manufacturer_contact_f_name": "",
+      "previous_use_code": "",
+      "device": [
+        {
+          "device_event_key": "",
+          "implant_flag": "",
+          "date_removed_flag": "",
+          "device_sequence_number": "824050",
+          "implant_date_year": "",
+          "date_removed_year": "",
+          "serviced_by_3rd_party_flag": "",
+          "date_received": "20200803",
+          "brand_name": "T:SLIM X2 INSULIN PUMP WITH INTEROPERABLE TECHNOLOGY",
+          "generic_name": "ALTERNATE CONTROLLER ENABLED INFUSION PUMP",
+          "manufacturer_d_name": "TANDEM DIABETES CARE",
+          "manufacturer_d_address_1": "11075 ROSELLE STREET",
+          "manufacturer_d_address_2": "",
+          "manufacturer_d_city": "SAN DIEGO",
+          "manufacturer_d_state": "CA",
+          "manufacturer_d_zip_code": "92121",
+          "manufacturer_d_zip_code_ext": "",
+          "manufacturer_d_country": "US",
+          "manufacturer_d_postal_code": "92121",
+          "device_operator": "LAY USER/PATIENT",
+          "model_number": "1002717",
+          "catalog_number": "1005011",
+          "lot_number": "",
+          "other_id_number": "",
+          "device_availability": "Yes",
+          "device_report_product_code": "QFG",
+          "device_age_text": "",
+          "device_evaluated_by_manufacturer": "",
+          "combination_product_flag": "N",
+          "udi_di": "00850006613205",
+          "udi_public": "850006613205",
+          "openfda": {
+            "registration_number": [
+              "3013756811"
+            ],
+            "fei_number": [
+              "3013756811"
+            ],
+            "device_name": "Alternate Controller Enabled Insulin Infusion Pump",
+            "medical_specialty_description": "Clinical Chemistry",
+            "regulation_number": "880.5730",
+            "device_class": "2"
+          }
+        }
+      ],
+      "product_problems": [
+        "Adverse Event Without Identified Device or Use Problem",
+        "Adverse Event Without Identified Device or Use Problem"
+      ],
+      "reporter_state_code": "",
+      "manufacturer_zip_code": "",
+      "suppl_dates_mfr_received": "",
+      "mfr_report_type": "Thirty-Day",
+      "manufacturer_contact_country": "",
+      "date_changed": "20250811",
+      "health_professional": "",
+      "summary_report_flag": "N",
+      "manufacturer_g1_zip_code_ext": "",
+      "manufacturer_contact_extension": "",
+      "manufacturer_city": "",
+      "manufacturer_contact_phone_number": "",
+      "patient": [
+        {
+          "patient_sequence_number": "1",
+          "date_received": "20200803",
+          "sequence_number_treatment": [
+            ""
+          ],
+          "sequence_number_outcome": [
+            "Death"
+          ],
+          "patient_age": "55 YR",
+          "patient_sex": "",
+          "patient_weight": "",
+          "patient_ethnicity": "",
+          "patient_race": "",
+          "patient_problems": [
+            "Death",
+            "Elevated ketones/Diabetic Ketoacidosis",
+            "Death",
+            "Elevated ketones/Diabetic Ketoacidosis"
+          ]
+        }
+      ],
+      "distributor_city": "",
+      "date_report": "20200803",
+      "initial_report_to_fda": "",
+      "distributor_state": "",
+      "event_key": "",
+      "manufacturer_g1_country": "",
+      "manufacturer_contact_city": "",
+      "mdr_report_key": "10357005",
+      "removal_correction_number": "",
+      "number_devices_in_event": "",
+      "date_manufacturer_received": "20200709",
+      "manufacturer_name": "",
+      "report_source_code": "Manufacturer report",
+      "remedial_action": [
+        ""
+      ],
+      "manufacturer_g1_zip_code": "",
+      "report_to_manufacturer": "",
+      "manufacturer_zip_code_ext": "",
+      "manufacturer_g1_name": "",
+      "adverse_event_flag": "Y",
+      "distributor_address_1": "",
+      "manufacturer_state": "",
+      "distributor_address_2": "",
+      "manufacturer_postal_code": "",
+      "single_use_flag": "",
+      "manufacturer_country": "",
+      "mdr_text": [
+        {
+          "mdr_text_key": "201387508",
+          "text_type_code": "Additional Manufacturer Narrative",
+          "patient_sequence_number": "1",
+          "text": "THE DEVICE IS EXPECTED TO BE RETURNED; HOWEVER, THE DEVICE HAS NOT YET BEEN RECEIVED. A SUPPLEMENTAL REPORT WILL BE SUBMITTED IF THE DEVICE IS RECEIVED."
+        },
+        {
+          "mdr_text_key": "201387509",
+          "text_type_code": "Description of Event or Problem",
+          "patient_sequence_number": "1",
+          "text": "IT WAS REPORTED THAT THE CUSTOMER PASSED AWAY. THE CUSTOMER WAS FOUND DISCONNECTED FROM THE PUMP AND IT APPEARED THAT THE CUSTOMER HAD VOMITED. AUTOPSY WAS PERFORMED AND CAUSE OF DEATH WAS RULED TO BE DUE TO DIABETIC KETOACIDOSIS. NO ADDITIONAL INFORMATION WAS PROVIDED."
+        }
+      ],
+      "number_patients_in_event": "",
+      "distributor_name": "",
+      "manufacturer_g1_address_1": "",
+      "distributor_zip_code": "",
+      "manufacturer_contact_postal_code": "",
+      "manufacturer_contact_exchange": "",
+      "manufacturer_contact_pcountry": "",
+      "suppl_dates_fda_received": ""
+    },
+    {
+      "manufacturer_contact_zip_ext": "",
+      "manufacturer_g1_address_2": "",
+      "event_location": "I",
+      "report_to_fda": "Y",
+      "manufacturer_contact_t_name": "",
+      "manufacturer_contact_state": "",
+      "manufacturer_link_flag": "Y",
+      "manufacturer_contact_address_2": "",
+      "manufacturer_g1_city": "",
+      "manufacturer_contact_address_1": "",
+      "manufacturer_contact_pcity": "",
+      "event_type": "Death",
+      "report_number": "3013756811-2020-122345",
+      "type_of_report": [
+        "Initial submission"
+      ],
+      "product_problem_flag": "",
+      "date_received": "20201104",
+      "manufacturer_address_2": "",
+      "pma_pmn_number": "K201214",
+      "date_of_event": "20200929",
+      "reprocessed_and_reused_flag": "N",
+      "manufacturer_address_1": "",
+      "exemption_number": "",
+      "manufacturer_contact_zip_code": "",
+      "reporter_occupation_code": "OTHER",
+      "manufacturer_contact_plocal": "",
+      "noe_summarized": "1",
+      "manufacturer_contact_l_name": "",
+      "source_type": [
+        "COMPANY REPRESENTATIVE"
+      ],
+      "distributor_zip_code_ext": "",
+      "manufacturer_g1_postal_code": "",
+      "manufacturer_g1_state": "",
+      "reporter_country_code": "US",
+      "manufacturer_contact_area_code": "",
+      "date_added": "20201104",
+      "manufacturer_contact_f_name": "",
+      "previous_use_code": "",
+      "device": [
+        {
+          "device_event_key": "",
+          "implant_flag": "",
+          "date_removed_flag": "",
+          "device_sequence_number": "1248735",
+          "implant_date_year": "",
+          "date_removed_year": "",
+          "serviced_by_3rd_party_flag": "",
+          "date_received": "20201104",
+          "brand_name": "T:SLIM X2 INSULIN PUMP WITH CONTROL-IQ TECHNOLOGY",
+          "generic_name": "ALTERNATE CONTROLLER ENABLED INFUSION PUMP",
+          "manufacturer_d_name": "TANDEM DIABETES CARE",
+          "manufacturer_d_address_1": "11075 ROSELLE STREET",
+          "manufacturer_d_address_2": "",
+          "manufacturer_d_city": "SAN DIEGO",
+          "manufacturer_d_state": "CA",
+          "manufacturer_d_zip_code": "92121",
+          "manufacturer_d_zip_code_ext": "",
+          "manufacturer_d_country": "US",
+          "manufacturer_d_postal_code": "92121",
+          "device_operator": "LAY USER/PATIENT",
+          "model_number": "1002717",
+          "catalog_number": "1005011",
+          "lot_number": "",
+          "other_id_number": "",
+          "device_availability": "No",
+          "device_report_product_code": "QFG",
+          "device_age_text": "",
+          "device_evaluated_by_manufacturer": "",
+          "combination_product_flag": "N",
+          "udi_di": "00850006613205",
+          "udi_public": "850006613205",
+          "openfda": {
+            "registration_number": [
+              "3013756811"
+            ],
+            "fei_number": [
+              "3013756811"
+            ],
+            "device_name": "Alternate Controller Enabled Insulin Infusion Pump",
+            "medical_specialty_description": "Clinical Chemistry",
+            "regulation_number": "880.5730",
+            "device_class": "2"
+          }
+        }
+      ],
+      "product_problems": [
+        "Adverse Event Without Identified Device or Use Problem",
+        "Adverse Event Without Identified Device or Use Problem"
+      ],
+      "reporter_state_code": "NC",
+      "manufacturer_zip_code": "",
+      "suppl_dates_mfr_received": "",
+      "mfr_report_type": "Thirty-Day",
+      "manufacturer_contact_country": "",
+      "date_changed": "20250729",
+      "health_professional": "",
+      "summary_report_flag": "N",
+      "manufacturer_g1_zip_code_ext": "",
+      "manufacturer_contact_extension": "",
+      "manufacturer_city": "",
+      "manufacturer_contact_phone_number": "",
+      "patient": [
+        {
+          "patient_sequence_number": "1",
+          "date_received": "20201104",
+          "sequence_number_treatment": [
+            ""
+          ],
+          "sequence_number_outcome": [
+            "Death"
+          ],
+          "patient_age": "45 YR",
+          "patient_sex": "",
+          "patient_weight": "",
+          "patient_ethnicity": "",
+          "patient_race": "",
+          "patient_problems": [
+            "Death",
+            "Hypoglycemia",
+            "Death",
+            "Hypoglycemia"
+          ]
+        }
+      ],
+      "distributor_city": "",
+      "date_report": "20201104",
+      "initial_report_to_fda": "",
+      "distributor_state": "",
+      "event_key": "",
+      "manufacturer_g1_country": "",
+      "manufacturer_contact_city": "",
+      "mdr_report_key": "10784480",
+      "removal_correction_number": "",
+      "number_devices_in_event": "",
+      "date_manufacturer_received": "20201012",
+      "manufacturer_name": "",
+      "report_source_code": "Manufacturer report",
+      "remedial_action": [
+        ""
+      ],
+      "manufacturer_g1_zip_code": "",
+      "report_to_manufacturer": "",
+      "manufacturer_zip_code_ext": "",
+      "manufacturer_g1_name": "",
+      "adverse_event_flag": "Y",
+      "distributor_address_1": "",
+      "manufacturer_state": "",
+      "distributor_address_2": "",
+      "manufacturer_postal_code": "",
+      "single_use_flag": "",
+      "manufacturer_country": "",
+      "mdr_text": [
+        {
+          "mdr_text_key": "214529207",
+          "text_type_code": "Additional Manufacturer Narrative",
+          "patient_sequence_number": "1",
+          "text": "NO PRODUCT WAS RETURNED FOR EVALUATION. SHOULD NEW RELEVANT INFORMATION BECOME AVAILABLE, A SUPPLEMENTAL REPORT WILL BE SUBMITTED."
+        },
+        {
+          "mdr_text_key": "214529208",
+          "text_type_code": "Description of Event or Problem",
+          "patient_sequence_number": "1",
+          "text": "IT WAS REPORTED THAT THE CUSTOMER PASSED AWAY. CAUSE OF DEATH WAS NOT PROVIDED. REVIEW OF PUMP DATA REVEALED MULTIPLE REPEATED TUBING FILLS FOLLOWED BY BLOOD GLUCOSE (BG) LEVELS BELOW 40 MG/DL, TWO DAYS PRIOR TO DATE OF DEATH. IF THE CUSTOMER DID NOT DISCONNECT DURING THE ¿FILL TUBING¿ STEP OF THE CARTRIDGE CHANGE SEQUENCE, INSULIN WOULD BE DELIVERED, AND THIS COULD CAUSE BG LEVELS TO LOWER. NO ADDITIONAL INFORMATION WAS PROVIDED."
+        }
+      ],
+      "number_patients_in_event": "",
+      "distributor_name": "",
+      "manufacturer_g1_address_1": "",
+      "distributor_zip_code": "",
+      "manufacturer_contact_postal_code": "",
+      "manufacturer_contact_exchange": "",
+      "manufacturer_contact_pcountry": "",
+      "suppl_dates_fda_received": ""
+    },
+    {
+      "manufacturer_contact_zip_ext": "",
+      "manufacturer_g1_address_2": "",
+      "event_location": "I",
+      "report_to_fda": "Y",
+      "manufacturer_contact_t_name": "",
+      "manufacturer_contact_state": "",
+      "manufacturer_link_flag": "Y",
+      "manufacturer_contact_address_2": "",
+      "manufacturer_g1_city": "",
+      "manufacturer_contact_address_1": "",
+      "manufacturer_contact_pcity": "",
+      "event_type": "Death",
+      "report_number": "3013756811-2021-44436",
+      "type_of_report": [
+        "Initial submission",
+        "Followup"
+      ],
+      "product_problem_flag": "N",
+      "date_received": "20210416",
+      "manufacturer_address_2": "",
+      "pma_pmn_number": "K201214",
+      "date_of_event": "20210317",
+      "reprocessed_and_reused_flag": "N",
+      "manufacturer_address_1": "",
+      "exemption_number": "",
+      "manufacturer_contact_zip_code": "",
+      "reporter_occupation_code": "OTHER",
+      "manufacturer_contact_plocal": "",
+      "noe_summarized": "1",
+      "manufacturer_contact_l_name": "",
+      "source_type": [
+        "COMPANY REPRESENTATIVE",
+        "HEALTH"
+      ],
+      "distributor_zip_code_ext": "",
+      "manufacturer_g1_postal_code": "",
+      "manufacturer_g1_state": "",
+      "reporter_country_code": "US",
+      "manufacturer_contact_area_code": "",
+      "date_added": "20210416",
+      "manufacturer_contact_f_name": "",
+      "previous_use_code": "",
+      "device": [
+        {
+          "device_event_key": "",
+          "implant_flag": "",
+          "date_removed_flag": "",
+          "device_sequence_number": "576402",
+          "implant_date_year": "",
+          "date_removed_year": "",
+          "serviced_by_3rd_party_flag": "Y",
+          "date_received": "20210416",
+          "brand_name": "T:SLIM X2 INSULIN PUMP WITH CONTROL-IQ TECHNOLOGY",
+          "generic_name": "ALTERNATE CONTROLLER ENABLED INFUSION PUMP",
+          "manufacturer_d_name": "TANDEM DIABETES CARE",
+          "manufacturer_d_address_1": "11075 ROSELLE STREET",
+          "manufacturer_d_address_2": "",
+          "manufacturer_d_city": "SAN DIEGO",
+          "manufacturer_d_state": "CA",
+          "manufacturer_d_zip_code": "92121",
+          "manufacturer_d_zip_code_ext": "",
+          "manufacturer_d_country": "US",
+          "manufacturer_d_postal_code": "92121",
+          "device_operator": "I",
+          "model_number": "1002717",
+          "catalog_number": "1006402",
+          "lot_number": "",
+          "other_id_number": "",
+          "device_availability": "Device was returned to manufacturer",
+          "date_returned_to_manufacturer": "20210518",
+          "device_report_product_code": "QFG",
+          "device_age_text": "DA",
+          "device_evaluated_by_manufacturer": "",
+          "combination_product_flag": "N",
+          "udi_di": "00850006613762",
+          "udi_public": "00850006613762",
+          "openfda": {
+            "registration_number": [
+              "3013756811"
+            ],
+            "fei_number": [
+              "3013756811"
+            ],
+            "device_name": "Alternate Controller Enabled Insulin Infusion Pump",
+            "medical_specialty_description": "Clinical Chemistry",
+            "regulation_number": "880.5730",
+            "device_class": "2"
+          }
+        }
+      ],
+      "product_problems": [
+        "Adverse Event Without Identified Device or Use Problem",
+        "Adverse Event Without Identified Device or Use Problem"
+      ],
+      "reporter_state_code": "NC",
+      "manufacturer_zip_code": "",
+      "suppl_dates_mfr_received": "05/25/2021",
+      "mfr_report_type": "",
+      "manufacturer_contact_country": "",
+      "date_changed": "20250728",
+      "health_professional": "",
+      "summary_report_flag": "N",
+      "manufacturer_g1_zip_code_ext": "",
+      "manufacturer_contact_extension": "",
+      "manufacturer_city": "",
+      "manufacturer_contact_phone_number": "",
+      "patient": [
+        {
+          "patient_sequence_number": "1",
+          "date_received": "20210416",
+          "sequence_number_treatment": [
+            ""
+          ],
+          "sequence_number_outcome": [
+            "Death"
+          ],
+          "patient_age": "21 YR",
+          "patient_sex": "",
+          "patient_weight": "49",
+          "patient_ethnicity": "",
+          "patient_race": "",
+          "patient_problems": [
+            "Insufficient Information",
+            "Insufficient Information"
+          ]
+        }
+      ],
+      "distributor_city": "",
+      "date_report": "20210416",
+      "initial_report_to_fda": "",
+      "distributor_state": "",
+      "event_key": "",
+      "manufacturer_g1_country": "",
+      "manufacturer_contact_city": "",
+      "mdr_report_key": "11679638",
+      "removal_correction_number": "",
+      "number_devices_in_event": "",
+      "date_manufacturer_received": "20210319",
+      "manufacturer_name": "",
+      "report_source_code": "Manufacturer report",
+      "remedial_action": [
+        ""
+      ],
+      "manufacturer_g1_zip_code": "",
+      "report_to_manufacturer": "",
+      "manufacturer_zip_code_ext": "",
+      "manufacturer_g1_name": "",
+      "adverse_event_flag": "Y",
+      "distributor_address_1": "",
+      "manufacturer_state": "",
+      "distributor_address_2": "",
+      "manufacturer_postal_code": "",
+      "single_use_flag": "",
+      "manufacturer_country": "",
+      "mdr_text": [
+        {
+          "mdr_text_key": "245820311",
+          "text_type_code": "Additional Manufacturer Narrative",
+          "patient_sequence_number": "1",
+          "text": "NO PRODUCT WAS RETURNED FOR EVALUATION. SHOULD NEW RELEVANT INFORMATION BECOME AVAILABLE, A SUPPLEMENTAL REPORT WILL BE SUBMITTED."
+        },
+        {
+          "mdr_text_key": "245820312",
+          "text_type_code": "Description of Event or Problem",
+          "patient_sequence_number": "1",
+          "text": "IT WAS REPORTED THAT THE CUSTOMER PASSED AWAY; CAUSE OF DEATH IS UNKNOWN. REVIEW OF PUMP DATA BY TANDEM QUALITY ENGINEER INDICATED THAT THE CUSTOMER WAS USING THE PUMP, BUT WAS NOT USING INTEGRATED CONTINUOUS GLUCOSE MONITORING (CGM). IN ADDITION, THE LOGS INDICATE THAT THE CUSTOMER WAS RECEIVING BASAL INSULIN; HOWEVER, THE LOGS ALSO INDICATED THAT THE CUSTOMER WAS NOT DELIVERING BOLUSES OF INSULIN. NO ADDITIONAL INFORMATION WAS PROVIDED."
+        }
+      ],
+      "number_patients_in_event": "",
+      "distributor_name": "",
+      "manufacturer_g1_address_1": "",
+      "distributor_zip_code": "",
+      "manufacturer_contact_postal_code": "",
+      "manufacturer_contact_exchange": "",
+      "manufacturer_contact_pcountry": "",
+      "suppl_dates_fda_received": "05/26/2021"
+    },
+    {
+      "manufacturer_contact_zip_ext": "",
+      "manufacturer_g1_address_2": "",
+      "event_location": "I",
+      "report_to_fda": "Y",
+      "manufacturer_contact_t_name": "",
+      "manufacturer_contact_state": "",
+      "manufacturer_link_flag": "Y",
+      "manufacturer_contact_address_2": "",
+      "manufacturer_g1_city": "",
+      "manufacturer_contact_address_1": "",
+      "manufacturer_contact_pcity": "",
+      "event_type": "Death",
+      "report_number": "3013756811-2021-59342",
+      "type_of_report": [
+        "Initial submission"
+      ],
+      "product_problem_flag": "N",
+      "date_received": "20210525",
+      "manufacturer_address_2": "",
+      "pma_pmn_number": "K201214",
+      "date_of_event": "20210422",
+      "reprocessed_and_reused_flag": "N",
+      "manufacturer_address_1": "",
+      "exemption_number": "",
+      "manufacturer_contact_zip_code": "",
+      "reporter_occupation_code": "OTHER",
+      "manufacturer_contact_plocal": "",
+      "noe_summarized": "1",
+      "manufacturer_contact_l_name": "",
+      "source_type": [
+        "CONSUMER"
+      ],
+      "distributor_zip_code_ext": "",
+      "manufacturer_g1_postal_code": "",
+      "manufacturer_g1_state": "",
+      "reporter_country_code": "US",
+      "manufacturer_contact_area_code": "",
+      "date_added": "20210525",
+      "manufacturer_contact_f_name": "",
+      "previous_use_code": "",
+      "device": [
+        {
+          "device_event_key": "",
+          "implant_flag": "",
+          "date_removed_flag": "",
+          "device_sequence_number": "776843",
+          "implant_date_year": "",
+          "date_removed_year": "",
+          "serviced_by_3rd_party_flag": "Y",
+          "date_received": "20210525",
+          "brand_name": "T:SLIM X2 INSULIN PUMP WITH CONTROL-IQ TECHNOLOGY",
+          "generic_name": "ALTERNATE CONTROLLER ENABLED INFUSION PUMP",
+          "manufacturer_d_name": "TANDEM DIABETES CARE",
+          "manufacturer_d_address_1": "11075 ROSELLE STREET",
+          "manufacturer_d_address_2": "",
+          "manufacturer_d_city": "SAN DIEGO",
+          "manufacturer_d_state": "CA",
+          "manufacturer_d_zip_code": "92121",
+          "manufacturer_d_zip_code_ext": "",
+          "manufacturer_d_country": "US",
+          "manufacturer_d_postal_code": "92121",
+          "device_operator": "I",
+          "model_number": "1000096",
+          "catalog_number": "1000885",
+          "lot_number": "",
+          "other_id_number": "",
+          "device_availability": "No",
+          "device_report_product_code": "QFG",
+          "device_age_text": "",
+          "device_evaluated_by_manufacturer": "",
+          "combination_product_flag": "N",
+          "udi_di": "00853052007257",
+          "udi_public": "(01)00853052007257",
+          "openfda": {
+            "registration_number": [
+              "3013756811"
+            ],
+            "fei_number": [
+              "3013756811"
+            ],
+            "device_name": "Alternate Controller Enabled Insulin Infusion Pump",
+            "medical_specialty_description": "Clinical Chemistry",
+            "regulation_number": "880.5730",
+            "device_class": "2"
+          }
+        }
+      ],
+      "product_problems": [
+        "Adverse Event Without Identified Device or Use Problem",
+        "Adverse Event Without Identified Device or Use Problem"
+      ],
+      "reporter_state_code": "",
+      "manufacturer_zip_code": "",
+      "suppl_dates_mfr_received": "",
+      "mfr_report_type": "Thirty-Day",
+      "manufacturer_contact_country": "",
+      "date_changed": "20250729",
+      "health_professional": "",
+      "summary_report_flag": "N",
+      "manufacturer_g1_zip_code_ext": "",
+      "manufacturer_contact_extension": "",
+      "manufacturer_city": "",
+      "manufacturer_contact_phone_number": "",
+      "patient": [
+        {
+          "patient_sequence_number": "1",
+          "date_received": "20210525",
+          "sequence_number_treatment": [
+            ""
+          ],
+          "sequence_number_outcome": [
+            "Death"
+          ],
+          "patient_age": "80 YR",
+          "patient_sex": "",
+          "patient_weight": "",
+          "patient_ethnicity": "",
+          "patient_race": "",
+          "patient_problems": [
+            "Hypoglycemia",
+            "Convulsion/Seizure",
+            "Hypoglycemia",
+            "Convulsion/Seizure"
+          ]
+        }
+      ],
+      "distributor_city": "",
+      "date_report": "20210525",
+      "initial_report_to_fda": "",
+      "distributor_state": "",
+      "event_key": "",
+      "manufacturer_g1_country": "",
+      "manufacturer_contact_city": "",
+      "mdr_report_key": "11875925",
+      "removal_correction_number": "",
+      "number_devices_in_event": "",
+      "date_manufacturer_received": "20210429",
+      "manufacturer_name": "",
+      "report_source_code": "Manufacturer report",
+      "remedial_action": [
+        ""
+      ],
+      "manufacturer_g1_zip_code": "",
+      "report_to_manufacturer": "",
+      "manufacturer_zip_code_ext": "",
+      "manufacturer_g1_name": "",
+      "adverse_event_flag": "Y",
+      "distributor_address_1": "",
+      "manufacturer_state": "",
+      "distributor_address_2": "",
+      "manufacturer_postal_code": "",
+      "single_use_flag": "",
+      "manufacturer_country": "",
+      "mdr_text": [
+        {
+          "mdr_text_key": "252368744",
+          "text_type_code": "Additional Manufacturer Narrative",
+          "patient_sequence_number": "1",
+          "text": "NO PRODUCT WAS RETURNED FOR EVALUATION. SHOULD NEW RELEVANT INFORMATION BECOME AVAILABLE, A SUPPLEMENTAL REPORT WILL BE SUBMITTED."
+        },
+        {
+          "mdr_text_key": "252368745",
+          "text_type_code": "Description of Event or Problem",
+          "patient_sequence_number": "1",
+          "text": "IT WAS REPORTED THAT THE CUSTOMER PASSED AWAY. CAUSE OF DEATH WAS NOT PROVIDED. REPORTEDLY, CUSTOMER EXPERIENCED A LOW BLOOD GLUCOSE LEVEL (BG) AND A SEIZURE PRIOR TO DEATH. REVIEW OF PUMP DATA WAS PERFORMED BY TANDEM QUALITY ENGINEER AND INDICATED THAT THE USER OVERRODE THE PUMP RECOMMENDATION OF NO BOLUS AND DELIVERED A BOLUS WHILE BG WAS AT 49 MG/DL. THERE WAS NO EVIDENCE THAT THE PUMP EXPERIENCED A MALFUNCTION OR FAILURE."
+        }
+      ],
+      "number_patients_in_event": "",
+      "distributor_name": "",
+      "manufacturer_g1_address_1": "",
+      "distributor_zip_code": "",
+      "manufacturer_contact_postal_code": "",
+      "manufacturer_contact_exchange": "",
+      "manufacturer_contact_pcountry": "",
+      "suppl_dates_fda_received": ""
+    },
+    {
+      "manufacturer_contact_zip_ext": "",
+      "manufacturer_g1_address_2": "",
+      "event_location": "I",
+      "report_to_fda": "Y",
+      "manufacturer_contact_t_name": "",
+      "manufacturer_contact_state": "",
+      "manufacturer_link_flag": "Y",
+      "manufacturer_contact_address_2": "",
+      "manufacturer_g1_city": "",
+      "manufacturer_contact_address_1": "",
+      "manufacturer_contact_pcity": "",
+      "event_type": "Death",
+      "report_number": "3013756811-2021-64659",
+      "type_of_report": [
+        "Initial submission",
+        "Followup"
+      ],
+      "product_problem_flag": "N",
+      "date_received": "20210604",
+      "manufacturer_address_2": "",
+      "pma_pmn_number": "K201214",
+      "date_of_event": "20210419",
+      "reprocessed_and_reused_flag": "N",
+      "manufacturer_address_1": "",
+      "exemption_number": "",
+      "manufacturer_contact_zip_code": "",
+      "reporter_occupation_code": "OTHER",
+      "manufacturer_contact_plocal": "",
+      "noe_summarized": "1",
+      "manufacturer_contact_l_name": "",
+      "source_type": [
+        "HEALTH PROFESSIONAL"
+      ],
+      "distributor_zip_code_ext": "",
+      "manufacturer_g1_postal_code": "",
+      "manufacturer_g1_state": "",
+      "reporter_country_code": "US",
+      "manufacturer_contact_area_code": "",
+      "date_added": "20210604",
+      "manufacturer_contact_f_name": "",
+      "previous_use_code": "",
+      "device": [
+        {
+          "device_event_key": "",
+          "implant_flag": "",
+          "date_removed_flag": "",
+          "device_sequence_number": "839360",
+          "implant_date_year": "",
+          "date_removed_year": "",
+          "serviced_by_3rd_party_flag": "Y",
+          "date_received": "20210604",
+          "brand_name": "T:SLIM X2 INSULIN PUMP WITH CONTROL-IQ TECHNOLOGY",
+          "generic_name": "ALTERNATE CONTROLLER ENABLED INFUSION PUMP",
+          "manufacturer_d_name": "TANDEM DIABETES CARE",
+          "manufacturer_d_address_1": "11075 ROSELLE STREET",
+          "manufacturer_d_address_2": "",
+          "manufacturer_d_city": "SAN DIEGO",
+          "manufacturer_d_state": "CA",
+          "manufacturer_d_zip_code": "92121",
+          "manufacturer_d_zip_code_ext": "",
+          "manufacturer_d_country": "US",
+          "manufacturer_d_postal_code": "92121",
+          "device_operator": "I",
+          "model_number": "1002717",
+          "catalog_number": "1006402",
+          "lot_number": "",
+          "other_id_number": "",
+          "device_availability": "No",
+          "device_report_product_code": "QFG",
+          "device_age_text": "DA",
+          "device_evaluated_by_manufacturer": "",
+          "combination_product_flag": "N",
+          "udi_di": "00850006613762",
+          "udi_public": "00850006613762",
+          "openfda": {
+            "registration_number": [
+              "3013756811"
+            ],
+            "fei_number": [
+              "3013756811"
+            ],
+            "device_name": "Alternate Controller Enabled Insulin Infusion Pump",
+            "medical_specialty_description": "Clinical Chemistry",
+            "regulation_number": "880.5730",
+            "device_class": "2"
+          }
+        }
+      ],
+      "product_problems": [
+        "Adverse Event Without Identified Device or Use Problem",
+        "Adverse Event Without Identified Device or Use Problem"
+      ],
+      "reporter_state_code": "CA",
+      "manufacturer_zip_code": "",
+      "suppl_dates_mfr_received": "10/06/2021",
+      "mfr_report_type": "",
+      "manufacturer_contact_country": "",
+      "date_changed": "20250808",
+      "health_professional": "",
+      "summary_report_flag": "N",
+      "manufacturer_g1_zip_code_ext": "",
+      "manufacturer_contact_extension": "",
+      "manufacturer_city": "",
+      "manufacturer_contact_phone_number": "",
+      "patient": [
+        {
+          "patient_sequence_number": "1",
+          "date_received": "20210604",
+          "sequence_number_treatment": [
+            ""
+          ],
+          "sequence_number_outcome": [
+            "Death"
+          ],
+          "patient_age": "71 YR",
+          "patient_sex": "",
+          "patient_weight": "",
+          "patient_ethnicity": "",
+          "patient_race": "",
+          "patient_problems": [
+            "Insufficient Information",
+            "Insufficient Information"
+          ]
+        }
+      ],
+      "distributor_city": "",
+      "date_report": "20210604",
+      "initial_report_to_fda": "",
+      "distributor_state": "",
+      "event_key": "",
+      "manufacturer_g1_country": "",
+      "manufacturer_contact_city": "",
+      "mdr_report_key": "11939942",
+      "removal_correction_number": "",
+      "number_devices_in_event": "",
+      "date_manufacturer_received": "20210506",
+      "manufacturer_name": "",
+      "report_source_code": "Manufacturer report",
+      "remedial_action": [
+        ""
+      ],
+      "manufacturer_g1_zip_code": "",
+      "report_to_manufacturer": "",
+      "manufacturer_zip_code_ext": "",
+      "manufacturer_g1_name": "",
+      "adverse_event_flag": "Y",
+      "distributor_address_1": "",
+      "manufacturer_state": "",
+      "distributor_address_2": "",
+      "manufacturer_postal_code": "",
+      "single_use_flag": "",
+      "manufacturer_country": "",
+      "mdr_text": [
+        {
+          "mdr_text_key": "292074973",
+          "text_type_code": "Additional Manufacturer Narrative",
+          "patient_sequence_number": "0",
+          "text": "TANDEM QUALITY ENGINEER REVIEWED THE PUMP DATA AND CONCLUDED THE FOLLOWING: THE PUMP SUSPENDED INSULIN AND DID EVERYTHING APPROPRIATELY TO MITIGATE HYPOGLYCEMIA. ON 4/19/2021, THE USER APPEARS TO HAVE FILLED THEIR TUBING (30.19U) WITH MORE THAN THE USUAL AMOUNT (~10-20U), WHICH COULD LEAD TO A LOW BG EVENT. IN ADDITION, THE USER MANUALLY ENTERED A BG OF 89 MG/DL, AND DELIVERED A 3.24U BOLUS, WHEN THE CGM READ AROUND 46-49 MG/DL, WHICH COULD LEAD TO A LOW BG EVENT. ALL BASAL RATES WERE DELIVERED BASED OFF THE USER¿S PERSONAL PROFILE. NO SETTINGS CHANGES WERE MADE. THERE IS NO EVIDENCE THAT THE PUMP EXPERIENCED A MALFUNCTION OR FAILURE."
+        },
+        {
+          "mdr_text_key": "254299622",
+          "text_type_code": "Additional Manufacturer Narrative",
+          "patient_sequence_number": "1",
+          "text": "NO PRODUCT WAS RETURNED FOR EVALUATION. SHOULD NEW RELEVANT INFORMATION BECOME AVAILABLE, A SUPPLEMENTAL REPORT WILL BE SUBMITTED."
+        },
+        {
+          "mdr_text_key": "254299623",
+          "text_type_code": "Description of Event or Problem",
+          "patient_sequence_number": "1",
+          "text": "IT WAS REPORTED THAT THE CUSTOMER PASSED AWAY. CAUSE OF DEATH WAS NOT PROVIDED. CUSTOMER WAS USING PUMP AT THE TIME OF DEATH; HOWEVER, NO ADDITIONAL INFORMATION WAS PROVIDED."
+        }
+      ],
+      "number_patients_in_event": "",
+      "distributor_name": "",
+      "manufacturer_g1_address_1": "",
+      "distributor_zip_code": "",
+      "manufacturer_contact_postal_code": "",
+      "manufacturer_contact_exchange": "",
+      "manufacturer_contact_pcountry": "",
+      "suppl_dates_fda_received": "10/29/2021"
+    },
+    {
+      "manufacturer_contact_zip_ext": "",
+      "manufacturer_g1_address_2": "",
+      "event_location": "I",
+      "report_to_fda": "Y",
+      "manufacturer_contact_t_name": "",
+      "manufacturer_contact_state": "",
+      "manufacturer_link_flag": "Y",
+      "manufacturer_contact_address_2": "",
+      "manufacturer_g1_city": "",
+      "manufacturer_contact_address_1": "",
+      "manufacturer_contact_pcity": "",
+      "event_type": "Death",
+      "report_number": "3013756811-2021-61482",
+      "type_of_report": [
+        "Initial submission"
+      ],
+      "product_problem_flag": "N",
+      "date_received": "20210609",
+      "manufacturer_address_2": "",
+      "pma_pmn_number": "K201214",
+      "date_of_event": "20210418",
+      "reprocessed_and_reused_flag": "N",
+      "manufacturer_address_1": "",
+      "exemption_number": "",
+      "manufacturer_contact_zip_code": "",
+      "reporter_occupation_code": "OTHER",
+      "manufacturer_contact_plocal": "",
+      "noe_summarized": "1",
+      "manufacturer_contact_l_name": "",
+      "source_type": [
+        "COMPANY REPRESENTATIVE",
+        "HEALTH"
+      ],
+      "distributor_zip_code_ext": "",
+      "manufacturer_g1_postal_code": "",
+      "manufacturer_g1_state": "",
+      "reporter_country_code": "US",
+      "manufacturer_contact_area_code": "",
+      "date_added": "20210609",
+      "manufacturer_contact_f_name": "",
+      "previous_use_code": "",
+      "device": [
+        {
+          "device_event_key": "",
+          "implant_flag": "",
+          "date_removed_flag": "",
+          "device_sequence_number": "863428",
+          "implant_date_year": "",
+          "date_removed_year": "",
+          "serviced_by_3rd_party_flag": "Y",
+          "date_received": "20210609",
+          "brand_name": "T:SLIM X2 INSULIN PUMP WITH CONTROL-IQ TECHNOLOGY",
+          "generic_name": "ALTERNATE CONTROLLER ENABLED INFUSION PUMP",
+          "manufacturer_d_name": "TANDEM DIABETES CARE",
+          "manufacturer_d_address_1": "11075 ROSELLE STREET",
+          "manufacturer_d_address_2": "",
+          "manufacturer_d_city": "SAN DIEGO",
+          "manufacturer_d_state": "CA",
+          "manufacturer_d_zip_code": "92121",
+          "manufacturer_d_zip_code_ext": "",
+          "manufacturer_d_country": "US",
+          "manufacturer_d_postal_code": "92121",
+          "device_operator": "I",
+          "model_number": "1002717",
+          "catalog_number": "1006402",
+          "lot_number": "",
+          "other_id_number": "",
+          "device_availability": "No",
+          "device_report_product_code": "QFG",
+          "device_age_text": "",
+          "device_evaluated_by_manufacturer": "",
+          "combination_product_flag": "N",
+          "udi_di": "00850006613762",
+          "udi_public": "00850006613762",
+          "openfda": {
+            "registration_number": [
+              "3013756811"
+            ],
+            "fei_number": [
+              "3013756811"
+            ],
+            "device_name": "Alternate Controller Enabled Insulin Infusion Pump",
+            "medical_specialty_description": "Clinical Chemistry",
+            "regulation_number": "880.5730",
+            "device_class": "2"
+          }
+        }
+      ],
+      "product_problems": [
+        "Adverse Event Without Identified Device or Use Problem",
+        "Adverse Event Without Identified Device or Use Problem"
+      ],
+      "reporter_state_code": "FL",
+      "manufacturer_zip_code": "",
+      "suppl_dates_mfr_received": "",
+      "mfr_report_type": "Thirty-Day",
+      "manufacturer_contact_country": "",
+      "date_changed": "20250807",
+      "health_professional": "",
+      "summary_report_flag": "N",
+      "manufacturer_g1_zip_code_ext": "",
+      "manufacturer_contact_extension": "",
+      "manufacturer_city": "",
+      "manufacturer_contact_phone_number": "",
+      "patient": [
+        {
+          "patient_sequence_number": "1",
+          "date_received": "20210609",
+          "sequence_number_treatment": [
+            ""
+          ],
+          "sequence_number_outcome": [
+            "Death"
+          ],
+          "patient_age": "51 YR",
+          "patient_sex": "",
+          "patient_weight": "",
+          "patient_ethnicity": "",
+          "patient_race": "",
+          "patient_problems": [
+            "Hyperglycemia",
+            "Hyperglycemia"
+          ]
+        }
+      ],
+      "distributor_city": "",
+      "date_report": "20210609",
+      "initial_report_to_fda": "",
+      "distributor_state": "",
+      "event_key": "",
+      "manufacturer_g1_country": "",
+      "manufacturer_contact_city": "",
+      "mdr_report_key": "11968844",
+      "removal_correction_number": "",
+      "number_devices_in_event": "",
+      "date_manufacturer_received": "20210512",
+      "manufacturer_name": "",
+      "report_source_code": "Manufacturer report",
+      "remedial_action": [
+        ""
+      ],
+      "manufacturer_g1_zip_code": "",
+      "report_to_manufacturer": "",
+      "manufacturer_zip_code_ext": "",
+      "manufacturer_g1_name": "",
+      "adverse_event_flag": "Y",
+      "distributor_address_1": "",
+      "manufacturer_state": "",
+      "distributor_address_2": "",
+      "manufacturer_postal_code": "",
+      "single_use_flag": "",
+      "manufacturer_country": "",
+      "mdr_text": [
+        {
+          "mdr_text_key": "255201316",
+          "text_type_code": "Additional Manufacturer Narrative",
+          "patient_sequence_number": "1",
+          "text": "NO PRODUCT WAS RETURNED FOR EVALUATION. SHOULD NEW RELEVANT INFORMATION BECOME AVAILABLE, A SUPPLEMENTAL REPORT WILL BE SUBMITTED."
+        },
+        {
+          "mdr_text_key": "255201317",
+          "text_type_code": "Description of Event or Problem",
+          "patient_sequence_number": "1",
+          "text": "IT WAS REPORTED THAT THE CUSTOMER WENT TO THE EMERGENCY ROOM (ER) WITH BLOOD SUGAR (BG) LEVELS OVER 500 MG/DL. REPORTEDLY, CUSTOMER HAD FLUID IN THE ABDOMEN AND HAD NOT BEEN SEEING A HEALTHCARE PROVIDER REGULARLY REGARDING DIABETES MANAGEMENT. CUSTOMER PASSED AWAY TWO DAYS LATER. CAUSE OF DEATH WAS DUE TO SEPSIS AND ORGAN FAILURE. REVIEW OF PUMP DATA WAS PERFORMED BY TANDEM QUALITY ENGINEER. THERE IS NO INDICATION IN THE PUMP LOGS THAT THE PUMP EXPERIENCED A MALFUNCTION OR FAILURE, AND IT WAS VERIFIED THROUGH THE PUMP LOGS THAT THE PUMP WAS CONTINUING TO DELIVER INSULIN UNTIL THE BATTERY DEPLETED ON THE DAY PRIOR TO THE ER VISIT. THE PUMP WAS NOT IN USE ON THE DATE OF THE ER VISIT OR DATE OF DEATH."
+        }
+      ],
+      "number_patients_in_event": "",
+      "distributor_name": "",
+      "manufacturer_g1_address_1": "",
+      "distributor_zip_code": "",
+      "manufacturer_contact_postal_code": "",
+      "manufacturer_contact_exchange": "",
+      "manufacturer_contact_pcountry": "",
+      "suppl_dates_fda_received": ""
+    },
+    {
+      "manufacturer_contact_zip_ext": "",
+      "manufacturer_g1_address_2": "",
+      "event_location": "I",
+      "report_to_fda": "Y",
+      "manufacturer_contact_t_name": "",
+      "manufacturer_contact_state": "",
+      "manufacturer_link_flag": "Y",
+      "manufacturer_contact_address_2": "",
+      "manufacturer_g1_city": "",
+      "manufacturer_contact_address_1": "",
+      "manufacturer_contact_pcity": "",
+      "event_type": "Death",
+      "report_number": "3013756811-2021-61466",
+      "type_of_report": [
+        "Initial submission"
+      ],
+      "product_problem_flag": "N",
+      "date_received": "20210611",
+      "manufacturer_address_2": "",
+      "pma_pmn_number": "K201214",
+      "date_of_event": "20210512",
+      "reprocessed_and_reused_flag": "N",
+      "manufacturer_address_1": "",
+      "exemption_number": "",
+      "manufacturer_contact_zip_code": "",
+      "reporter_occupation_code": "OTHER",
+      "manufacturer_contact_plocal": "",
+      "noe_summarized": "1",
+      "manufacturer_contact_l_name": "",
+      "source_type": [
+        "COMPANY REPRESENTATIVE",
+        "HEALTH"
+      ],
+      "distributor_zip_code_ext": "",
+      "manufacturer_g1_postal_code": "",
+      "manufacturer_g1_state": "",
+      "reporter_country_code": "US",
+      "manufacturer_contact_area_code": "",
+      "date_added": "20210611",
+      "manufacturer_contact_f_name": "",
+      "previous_use_code": "",
+      "device": [
+        {
+          "device_event_key": "",
+          "implant_flag": "",
+          "date_removed_flag": "",
+          "device_sequence_number": "879767",
+          "implant_date_year": "",
+          "date_removed_year": "",
+          "serviced_by_3rd_party_flag": "Y",
+          "date_received": "20210611",
+          "brand_name": "T:SLIM X2 INSULIN PUMP WITH CONTROL-IQ TECHNOLOGY",
+          "generic_name": "ALTERNATE CONTROLLER ENABLED INFUSION PUMP",
+          "manufacturer_d_name": "TANDEM DIABETES CARE",
+          "manufacturer_d_address_1": "11075 ROSELLE STREET",
+          "manufacturer_d_address_2": "",
+          "manufacturer_d_city": "SAN DIEGO",
+          "manufacturer_d_state": "CA",
+          "manufacturer_d_zip_code": "92121",
+          "manufacturer_d_zip_code_ext": "",
+          "manufacturer_d_country": "US",
+          "manufacturer_d_postal_code": "92121",
+          "device_operator": "I",
+          "model_number": "1002717",
+          "catalog_number": "1006404",
+          "lot_number": "",
+          "other_id_number": "",
+          "device_availability": "No",
+          "device_report_product_code": "QFG",
+          "device_age_text": "",
+          "device_evaluated_by_manufacturer": "",
+          "combination_product_flag": "N",
+          "udi_di": "00850006613779",
+          "udi_public": "00850006613779",
+          "openfda": {
+            "registration_number": [
+              "3013756811"
+            ],
+            "fei_number": [
+              "3013756811"
+            ],
+            "device_name": "Alternate Controller Enabled Insulin Infusion Pump",
+            "medical_specialty_description": "Clinical Chemistry",
+            "regulation_number": "880.5730",
+            "device_class": "2"
+          }
+        }
+      ],
+      "product_problems": [
+        "Adverse Event Without Identified Device or Use Problem",
+        "Adverse Event Without Identified Device or Use Problem"
+      ],
+      "reporter_state_code": "",
+      "manufacturer_zip_code": "",
+      "suppl_dates_mfr_received": "",
+      "mfr_report_type": "Thirty-Day",
+      "manufacturer_contact_country": "",
+      "date_changed": "20250730",
+      "health_professional": "",
+      "summary_report_flag": "N",
+      "manufacturer_g1_zip_code_ext": "",
+      "manufacturer_contact_extension": "",
+      "manufacturer_city": "",
+      "manufacturer_contact_phone_number": "",
+      "patient": [
+        {
+          "patient_sequence_number": "1",
+          "date_received": "20210611",
+          "sequence_number_treatment": [
+            ""
+          ],
+          "sequence_number_outcome": [
+            "Death"
+          ],
+          "patient_age": "65 YR",
+          "patient_sex": "",
+          "patient_weight": "84",
+          "patient_ethnicity": "",
+          "patient_race": "",
+          "patient_problems": [
+            "Cardiac Arrest",
+            "Elevated ketones/Diabetic Ketoacidosis",
+            "Cardiac Arrest",
+            "Elevated ketones/Diabetic Ketoacidosis"
+          ]
+        }
+      ],
+      "distributor_city": "",
+      "date_report": "20210611",
+      "initial_report_to_fda": "",
+      "distributor_state": "",
+      "event_key": "",
+      "manufacturer_g1_country": "",
+      "manufacturer_contact_city": "",
+      "mdr_report_key": "11988043",
+      "removal_correction_number": "",
+      "number_devices_in_event": "",
+      "date_manufacturer_received": "20210513",
+      "manufacturer_name": "",
+      "report_source_code": "Manufacturer report",
+      "remedial_action": [
+        ""
+      ],
+      "manufacturer_g1_zip_code": "",
+      "report_to_manufacturer": "",
+      "manufacturer_zip_code_ext": "",
+      "manufacturer_g1_name": "",
+      "adverse_event_flag": "Y",
+      "distributor_address_1": "",
+      "manufacturer_state": "",
+      "distributor_address_2": "",
+      "manufacturer_postal_code": "",
+      "single_use_flag": "",
+      "manufacturer_country": "",
+      "mdr_text": [
+        {
+          "mdr_text_key": "255855996",
+          "text_type_code": "Additional Manufacturer Narrative",
+          "patient_sequence_number": "1",
+          "text": "NO PRODUCT WAS RETURNED FOR EVALUATION. SHOULD NEW RELEVANT INFORMATION BECOME AVAILABLE, A SUPPLEMENTAL REPORT WILL BE SUBMITTED."
+        },
+        {
+          "mdr_text_key": "255855997",
+          "text_type_code": "Description of Event or Problem",
+          "patient_sequence_number": "1",
+          "text": "IT WAS REPORTED THAT A (B)(6) YEAR OLD MALE CUSTOMER PASSED AWAY (B)(6) 2021. CAUSE OF DEATH WAS REPORTEDLY DUE TO CARDIAC ARREST AND DIABETIC KETOACIDOSIS. IT IS UNKNOWN IF THE CUSTOMER WAS USING THE PUMP AT THE TIME OF THE EVENT. MULTIPLE FOLLOW UP ATTEMPTS WERE MADE TO OBTAIN ADDITIONAL INFORMATION; HOWEVER, A RESPONSE WAS NOT RECEIVED. THERE WAS NO PUMP DATA AVAILABLE FOR THE DATE OF DEATH; HOWEVER, THE DATA THROUGH (B)(6) 2021 WAS REVIEWED BY A TANDEM QUALITY ENGINEER. ON (B)(6) 2021, AN INFUSION SET CHANGE OCCURRED APPROXIMATELY 6:30 PM WITH BGS RISING AFTERWARDS TO 400MG/DL. CGM USAGE STOPPED JUST PRIOR TO 2:00AM (B)(6) 2021."
+        }
+      ],
+      "number_patients_in_event": "",
+      "distributor_name": "",
+      "manufacturer_g1_address_1": "",
+      "distributor_zip_code": "",
+      "manufacturer_contact_postal_code": "",
+      "manufacturer_contact_exchange": "",
+      "manufacturer_contact_pcountry": "",
+      "suppl_dates_fda_received": ""
+    },
+    {
+      "manufacturer_contact_zip_ext": "",
+      "manufacturer_g1_address_2": "",
+      "event_location": "I",
+      "report_to_fda": "Y",
+      "manufacturer_contact_t_name": "",
+      "manufacturer_contact_state": "",
+      "manufacturer_link_flag": "Y",
+      "manufacturer_contact_address_2": "",
+      "manufacturer_g1_city": "",
+      "manufacturer_contact_address_1": "",
+      "manufacturer_contact_pcity": "",
+      "event_type": "Death",
+      "report_number": "3013756811-2021-71667",
+      "type_of_report": [
+        "Initial submission"
+      ],
+      "product_problem_flag": "N",
+      "date_received": "20210708",
+      "manufacturer_address_2": "",
+      "pma_pmn_number": "K201214",
+      "date_of_event": "20210602",
+      "reprocessed_and_reused_flag": "N",
+      "manufacturer_address_1": "",
+      "exemption_number": "",
+      "manufacturer_contact_zip_code": "",
+      "reporter_occupation_code": "OTHER",
+      "manufacturer_contact_plocal": "",
+      "noe_summarized": "1",
+      "manufacturer_contact_l_name": "",
+      "source_type": [
+        "COMPANY REPRESENTATIVE"
+      ],
+      "distributor_zip_code_ext": "",
+      "manufacturer_g1_postal_code": "",
+      "manufacturer_g1_state": "",
+      "reporter_country_code": "US",
+      "manufacturer_contact_area_code": "",
+      "date_added": "20210708",
+      "manufacturer_contact_f_name": "",
+      "previous_use_code": "",
+      "device": [
+        {
+          "device_event_key": "",
+          "implant_flag": "",
+          "date_removed_flag": "",
+          "device_sequence_number": "1029972",
+          "implant_date_year": "",
+          "date_removed_year": "",
+          "serviced_by_3rd_party_flag": "Y",
+          "date_received": "20210708",
+          "brand_name": "T:SLIM X2 INSULIN PUMP WITH CONTROL-IQ TECHNOLOGY",
+          "generic_name": "ALTERNATE CONTROLLER ENABLED INFUSION PUMP",
+          "manufacturer_d_name": "TANDEM DIABETES CARE",
+          "manufacturer_d_address_1": "11075 ROSELLE STREET",
+          "manufacturer_d_address_2": "",
+          "manufacturer_d_city": "SAN DIEGO",
+          "manufacturer_d_state": "CA",
+          "manufacturer_d_zip_code": "92121",
+          "manufacturer_d_zip_code_ext": "",
+          "manufacturer_d_country": "US",
+          "manufacturer_d_postal_code": "92121",
+          "device_operator": "I",
+          "model_number": "1002717",
+          "catalog_number": "1006404",
+          "lot_number": "",
+          "other_id_number": "",
+          "device_availability": "No",
+          "device_report_product_code": "QFG",
+          "device_age_text": "",
+          "device_evaluated_by_manufacturer": "",
+          "combination_product_flag": "N",
+          "udi_di": "00850006613779",
+          "udi_public": "00850006613779",
+          "openfda": {
+            "registration_number": [
+              "3013756811"
+            ],
+            "fei_number": [
+              "3013756811"
+            ],
+            "device_name": "Alternate Controller Enabled Insulin Infusion Pump",
+            "medical_specialty_description": "Clinical Chemistry",
+            "regulation_number": "880.5730",
+            "device_class": "2"
+          }
+        }
+      ],
+      "product_problems": [
+        "Adverse Event Without Identified Device or Use Problem",
+        "Adverse Event Without Identified Device or Use Problem"
+      ],
+      "reporter_state_code": "AZ",
+      "manufacturer_zip_code": "",
+      "suppl_dates_mfr_received": "",
+      "mfr_report_type": "Thirty-Day",
+      "manufacturer_contact_country": "",
+      "date_changed": "20250826",
+      "health_professional": "",
+      "summary_report_flag": "N",
+      "manufacturer_g1_zip_code_ext": "",
+      "manufacturer_contact_extension": "",
+      "manufacturer_city": "",
+      "manufacturer_contact_phone_number": "",
+      "patient": [
+        {
+          "patient_sequence_number": "1",
+          "date_received": "20210708",
+          "sequence_number_treatment": [
+            ""
+          ],
+          "sequence_number_outcome": [
+            "Death"
+          ],
+          "patient_age": "48 YR",
+          "patient_sex": "",
+          "patient_weight": "",
+          "patient_ethnicity": "",
+          "patient_race": "",
+          "patient_problems": [
+            "Insufficient Information",
+            "Insufficient Information"
+          ]
+        }
+      ],
+      "distributor_city": "",
+      "date_report": "20210708",
+      "initial_report_to_fda": "",
+      "distributor_state": "",
+      "event_key": "",
+      "manufacturer_g1_country": "",
+      "manufacturer_contact_city": "",
+      "mdr_report_key": "12139272",
+      "removal_correction_number": "",
+      "number_devices_in_event": "",
+      "date_manufacturer_received": "20210610",
+      "manufacturer_name": "",
+      "report_source_code": "Manufacturer report",
+      "remedial_action": [
+        ""
+      ],
+      "manufacturer_g1_zip_code": "",
+      "report_to_manufacturer": "",
+      "manufacturer_zip_code_ext": "",
+      "manufacturer_g1_name": "",
+      "adverse_event_flag": "Y",
+      "distributor_address_1": "",
+      "manufacturer_state": "",
+      "distributor_address_2": "",
+      "manufacturer_postal_code": "",
+      "single_use_flag": "",
+      "manufacturer_country": "",
+      "mdr_text": [
+        {
+          "mdr_text_key": "260601265",
+          "text_type_code": "Additional Manufacturer Narrative",
+          "patient_sequence_number": "1",
+          "text": "NO PRODUCT WAS RETURNED FOR EVALUATION. SHOULD NEW RELEVANT INFORMATION BECOME AVAILABLE, A SUPPLEMENTAL REPORT WILL BE SUBMITTED."
+        },
+        {
+          "mdr_text_key": "260601266",
+          "text_type_code": "Description of Event or Problem",
+          "patient_sequence_number": "1",
+          "text": "IT WAS REPORTED THAT THE CUSTOMER PASSED AWAY ON (B)(6) 2021. WE WERE TOLD THE CUSTOMER WAS WEARING PUMP AT THE TIME OF THE EVENT, HOWEVER, THE CAUSE OF DEATH WAS NOT PROVIDED. AT THIS TIME WE DO NOT HAVE THE PUMP RETURNED FOR EVALUATION."
+        }
+      ],
+      "number_patients_in_event": "",
+      "distributor_name": "",
+      "manufacturer_g1_address_1": "",
+      "distributor_zip_code": "",
+      "manufacturer_contact_postal_code": "",
+      "manufacturer_contact_exchange": "",
+      "manufacturer_contact_pcountry": "",
+      "suppl_dates_fda_received": ""
+    },
+    {
+      "manufacturer_contact_zip_ext": "",
+      "manufacturer_g1_address_2": "",
+      "event_location": "I",
+      "report_to_fda": "Y",
+      "manufacturer_contact_t_name": "",
+      "manufacturer_contact_state": "",
+      "manufacturer_link_flag": "Y",
+      "manufacturer_contact_address_2": "",
+      "manufacturer_g1_city": "",
+      "manufacturer_contact_address_1": "",
+      "manufacturer_contact_pcity": "",
+      "event_type": "Death",
+      "report_number": "3013756811-2021-78095",
+      "type_of_report": [
+        "Initial submission",
+        "Followup"
+      ],
+      "product_problem_flag": "N",
+      "date_received": "20210720",
+      "manufacturer_address_2": "",
+      "pma_pmn_number": "K201214",
+      "date_of_event": "20210524",
+      "reprocessed_and_reused_flag": "N",
+      "manufacturer_address_1": "",
+      "exemption_number": "",
+      "manufacturer_contact_zip_code": "",
+      "reporter_occupation_code": "OTHER",
+      "manufacturer_contact_plocal": "",
+      "noe_summarized": "1",
+      "manufacturer_contact_l_name": "",
+      "source_type": [
+        "COMPANY REPRESENTATIVE"
+      ],
+      "distributor_zip_code_ext": "",
+      "manufacturer_g1_postal_code": "",
+      "manufacturer_g1_state": "",
+      "reporter_country_code": "US",
+      "manufacturer_contact_area_code": "",
+      "date_added": "20210720",
+      "manufacturer_contact_f_name": "",
+      "previous_use_code": "",
+      "device": [
+        {
+          "device_event_key": "",
+          "implant_flag": "",
+          "date_removed_flag": "",
+          "device_sequence_number": "1092777",
+          "implant_date_year": "",
+          "date_removed_year": "",
+          "serviced_by_3rd_party_flag": "Y",
+          "date_received": "20210720",
+          "brand_name": "T:SLIM X2 INSULIN PUMP WITH CONTROL-IQ TECHNOLOGY",
+          "generic_name": "ALTERNATE CONTROLLER ENABLED INFUSION PUMP",
+          "manufacturer_d_name": "TANDEM DIABETES CARE",
+          "manufacturer_d_address_1": "11075 ROSELLE STREET",
+          "manufacturer_d_address_2": "",
+          "manufacturer_d_city": "SAN DIEGO",
+          "manufacturer_d_state": "CA",
+          "manufacturer_d_zip_code": "92121",
+          "manufacturer_d_zip_code_ext": "",
+          "manufacturer_d_country": "US",
+          "manufacturer_d_postal_code": "92121",
+          "device_operator": "I",
+          "model_number": "1002717",
+          "catalog_number": "1000886",
+          "lot_number": "",
+          "other_id_number": "",
+          "device_availability": "Device was returned to manufacturer",
+          "date_returned_to_manufacturer": "20210907",
+          "device_report_product_code": "QFG",
+          "device_age_text": "DA",
+          "device_evaluated_by_manufacturer": "",
+          "combination_product_flag": "N",
+          "udi_di": "00853052007264",
+          "udi_public": "00853052007264",
+          "openfda": {
+            "registration_number": [
+              "3013756811"
+            ],
+            "fei_number": [
+              "3013756811"
+            ],
+            "device_name": "Alternate Controller Enabled Insulin Infusion Pump",
+            "medical_specialty_description": "Clinical Chemistry",
+            "regulation_number": "880.5730",
+            "device_class": "2"
+          }
+        }
+      ],
+      "product_problems": [
+        "Adverse Event Without Identified Device or Use Problem",
+        "Adverse Event Without Identified Device or Use Problem"
+      ],
+      "reporter_state_code": "",
+      "manufacturer_zip_code": "",
+      "suppl_dates_mfr_received": "09/20/2021",
+      "mfr_report_type": "",
+      "manufacturer_contact_country": "",
+      "date_changed": "20250808",
+      "health_professional": "",
+      "summary_report_flag": "N",
+      "manufacturer_g1_zip_code_ext": "",
+      "manufacturer_contact_extension": "",
+      "manufacturer_city": "",
+      "manufacturer_contact_phone_number": "",
+      "patient": [
+        {
+          "patient_sequence_number": "1",
+          "date_received": "20210720",
+          "sequence_number_treatment": [
+            ""
+          ],
+          "sequence_number_outcome": [
+            "Death"
+          ],
+          "patient_age": "66 YR",
+          "patient_sex": "",
+          "patient_weight": "",
+          "patient_ethnicity": "",
+          "patient_race": "",
+          "patient_problems": [
+            "Hypoglycemia",
+            "Hypoglycemia"
+          ]
+        }
+      ],
+      "distributor_city": "",
+      "date_report": "20210720",
+      "initial_report_to_fda": "",
+      "distributor_state": "",
+      "event_key": "",
+      "manufacturer_g1_country": "",
+      "manufacturer_contact_city": "",
+      "mdr_report_key": "12199167",
+      "removal_correction_number": "",
+      "number_devices_in_event": "",
+      "date_manufacturer_received": "20210621",
+      "manufacturer_name": "",
+      "report_source_code": "Manufacturer report",
+      "remedial_action": [
+        ""
+      ],
+      "manufacturer_g1_zip_code": "",
+      "report_to_manufacturer": "",
+      "manufacturer_zip_code_ext": "",
+      "manufacturer_g1_name": "",
+      "adverse_event_flag": "Y",
+      "distributor_address_1": "",
+      "manufacturer_state": "",
+      "distributor_address_2": "",
+      "manufacturer_postal_code": "",
+      "single_use_flag": "",
+      "manufacturer_country": "",
+      "mdr_text": [
+        {
+          "mdr_text_key": "292075675",
+          "text_type_code": "Additional Manufacturer Narrative",
+          "patient_sequence_number": "0",
+          "text": "TANDEM QUALITY ENGINEER EVALUATED PUMP DATA AND CONCLUDED THE FOLLOWING: ALL BASAL RATES WERE DELIVERED PER THE USER¿S PERSONAL PROFILE. NO SETTINGS CHANGES WERE MADE. BASED ON THE DATA OUTLINED IN THE HISTORY LOGS, THE ASSIGNABLE ROOT CAUSE FOR THIS EVENT COULD NOT BE DETERMINED. THERE IS NO EVIDENCE THAT THE PUMP EXPERIENCED A MALFUNCTION OR FAILURE."
+        },
+        {
+          "mdr_text_key": "262536431",
+          "text_type_code": "Additional Manufacturer Narrative",
+          "patient_sequence_number": "1",
+          "text": "THE DEVICE IS EXPECTED TO BE RETURNED; HOWEVER, THE DEVICE HAS NOT YET BEEN RECEIVED. A SUPPLEMENTAL REPORT WILL BE SUBMITTED IF THE DEVICE IS RECEIVED AND EVALUATION IS PERFORMED."
+        },
+        {
+          "mdr_text_key": "262536432",
+          "text_type_code": "Description of Event or Problem",
+          "patient_sequence_number": "1",
+          "text": "IT WAS REPORTED THAT THE CUSTOMER PASSED AWAY. CAUSE OF DEATH WAS REPORTED AS HYPOGLYCEMIA SECONDARY TO RESPIRATORY INFECTION AND UNDERLYING DIABETES. OTHER CONTRIBUTING CONDITIONS INCLUDED GRAVES DISEASE, ULCERATIVE COLITIS, PROSTATE CANCER AND DEPRESSION. A ROOT CAUSE INVESTIGATION WILL BE CONDUCTED ONCE THE INSULIN PUMP IS RETURNED."
+        }
+      ],
+      "number_patients_in_event": "",
+      "distributor_name": "",
+      "manufacturer_g1_address_1": "",
+      "distributor_zip_code": "",
+      "manufacturer_contact_postal_code": "",
+      "manufacturer_contact_exchange": "",
+      "manufacturer_contact_pcountry": "",
+      "suppl_dates_fda_received": "10/19/2021"
+    },
+    {
+      "manufacturer_contact_zip_ext": "",
+      "manufacturer_g1_address_2": "",
+      "event_location": "I",
+      "report_to_fda": "Y",
+      "manufacturer_contact_t_name": "",
+      "manufacturer_contact_state": "",
+      "manufacturer_link_flag": "Y",
+      "manufacturer_contact_address_2": "",
+      "manufacturer_g1_city": "",
+      "manufacturer_contact_address_1": "",
+      "manufacturer_contact_pcity": "",
+      "event_type": "Death",
+      "report_number": "3013756811-2021-78090",
+      "type_of_report": [
+        "Initial submission",
+        "Followup"
+      ],
+      "product_problem_flag": "N",
+      "date_received": "20210723",
+      "manufacturer_address_2": "",
+      "pma_pmn_number": "K201214",
+      "date_of_event": "20210618",
+      "reprocessed_and_reused_flag": "N",
+      "manufacturer_address_1": "",
+      "exemption_number": "",
+      "manufacturer_contact_zip_code": "",
+      "reporter_occupation_code": "OTHER",
+      "manufacturer_contact_plocal": "",
+      "noe_summarized": "1",
+      "manufacturer_contact_l_name": "",
+      "source_type": [
+        "COMPANY REPRESENTATIVE",
+        "HEALTH"
+      ],
+      "distributor_zip_code_ext": "",
+      "manufacturer_g1_postal_code": "",
+      "manufacturer_g1_state": "",
+      "reporter_country_code": "US",
+      "manufacturer_contact_area_code": "",
+      "date_added": "20210723",
+      "manufacturer_contact_f_name": "",
+      "previous_use_code": "",
+      "device": [
+        {
+          "device_event_key": "",
+          "implant_flag": "",
+          "date_removed_flag": "",
+          "device_sequence_number": "1117888",
+          "implant_date_year": "",
+          "date_removed_year": "",
+          "serviced_by_3rd_party_flag": "Y",
+          "date_received": "20210723",
+          "brand_name": "T:SLIM X2 INSULIN PUMP WITH CONTROL-IQ TECHNOLOGY",
+          "generic_name": "ALTERNATE CONTROLLER ENABLED INFUSION PUMP",
+          "manufacturer_d_name": "TANDEM DIABETES CARE",
+          "manufacturer_d_address_1": "11075 ROSELLE STREET",
+          "manufacturer_d_address_2": "",
+          "manufacturer_d_city": "SAN DIEGO",
+          "manufacturer_d_state": "CA",
+          "manufacturer_d_zip_code": "92121",
+          "manufacturer_d_zip_code_ext": "",
+          "manufacturer_d_country": "US",
+          "manufacturer_d_postal_code": "92121",
+          "device_operator": "I",
+          "model_number": "1002717",
+          "catalog_number": "1006404",
+          "lot_number": "",
+          "other_id_number": "",
+          "device_availability": "No",
+          "device_report_product_code": "QFG",
+          "device_age_text": "DA",
+          "device_evaluated_by_manufacturer": "",
+          "combination_product_flag": "N",
+          "udi_di": "00850006613779",
+          "udi_public": "00850006613779",
+          "openfda": {
+            "registration_number": [
+              "3013756811"
+            ],
+            "fei_number": [
+              "3013756811"
+            ],
+            "device_name": "Alternate Controller Enabled Insulin Infusion Pump",
+            "medical_specialty_description": "Clinical Chemistry",
+            "regulation_number": "880.5730",
+            "device_class": "2"
+          }
+        }
+      ],
+      "product_problems": [
+        "Adverse Event Without Identified Device or Use Problem",
+        "Adverse Event Without Identified Device or Use Problem"
+      ],
+      "reporter_state_code": "NV",
+      "manufacturer_zip_code": "",
+      "suppl_dates_mfr_received": "08/04/2021",
+      "mfr_report_type": "",
+      "manufacturer_contact_country": "",
+      "date_changed": "20250801",
+      "health_professional": "",
+      "summary_report_flag": "N",
+      "manufacturer_g1_zip_code_ext": "",
+      "manufacturer_contact_extension": "",
+      "manufacturer_city": "",
+      "manufacturer_contact_phone_number": "",
+      "patient": [
+        {
+          "patient_sequence_number": "1",
+          "date_received": "20210723",
+          "sequence_number_treatment": [
+            ""
+          ],
+          "sequence_number_outcome": [
+            "Death"
+          ],
+          "patient_age": "68 YR",
+          "patient_sex": "",
+          "patient_weight": "",
+          "patient_ethnicity": "",
+          "patient_race": "",
+          "patient_problems": [
+            "Insufficient Information",
+            "Insufficient Information"
+          ]
+        }
+      ],
+      "distributor_city": "",
+      "date_report": "20210723",
+      "initial_report_to_fda": "",
+      "distributor_state": "",
+      "event_key": "",
+      "manufacturer_g1_country": "",
+      "manufacturer_contact_city": "",
+      "mdr_report_key": "12219545",
+      "removal_correction_number": "",
+      "number_devices_in_event": "",
+      "date_manufacturer_received": "20210623",
+      "manufacturer_name": "",
+      "report_source_code": "Manufacturer report",
+      "remedial_action": [
+        ""
+      ],
+      "manufacturer_g1_zip_code": "",
+      "report_to_manufacturer": "",
+      "manufacturer_zip_code_ext": "",
+      "manufacturer_g1_name": "",
+      "adverse_event_flag": "Y",
+      "distributor_address_1": "",
+      "manufacturer_state": "",
+      "distributor_address_2": "",
+      "manufacturer_postal_code": "",
+      "single_use_flag": "",
+      "manufacturer_country": "",
+      "mdr_text": [
+        {
+          "mdr_text_key": "263207141",
+          "text_type_code": "Additional Manufacturer Narrative",
+          "patient_sequence_number": "1",
+          "text": "NO PRODUCT WAS RETURNED FOR EVALUATION. SHOULD NEW RELEVANT INFORMATION BECOME AVAILABLE, A SUPPLEMENTAL REPORT WILL BE SUBMITTED."
+        },
+        {
+          "mdr_text_key": "263207142",
+          "text_type_code": "Description of Event or Problem",
+          "patient_sequence_number": "1",
+          "text": "IT WAS REPORTED THAT THE CUSTOMER PASSED AWAY. CAUSE OF DEATH IS UNKNOWN. THE PUMP HAS NOT BEEN RETURNED; HOWEVER, TANDEM EXPECTS TO RECEIVE AN UPLOAD OF THE PUMP¿S HISTORY LOG FOR REVIEW."
+        },
+        {
+          "mdr_text_key": "292517728",
+          "text_type_code": "Additional Manufacturer Narrative",
+          "patient_sequence_number": "0",
+          "text": "REVIEW OF THE PUMP DOWNLOAD SHOWS INCREASED INSULIN DELIVERY IN RESPONSE TO PERSISTENT HYPERGLYCEMIA AS VERIFIED BY CARTRIDGE DECREASE IN FILL, BOTH THROUGH MANUAL BOLUSES AS WELL AS AUTOMATED INCREASES IN BASAL RATE AND AUTOMATED BOLUSES, SHOWING PUMP AND ALGORITHM FUNCTIONED AS INTENDED. BASED ON CONTINUED HYPERGLYCEMIA DESPITE INCREASED INSULIN DELIVERY, THE UNDERLYING CAUSE WAS LIKELY INFUSION SET CANNULA WAS NOT IN PLACE OR NOT INSERTED PROPERLY."
+        }
+      ],
+      "number_patients_in_event": "",
+      "distributor_name": "",
+      "manufacturer_g1_address_1": "",
+      "distributor_zip_code": "",
+      "manufacturer_contact_postal_code": "",
+      "manufacturer_contact_exchange": "",
+      "manufacturer_contact_pcountry": "",
+      "suppl_dates_fda_received": "08/10/2021"
+    },
+    {
+      "manufacturer_contact_zip_ext": "",
+      "manufacturer_g1_address_2": "",
+      "event_location": "I",
+      "report_to_fda": "Y",
+      "manufacturer_contact_t_name": "",
+      "manufacturer_contact_state": "",
+      "manufacturer_link_flag": "Y",
+      "manufacturer_contact_address_2": "",
+      "manufacturer_g1_city": "",
+      "manufacturer_contact_address_1": "",
+      "manufacturer_contact_pcity": "",
+      "event_type": "Death",
+      "report_number": "3013756811-2021-85570",
+      "type_of_report": [
+        "Initial submission",
+        "Followup"
+      ],
+      "product_problem_flag": "N",
+      "date_received": "20210805",
+      "manufacturer_address_2": "",
+      "pma_pmn_number": "K201214",
+      "date_of_event": "20210705",
+      "reprocessed_and_reused_flag": "N",
+      "manufacturer_address_1": "",
+      "exemption_number": "",
+      "manufacturer_contact_zip_code": "",
+      "reporter_occupation_code": "OTHER",
+      "manufacturer_contact_plocal": "",
+      "noe_summarized": "1",
+      "manufacturer_contact_l_name": "",
+      "source_type": [
+        "COMPANY REPRESENTATIVE",
+        "HEALTH"
+      ],
+      "distributor_zip_code_ext": "",
+      "manufacturer_g1_postal_code": "",
+      "manufacturer_g1_state": "",
+      "reporter_country_code": "US",
+      "manufacturer_contact_area_code": "",
+      "date_added": "20210805",
+      "manufacturer_contact_f_name": "",
+      "previous_use_code": "",
+      "device": [
+        {
+          "device_event_key": "",
+          "implant_flag": "",
+          "date_removed_flag": "",
+          "device_sequence_number": "1177562",
+          "implant_date_year": "",
+          "date_removed_year": "",
+          "serviced_by_3rd_party_flag": "Y",
+          "date_received": "20210805",
+          "brand_name": "T:SLIM X2 INSULIN PUMP WITH CONTROL-IQ TECHNOLOGY",
+          "generic_name": "ALTERNATE CONTROLLER ENABLED INFUSION PUMP",
+          "manufacturer_d_name": "TANDEM DIABETES CARE",
+          "manufacturer_d_address_1": "11075 ROSELLE STREET",
+          "manufacturer_d_address_2": "",
+          "manufacturer_d_city": "SAN DIEGO",
+          "manufacturer_d_state": "CA",
+          "manufacturer_d_zip_code": "92121",
+          "manufacturer_d_zip_code_ext": "",
+          "manufacturer_d_country": "US",
+          "manufacturer_d_postal_code": "92121",
+          "device_operator": "I",
+          "model_number": "1002717",
+          "catalog_number": "1006404",
+          "lot_number": "",
+          "other_id_number": "",
+          "device_availability": "Yes",
+          "device_report_product_code": "QFG",
+          "device_age_text": "DA",
+          "device_evaluated_by_manufacturer": "",
+          "combination_product_flag": "N",
+          "udi_di": "00850006613779",
+          "udi_public": "00850006613779",
+          "openfda": {
+            "registration_number": [
+              "3013756811"
+            ],
+            "fei_number": [
+              "3013756811"
+            ],
+            "device_name": "Alternate Controller Enabled Insulin Infusion Pump",
+            "medical_specialty_description": "Clinical Chemistry",
+            "regulation_number": "880.5730",
+            "device_class": "2"
+          }
+        }
+      ],
+      "product_problems": [
+        "Adverse Event Without Identified Device or Use Problem",
+        "Adverse Event Without Identified Device or Use Problem"
+      ],
+      "reporter_state_code": "LA",
+      "manufacturer_zip_code": "",
+      "suppl_dates_mfr_received": "08/06/2021",
+      "mfr_report_type": "",
+      "manufacturer_contact_country": "",
+      "date_changed": "20250808",
+      "health_professional": "",
+      "summary_report_flag": "N",
+      "manufacturer_g1_zip_code_ext": "",
+      "manufacturer_contact_extension": "",
+      "manufacturer_city": "",
+      "manufacturer_contact_phone_number": "",
+      "patient": [
+        {
+          "patient_sequence_number": "1",
+          "date_received": "20210805",
+          "sequence_number_treatment": [
+            ""
+          ],
+          "sequence_number_outcome": [
+            "Death"
+          ],
+          "patient_age": "32 YR",
+          "patient_sex": "",
+          "patient_weight": "",
+          "patient_ethnicity": "",
+          "patient_race": "",
+          "patient_problems": [
+            "Hypoglycemia",
+            "Hypoglycemia"
+          ]
+        }
+      ],
+      "distributor_city": "",
+      "date_report": "20210805",
+      "initial_report_to_fda": "",
+      "distributor_state": "",
+      "event_key": "",
+      "manufacturer_g1_country": "",
+      "manufacturer_contact_city": "",
+      "mdr_report_key": "12283947",
+      "removal_correction_number": "",
+      "number_devices_in_event": "",
+      "date_manufacturer_received": "20210706",
+      "manufacturer_name": "",
+      "report_source_code": "Manufacturer report",
+      "remedial_action": [
+        ""
+      ],
+      "manufacturer_g1_zip_code": "",
+      "report_to_manufacturer": "",
+      "manufacturer_zip_code_ext": "",
+      "manufacturer_g1_name": "",
+      "adverse_event_flag": "Y",
+      "distributor_address_1": "",
+      "manufacturer_state": "",
+      "distributor_address_2": "",
+      "manufacturer_postal_code": "",
+      "single_use_flag": "",
+      "manufacturer_country": "",
+      "mdr_text": [
+        {
+          "mdr_text_key": "265267785",
+          "text_type_code": "Additional Manufacturer Narrative",
+          "patient_sequence_number": "1",
+          "text": "THE DEVICE IS EXPECTED TO BE RETURNED; HOWEVER, THE DEVICE HAS NOT YET BEEN RECEIVED. A SUPPLEMENTAL REPORT WILL BE SUBMITTED IF THE DEVICE IS RECEIVED AND EVALUATION IS PERFORMED."
+        },
+        {
+          "mdr_text_key": "265267786",
+          "text_type_code": "Description of Event or Problem",
+          "patient_sequence_number": "1",
+          "text": "IT WAS REPORTED THAT THE CUSTOMER PASSED AWAY. REPORTEDLY, CUSTOMER EXPERIENCED A BG OF 13 MG/DL AND SUBSEQUENTLY PASSED AWAY. NO ADDITIONAL INFORMATION WAS PROVIDED. THE PUMP IS EXPECTED TO BE RETURNED AND A PUMP DATA REVIEW WILL BE PERFORMED."
+        },
+        {
+          "mdr_text_key": "292075155",
+          "text_type_code": "Additional Manufacturer Narrative",
+          "patient_sequence_number": "0",
+          "text": "(B)(6) YEAR OLD MALE PASSED AWAY IN THE MIDDLE OF THE NIGHT. THE LAST AUTOMATED BOLUS WAS GIVEN ON (B)(6) 2021 AT 6:00 PM. USER PROGRAMMED A BOLUS FOR CARBOHYDRATE AND CORRECTION ON (B)(6) 2021 AT 1:39 AM THAT WAS LIMITED BY THE BOLUS CALCULATOR DUE TO INSULIN-ON-BOARD. USER THEN COMPLETED TUBING PRIME AS PART OF A CARTRIDGE CHANGE PROCESS WITH MAXIMUM FILL AMOUNT OF 30.19 UNITS AT 2:44 AM, AND THEN REPEATED THIS MAXIMUM PRIME OF 30.19 UNITS AGAIN AT 2:55 AM. PUMP WAS PROGRAMMED TO BEEP AND VIBRATE DURING THE FILL PROCESS, TO ALERT USER OF THE FILL PROCESS. AFTER THIS THERE WERE NO ADDITIONAL BOLUS INSULIN DOSES DELIVERED. CGM GLUCOSE BEGAN TO DROP AT 3:00 AM, INSULIN WAS AUTOMATICALLY SUSPENDED BY THE PUMP FOR ONE HOUR, AND CGM VALUE ROSE TO 86 MG/DL. IT IS UNKNOWN WHETHER THE USER TOOK CARBOHYDRATES AT THAT TIME. INSULIN DELIVERY WAS AGAIN AUTOMATICALLY SUSPENDED AT 4:40 AM DUE TO DECREASING CGM VALUES, UNTIL THEY WERE CONTINUALLY REPORTED AT 40 MG/DL AND THEN STOPPED READING AT 6:15 AM. NUMEROUS CONTROL IQ LOW ALERTS WERE TRIGGERED IN ADDITION TO THE CGM LOW THRESHOLD ALERT (USER SET AT 80 MG/DL) WHICH WERE SENT TO THE USER THROUGHOUT THIS PERIOD. POSSIBLE USE OF A NASAL SPRAY WAS REPORTED, WHICH MAY HAVE BEEN NASAL GLUCAGON AS PART OF AN ATTEMPT AT HYPOGLYCEMIA RESCUE. WE DO NOT KNOW IF THE USER WAS CONNECTED TO THE PUMP DURING ONE OR BOTH OF THE 30.19 UNIT TUBE PRIMING EVENTS. PUMP EVALUATION FOUND THE PUMP AND CONTROL IQ ALGORITHM WERE WORKING AS DESIGNED."
+        }
+      ],
+      "number_patients_in_event": "",
+      "distributor_name": "",
+      "manufacturer_g1_address_1": "",
+      "distributor_zip_code": "",
+      "manufacturer_contact_postal_code": "",
+      "manufacturer_contact_exchange": "",
+      "manufacturer_contact_pcountry": "",
+      "suppl_dates_fda_received": "08/10/2021"
+    },
+    {
+      "manufacturer_contact_zip_ext": "",
+      "manufacturer_g1_address_2": "",
+      "event_location": "",
+      "report_to_fda": "Y",
+      "manufacturer_contact_t_name": "",
+      "manufacturer_contact_state": "CA",
+      "manufacturer_link_flag": "Y",
+      "manufacturer_contact_address_2": "",
+      "manufacturer_g1_city": "",
+      "manufacturer_contact_address_1": "",
+      "manufacturer_contact_pcity": "85840114",
+      "event_type": "Death",
+      "report_number": "3013756811-2021-144174",
+      "type_of_report": [
+        "Initial submission",
+        "Followup"
+      ],
+      "product_problem_flag": "N",
+      "date_received": "20211230",
+      "manufacturer_address_2": "",
+      "pma_pmn_number": "K201214",
+      "date_of_event": "20211124",
+      "reprocessed_and_reused_flag": "N",
+      "manufacturer_address_1": "",
+      "exemption_number": "",
+      "manufacturer_contact_zip_code": "92121",
+      "reporter_occupation_code": "OTHER",
+      "manufacturer_contact_plocal": "8584011451",
+      "noe_summarized": "1",
+      "manufacturer_contact_l_name": "TRIER",
+      "source_type": [
+        "Health Professional"
+      ],
+      "distributor_zip_code_ext": "",
+      "manufacturer_g1_postal_code": "",
+      "manufacturer_g1_state": "",
+      "reporter_country_code": "US",
+      "manufacturer_contact_area_code": "858",
+      "date_added": "20211230",
+      "manufacturer_contact_f_name": "MICK",
+      "device_date_of_manufacturer": "20210501",
+      "previous_use_code": "R",
+      "device": [
+        {
+          "device_event_key": "",
+          "implant_flag": "",
+          "date_removed_flag": "",
+          "device_sequence_number": "2017388",
+          "implant_date_year": "",
+          "date_removed_year": "",
+          "serviced_by_3rd_party_flag": "Y",
+          "date_received": "20211230",
+          "brand_name": "T:SLIM X2 INSULIN PUMP WITH CONTROL-IQ TECHNOLOGY",
+          "generic_name": "ALTERNATE CONTROLLER ENABLED INFUSION PUMP",
+          "manufacturer_d_name": "TANDEM DIABETES CARE",
+          "manufacturer_d_address_1": "11075 ROSELLE STREET",
+          "manufacturer_d_address_2": "",
+          "manufacturer_d_city": "SAN DIEGO",
+          "manufacturer_d_state": "CA",
+          "manufacturer_d_zip_code": "92121",
+          "manufacturer_d_zip_code_ext": "",
+          "manufacturer_d_country": "US",
+          "manufacturer_d_postal_code": "92121",
+          "device_operator": "",
+          "model_number": "1000354",
+          "catalog_number": "1006408",
+          "lot_number": "",
+          "other_id_number": "",
+          "device_availability": "Device was returned to manufacturer",
+          "device_report_product_code": "QFG",
+          "device_age_text": "DA",
+          "device_evaluated_by_manufacturer": "Y",
+          "combination_product_flag": "N",
+          "udi_di": "00850006613793",
+          "udi_public": "00850006613793",
+          "openfda": {
+            "registration_number": [
+              "3013756811"
+            ],
+            "fei_number": [
+              "3013756811"
+            ],
+            "device_name": "Alternate Controller Enabled Insulin Infusion Pump",
+            "medical_specialty_description": "Clinical Chemistry",
+            "regulation_number": "880.5730",
+            "device_class": "2"
+          }
+        }
+      ],
+      "product_problems": [
+        "Adverse Event Without Identified Device or Use Problem",
+        "Adverse Event Without Identified Device or Use Problem"
+      ],
+      "reporter_state_code": "NV",
+      "manufacturer_zip_code": "",
+      "suppl_dates_mfr_received": "03/03/2022",
+      "mfr_report_type": "Thirty-Day",
+      "manufacturer_contact_country": "US",
+      "date_changed": "20250808",
+      "health_professional": "N",
+      "summary_report_flag": "N",
+      "manufacturer_g1_zip_code_ext": "",
+      "manufacturer_contact_extension": "",
+      "manufacturer_city": "",
+      "manufacturer_contact_phone_number": "8584",
+      "patient": [
+        {
+          "patient_sequence_number": "1",
+          "date_received": "20211230",
+          "sequence_number_treatment": [
+            ""
+          ],
+          "sequence_number_outcome": [
+            "Death"
+          ],
+          "patient_age": "39 YR",
+          "patient_sex": "Female",
+          "patient_weight": "",
+          "patient_ethnicity": "Non Hispanic",
+          "patient_race": "",
+          "patient_problems": [
+            "Insufficient Information",
+            "Insufficient Information"
+          ]
+        }
+      ],
+      "distributor_city": "",
+      "date_report": "20211202",
+      "initial_report_to_fda": "Yes",
+      "distributor_state": "",
+      "event_key": "",
+      "manufacturer_g1_country": "",
+      "manufacturer_contact_city": "SAN DIEGO",
+      "mdr_report_key": "13119242",
+      "removal_correction_number": "",
+      "number_devices_in_event": "",
+      "date_manufacturer_received": "20211202",
+      "manufacturer_name": "",
+      "report_source_code": "Manufacturer report",
+      "remedial_action": [
+        ""
+      ],
+      "manufacturer_g1_zip_code": "",
+      "report_to_manufacturer": "",
+      "manufacturer_zip_code_ext": "",
+      "manufacturer_g1_name": "",
+      "adverse_event_flag": "Y",
+      "distributor_address_1": "",
+      "manufacturer_state": "",
+      "distributor_address_2": "",
+      "manufacturer_postal_code": "",
+      "single_use_flag": "N",
+      "manufacturer_country": "",
+      "mdr_text": [
+        {
+          "mdr_text_key": "292074864",
+          "text_type_code": "Additional Manufacturer Narrative",
+          "patient_sequence_number": "0",
+          "text": "AN INVESTIGATION OF THE RETURNED PUMP WAS COMPLETED AND NO FAILURES WERE IDENTIFIED. IN ADDITION, AN INVESTIGATION OF THE PUMP DATA LOGS WAS COMPLETED. BASED ON THE REVIEW CONDUCTED, THERE IS NO EVIDENCE THAT THE PUMP EXPERIENCED A MALFUNCTION OR FAILURE."
+        },
+        {
+          "mdr_text_key": "282975477",
+          "text_type_code": "Description of Event or Problem",
+          "patient_sequence_number": "0",
+          "text": "IT WAS REPORTED THAT THE CUSTOMER PASSED AWAY. CAUSE OF DEATH HAD NOT YET BEEN DETERMINED AT THE TIME OF THE REPORT, AS THE AUTOPSY WAS NOT YET COMPLETED. THE PUMP IS EXPECTED TO BE RETURNED FOR EVALUATION AND A PUMP DATA REVIEW WILL BE PERFORMED. FOLLOW UP REPORT WILL BE SUBMITTED ACCORDINGLY."
+        },
+        {
+          "mdr_text_key": "282975537",
+          "text_type_code": "Additional Manufacturer Narrative",
+          "patient_sequence_number": "0",
+          "text": "THE DEVICE IS EXPECTED TO BE RETURNED; HOWEVER, THE DEVICE HAS NOT YET BEEN RECEIVED. A SUPPLEMENTAL REPORT WILL BE SUBMITTED IF THE DEVICE IS RECEIVED AND EVALUATION IS PERFORMED."
+        }
+      ],
+      "number_patients_in_event": "",
+      "distributor_name": "",
+      "manufacturer_g1_address_1": "",
+      "distributor_zip_code": "",
+      "manufacturer_contact_postal_code": "92121",
+      "manufacturer_contact_exchange": "858",
+      "manufacturer_contact_pcountry": "",
+      "suppl_dates_fda_received": "03/21/2022"
+    },
+    {
+      "manufacturer_contact_zip_ext": "",
+      "manufacturer_g1_address_2": "",
+      "event_location": "",
+      "report_to_fda": "Y",
+      "manufacturer_contact_t_name": "",
+      "manufacturer_contact_state": "CA",
+      "manufacturer_link_flag": "Y",
+      "manufacturer_contact_address_2": "",
+      "manufacturer_g1_city": "",
+      "manufacturer_contact_address_1": "",
+      "manufacturer_contact_pcity": "85840114",
+      "event_type": "Death",
+      "report_number": "3013756811-2022-06081",
+      "type_of_report": [
+        "Initial submission",
+        "Followup"
+      ],
+      "product_problem_flag": "N",
+      "date_received": "20220128",
+      "manufacturer_address_2": "",
+      "pma_pmn_number": "K201214",
+      "date_of_event": "20211228",
+      "reprocessed_and_reused_flag": "N",
+      "manufacturer_address_1": "",
+      "exemption_number": "",
+      "manufacturer_contact_zip_code": "92121",
+      "reporter_occupation_code": "OTHER",
+      "manufacturer_contact_plocal": "8584011451",
+      "noe_summarized": "1",
+      "manufacturer_contact_l_name": "TRIER",
+      "source_type": [
+        "Health Professional",
+        "Company representation"
+      ],
+      "distributor_zip_code_ext": "",
+      "manufacturer_g1_postal_code": "",
+      "manufacturer_g1_state": "",
+      "reporter_country_code": "US",
+      "manufacturer_contact_area_code": "858",
+      "date_added": "20220128",
+      "manufacturer_contact_f_name": "MICK",
+      "device_date_of_manufacturer": "20211001",
+      "previous_use_code": "R",
+      "device": [
+        {
+          "device_event_key": "",
+          "implant_flag": "",
+          "date_removed_flag": "",
+          "device_sequence_number": "1510450",
+          "implant_date_year": "",
+          "date_removed_year": "",
+          "serviced_by_3rd_party_flag": "Y",
+          "date_received": "20220128",
+          "brand_name": "T:SLIM X2 INSULIN PUMP WITH CONTROL-IQ TECHNOLOGY",
+          "generic_name": "ALTERNATE CONTROLLER ENABLED INFUSION PUMP",
+          "manufacturer_d_name": "TANDEM DIABETES CARE",
+          "manufacturer_d_address_1": "11075 ROSELLE STREET",
+          "manufacturer_d_address_2": "",
+          "manufacturer_d_city": "SAN DIEGO",
+          "manufacturer_d_state": "CA",
+          "manufacturer_d_zip_code": "92121",
+          "manufacturer_d_zip_code_ext": "",
+          "manufacturer_d_country": "US",
+          "manufacturer_d_postal_code": "92121",
+          "device_operator": "",
+          "model_number": "1002717",
+          "catalog_number": "1006404",
+          "lot_number": "",
+          "other_id_number": "",
+          "device_availability": "No",
+          "device_report_product_code": "QFG",
+          "device_age_text": "DA",
+          "device_evaluated_by_manufacturer": "R",
+          "combination_product_flag": "N",
+          "udi_di": "00850006613779",
+          "udi_public": "00850006613779",
+          "openfda": {
+            "registration_number": [
+              "3013756811"
+            ],
+            "fei_number": [
+              "3013756811"
+            ],
+            "device_name": "Alternate Controller Enabled Insulin Infusion Pump",
+            "medical_specialty_description": "Clinical Chemistry",
+            "regulation_number": "880.5730",
+            "device_class": "2"
+          }
+        }
+      ],
+      "product_problems": [
+        "Adverse Event Without Identified Device or Use Problem",
+        "Adverse Event Without Identified Device or Use Problem"
+      ],
+      "reporter_state_code": "KY",
+      "manufacturer_zip_code": "",
+      "suppl_dates_mfr_received": "01/31/2022",
+      "mfr_report_type": "Thirty-Day",
+      "manufacturer_contact_country": "US",
+      "date_changed": "20250808",
+      "health_professional": "N",
+      "summary_report_flag": "N",
+      "manufacturer_g1_zip_code_ext": "",
+      "manufacturer_contact_extension": "",
+      "manufacturer_city": "",
+      "manufacturer_contact_phone_number": "8584",
+      "patient": [
+        {
+          "patient_sequence_number": "1",
+          "date_received": "20220128",
+          "sequence_number_treatment": [
+            ""
+          ],
+          "sequence_number_outcome": [
+            "Death"
+          ],
+          "patient_age": "56 YR",
+          "patient_sex": "Female",
+          "patient_weight": "",
+          "patient_ethnicity": "Non Hispanic",
+          "patient_race": "",
+          "patient_problems": [
+            "Hyperglycemia",
+            "Hyperglycemia"
+          ]
+        }
+      ],
+      "distributor_city": "",
+      "date_report": "20220128",
+      "initial_report_to_fda": "Yes",
+      "distributor_state": "",
+      "event_key": "",
+      "manufacturer_g1_country": "",
+      "manufacturer_contact_city": "SAN DIEGO",
+      "mdr_report_key": "13385622",
+      "removal_correction_number": "",
+      "number_devices_in_event": "",
+      "date_manufacturer_received": "20211229",
+      "manufacturer_name": "",
+      "report_source_code": "Manufacturer report",
+      "remedial_action": [
+        ""
+      ],
+      "manufacturer_g1_zip_code": "",
+      "report_to_manufacturer": "",
+      "manufacturer_zip_code_ext": "",
+      "manufacturer_g1_name": "",
+      "adverse_event_flag": "Y",
+      "distributor_address_1": "",
+      "manufacturer_state": "",
+      "distributor_address_2": "",
+      "manufacturer_postal_code": "",
+      "single_use_flag": "N",
+      "manufacturer_country": "",
+      "mdr_text": [
+        {
+          "mdr_text_key": "284630746",
+          "text_type_code": "Description of Event or Problem",
+          "patient_sequence_number": "0",
+          "text": "IT WAS REPORTED THAT THE CUSTOMER PASSED AWAY. REPORTEDLY, THE CUSTOMER¿S BLOOD GLUCOSE WAS OVER 400 MG/DL. CAUSE OF DEATH WAS NOT PROVIDED. REVIEW OF PUMP DATA WAS PERFORMED BY TANDEM AND THERE IS NO EVIDENCE THAT THE PUMP EXPERIENCED A MALFUNCTION OR FAILURE."
+        },
+        {
+          "mdr_text_key": "284630913",
+          "text_type_code": "Additional Manufacturer Narrative",
+          "patient_sequence_number": "0",
+          "text": "NO PRODUCT WAS RETURNED FOR EVALUATION. SHOULD NEW RELEVANT INFORMATION BECOME AVAILABLE, A SUPPLEMENTAL REPORT WILL BE SUBMITTED."
+        }
+      ],
+      "number_patients_in_event": "",
+      "distributor_name": "",
+      "manufacturer_g1_address_1": "",
+      "distributor_zip_code": "",
+      "manufacturer_contact_postal_code": "92121",
+      "manufacturer_contact_exchange": "858",
+      "manufacturer_contact_pcountry": "",
+      "suppl_dates_fda_received": "01/31/2022"
+    },
+    {
+      "manufacturer_contact_zip_ext": "",
+      "manufacturer_g1_address_2": "",
+      "event_location": "",
+      "report_to_fda": "Y",
+      "manufacturer_contact_t_name": "",
+      "manufacturer_contact_state": "CA",
+      "manufacturer_link_flag": "Y",
+      "manufacturer_contact_address_2": "",
+      "manufacturer_g1_city": "",
+      "manufacturer_contact_address_1": "",
+      "manufacturer_contact_pcity": "85840114",
+      "event_type": "Death",
+      "report_number": "3013756811-2022-18574",
+      "type_of_report": [
+        "Initial submission"
+      ],
+      "product_problem_flag": "N",
+      "date_received": "20220211",
+      "manufacturer_address_2": "",
+      "pma_pmn_number": "K201214",
+      "date_of_event": "20220114",
+      "reprocessed_and_reused_flag": "N",
+      "manufacturer_address_1": "",
+      "exemption_number": "",
+      "manufacturer_contact_zip_code": "92121",
+      "reporter_occupation_code": "OTHER",
+      "manufacturer_contact_plocal": "8584011451",
+      "noe_summarized": "1",
+      "manufacturer_contact_l_name": "TRIER",
+      "source_type": [
+        "Company representation"
+      ],
+      "distributor_zip_code_ext": "",
+      "manufacturer_g1_postal_code": "",
+      "manufacturer_g1_state": "",
+      "reporter_country_code": "US",
+      "manufacturer_contact_area_code": "858",
+      "date_added": "20220211",
+      "manufacturer_contact_f_name": "MICK",
+      "device_date_of_manufacturer": "20211201",
+      "previous_use_code": "R",
+      "device": [
+        {
+          "device_event_key": "",
+          "implant_flag": "",
+          "date_removed_flag": "",
+          "device_sequence_number": "73736",
+          "implant_date_year": "",
+          "date_removed_year": "",
+          "serviced_by_3rd_party_flag": "Y",
+          "date_received": "20220211",
+          "brand_name": "T:SLIM X2 INSULIN PUMP WITH CONTROL-IQ TECHNOLOGY",
+          "generic_name": "ALTERNATE CONTROLLER ENABLED INFUSION PUMP",
+          "manufacturer_d_name": "TANDEM DIABETES CARE",
+          "manufacturer_d_address_1": "11075 ROSELLE STREET",
+          "manufacturer_d_address_2": "",
+          "manufacturer_d_city": "SAN DIEGO",
+          "manufacturer_d_state": "CA",
+          "manufacturer_d_zip_code": "92121",
+          "manufacturer_d_zip_code_ext": "",
+          "manufacturer_d_country": "US",
+          "manufacturer_d_postal_code": "92121",
+          "device_operator": "",
+          "model_number": "1002717",
+          "catalog_number": "1006402",
+          "lot_number": "",
+          "other_id_number": "",
+          "device_availability": "Yes",
+          "device_report_product_code": "QFG",
+          "device_age_text": "",
+          "device_evaluated_by_manufacturer": "R",
+          "combination_product_flag": "N",
+          "udi_di": "00850006613762",
+          "udi_public": "00850006613762",
+          "openfda": {
+            "registration_number": [
+              "3013756811"
+            ],
+            "fei_number": [
+              "3013756811"
+            ],
+            "device_name": "Alternate Controller Enabled Insulin Infusion Pump",
+            "medical_specialty_description": "Clinical Chemistry",
+            "regulation_number": "880.5730",
+            "device_class": "2"
+          }
+        }
+      ],
+      "product_problems": [
+        "Adverse Event Without Identified Device or Use Problem",
+        "Adverse Event Without Identified Device or Use Problem"
+      ],
+      "reporter_state_code": "CA",
+      "manufacturer_zip_code": "",
+      "suppl_dates_mfr_received": "",
+      "mfr_report_type": "Thirty-Day",
+      "manufacturer_contact_country": "US",
+      "date_changed": "20250808",
+      "health_professional": "",
+      "summary_report_flag": "N",
+      "manufacturer_g1_zip_code_ext": "",
+      "manufacturer_contact_extension": "",
+      "manufacturer_city": "",
+      "manufacturer_contact_phone_number": "8584",
+      "patient": [
+        {
+          "patient_sequence_number": "1",
+          "date_received": "20220211",
+          "sequence_number_treatment": [
+            ""
+          ],
+          "sequence_number_outcome": [
+            "Death"
+          ],
+          "patient_age": "67 YR",
+          "patient_sex": "Male",
+          "patient_weight": "",
+          "patient_ethnicity": "Non Hispanic",
+          "patient_race": "",
+          "patient_problems": [
+            "Hyperglycemia",
+            "Hyperglycemia"
+          ]
+        }
+      ],
+      "distributor_city": "",
+      "date_report": "20220211",
+      "initial_report_to_fda": "Yes",
+      "distributor_state": "",
+      "event_key": "",
+      "manufacturer_g1_country": "",
+      "manufacturer_contact_city": "SAN DIEGO",
+      "mdr_report_key": "13518365",
+      "removal_correction_number": "",
+      "number_devices_in_event": "",
+      "date_manufacturer_received": "20220114",
+      "manufacturer_name": "",
+      "report_source_code": "Manufacturer report",
+      "remedial_action": [
+        ""
+      ],
+      "manufacturer_g1_zip_code": "",
+      "report_to_manufacturer": "",
+      "manufacturer_zip_code_ext": "",
+      "manufacturer_g1_name": "",
+      "adverse_event_flag": "Y",
+      "distributor_address_1": "",
+      "manufacturer_state": "",
+      "distributor_address_2": "",
+      "manufacturer_postal_code": "",
+      "single_use_flag": "N",
+      "manufacturer_country": "",
+      "mdr_text": [
+        {
+          "mdr_text_key": "285503931",
+          "text_type_code": "Description of Event or Problem",
+          "patient_sequence_number": "0",
+          "text": "IT WAS REPORTED THAT THE CUSTOMER PASSED AWAY. REPORTEDLY, THE CUSTOMER EXPERIENCED AN ELEVATED BLOOD GLUCOSE LEVEL. NO ADDITIONAL INFORMATION WAS PROVIDED. THE PUMP IS EXPECTED TO BE RETURNED FOR EVALUATION AND A PUMP DATA REVIEW WILL BE PERFORMED. FOLLOW UP REPORT WILL BE SUBMITTED ACCORDINGLY."
+        },
+        {
+          "mdr_text_key": "285503932",
+          "text_type_code": "Additional Manufacturer Narrative",
+          "patient_sequence_number": "0",
+          "text": "THE DEVICE IS EXPECTED TO BE RETURNED; HOWEVER, THE DEVICE HAS NOT YET BEEN RECEIVED. A SUPPLEMENTAL REPORT WILL BE SUBMITTED IF THE DEVICE IS RECEIVED AND EVALUATION IS PERFORMED. DEVICE NOT RETURNED."
+        }
+      ],
+      "number_patients_in_event": "",
+      "distributor_name": "",
+      "manufacturer_g1_address_1": "",
+      "distributor_zip_code": "",
+      "manufacturer_contact_postal_code": "92121",
+      "manufacturer_contact_exchange": "858",
+      "manufacturer_contact_pcountry": "",
+      "suppl_dates_fda_received": ""
+    },
+    {
+      "manufacturer_contact_zip_ext": "",
+      "manufacturer_g1_address_2": "",
+      "event_location": "",
+      "report_to_fda": "Y",
+      "manufacturer_contact_t_name": "",
+      "manufacturer_contact_state": "CA",
+      "manufacturer_link_flag": "Y",
+      "manufacturer_contact_address_2": "",
+      "manufacturer_g1_city": "",
+      "manufacturer_contact_address_1": "",
+      "manufacturer_contact_pcity": "85840114",
+      "event_type": "Death",
+      "report_number": "3013756811-2022-17285",
+      "type_of_report": [
+        "Initial submission",
+        "Followup"
+      ],
+      "product_problem_flag": "N",
+      "date_received": "20220218",
+      "manufacturer_address_2": "",
+      "pma_pmn_number": "K201214",
+      "date_of_event": "20220121",
+      "reprocessed_and_reused_flag": "N",
+      "manufacturer_address_1": "",
+      "exemption_number": "",
+      "manufacturer_contact_zip_code": "92121",
+      "reporter_occupation_code": "OTHER",
+      "manufacturer_contact_plocal": "8584011451",
+      "noe_summarized": "1",
+      "manufacturer_contact_l_name": "TRIER",
+      "source_type": [
+        "Health Professional",
+        "Company representation"
+      ],
+      "distributor_zip_code_ext": "",
+      "manufacturer_g1_postal_code": "",
+      "manufacturer_g1_state": "",
+      "reporter_country_code": "US",
+      "manufacturer_contact_area_code": "858",
+      "date_added": "20220218",
+      "manufacturer_contact_f_name": "MICK",
+      "device_date_of_manufacturer": "20200801",
+      "previous_use_code": "R",
+      "device": [
+        {
+          "device_event_key": "",
+          "implant_flag": "",
+          "date_removed_flag": "",
+          "device_sequence_number": "16565",
+          "implant_date_year": "",
+          "date_removed_year": "",
+          "serviced_by_3rd_party_flag": "Y",
+          "date_received": "20220218",
+          "brand_name": "T:SLIM X2 INSULIN PUMP WITH CONTROL-IQ TECHNOLOGY",
+          "generic_name": "ALTERNATE CONTROLLER ENABLED INFUSION PUMP",
+          "manufacturer_d_name": "TANDEM DIABETES CARE",
+          "manufacturer_d_address_1": "11075 ROSELLE STREET",
+          "manufacturer_d_address_2": "",
+          "manufacturer_d_city": "SAN DIEGO",
+          "manufacturer_d_state": "CA",
+          "manufacturer_d_zip_code": "92121",
+          "manufacturer_d_zip_code_ext": "",
+          "manufacturer_d_country": "US",
+          "manufacturer_d_postal_code": "92121",
+          "device_operator": "",
+          "model_number": "1002717",
+          "catalog_number": "1006402",
+          "lot_number": "",
+          "other_id_number": "",
+          "device_availability": "Device was returned to manufacturer",
+          "device_report_product_code": "QFG",
+          "device_age_text": "DA",
+          "device_evaluated_by_manufacturer": "Y",
+          "combination_product_flag": "N",
+          "udi_di": "00850006613762",
+          "udi_public": "00850006613762",
+          "openfda": {
+            "registration_number": [
+              "3013756811"
+            ],
+            "fei_number": [
+              "3013756811"
+            ],
+            "device_name": "Alternate Controller Enabled Insulin Infusion Pump",
+            "medical_specialty_description": "Clinical Chemistry",
+            "regulation_number": "880.5730",
+            "device_class": "2"
+          }
+        }
+      ],
+      "product_problems": [
+        "Adverse Event Without Identified Device or Use Problem",
+        "Adverse Event Without Identified Device or Use Problem"
+      ],
+      "reporter_state_code": "NY",
+      "manufacturer_zip_code": "",
+      "suppl_dates_mfr_received": "09/08/2022",
+      "mfr_report_type": "Thirty-Day",
+      "manufacturer_contact_country": "US",
+      "date_changed": "20250807",
+      "health_professional": "N",
+      "summary_report_flag": "N",
+      "manufacturer_g1_zip_code_ext": "",
+      "manufacturer_contact_extension": "",
+      "manufacturer_city": "",
+      "manufacturer_contact_phone_number": "8584",
+      "patient": [
+        {
+          "patient_sequence_number": "1",
+          "date_received": "20220218",
+          "sequence_number_treatment": [
+            ""
+          ],
+          "sequence_number_outcome": [
+            "Death"
+          ],
+          "patient_age": "24 YR",
+          "patient_sex": "Female",
+          "patient_weight": "64 KG",
+          "patient_ethnicity": "Non Hispanic",
+          "patient_race": "",
+          "patient_problems": [
+            "Hyperglycemia",
+            "Hyperglycemia"
+          ]
+        }
+      ],
+      "distributor_city": "",
+      "date_report": "20220929",
+      "initial_report_to_fda": "Yes",
+      "distributor_state": "",
+      "event_key": "",
+      "manufacturer_g1_country": "",
+      "manufacturer_contact_city": "SAN DIEGO",
+      "mdr_report_key": "13562068",
+      "removal_correction_number": "",
+      "number_devices_in_event": "",
+      "date_manufacturer_received": "20220122",
+      "manufacturer_name": "",
+      "report_source_code": "Manufacturer report",
+      "remedial_action": [
+        ""
+      ],
+      "manufacturer_g1_zip_code": "",
+      "report_to_manufacturer": "",
+      "manufacturer_zip_code_ext": "",
+      "manufacturer_g1_name": "",
+      "adverse_event_flag": "Y",
+      "distributor_address_1": "",
+      "manufacturer_state": "",
+      "distributor_address_2": "",
+      "manufacturer_postal_code": "",
+      "single_use_flag": "N",
+      "manufacturer_country": "",
+      "mdr_text": [
+        {
+          "mdr_text_key": "285842999",
+          "text_type_code": "Additional Manufacturer Narrative",
+          "patient_sequence_number": "0",
+          "text": "THE DEVICE IS EXPECTED TO BE RETURNED; HOWEVER, THE DEVICE HAS NOT YET BEEN RECEIVED. A SUPPLEMENTAL REPORT WILL BE SUBMITTED IF THE DEVICE IS RECEIVED, AND EVALUATION IS PERFORMED."
+        },
+        {
+          "mdr_text_key": "285843002",
+          "text_type_code": "Description of Event or Problem",
+          "patient_sequence_number": "0",
+          "text": "IT WAS REPORTED THAT THE CUSTOMER PASSED AWAY. REPORTEDLY, THE CUSTOMER HAD AN ELEVATED BLOOD GLUCOSE LEVEL PRIOR TO DEATH; HOWEVER, CAUSE OF DEATH HAD NOT YET BEEN DETERMINED AT THE TIME OF THE REPORT, AS AUTOPSY WAS NOT YET COMPLETED. THE PUMP IS EXPECTED TO BE RETURNED FOR EVALUATION AND A PUMP DATA REVIEW WILL BE PERFORMED. FOLLOW UP REPORT WILL BE SUBMITTED ACCORDINGLY."
+        },
+        {
+          "mdr_text_key": "330685361",
+          "text_type_code": "Additional Manufacturer Narrative",
+          "patient_sequence_number": "0",
+          "text": "THE FAILURE INVESTIGATION HAS BEEN COMPLETED. THE PUMP DECLARED MULTIPLE CARTRIDGE ALARMS ON THE MORNING OF(B)(6) 2022 BEGINNING AT 8:24 AM, STOPPING INSULIN DELIVERY. FROM 7:56 AM TO 10:31 AM, THE USER¿S CONTINUOUS GLUCOSE MONITOR (CGM) VALUE ROSE FROM 81 MG/DL TO 285 MG/DL. THE CUSTOMER LAST ACKNOWLEDGED THESE ALARMS AT 10:13AM, AFTER WHICH THERE WAS NO FURTHER USER INTERACTION WITH THE DEVICE. THE PUMP CONTINUED TO ALARM EVERY 3 MINUTES TO INDICATE THAT THE PUMP WAS STILL IN AN ALARM STATE. AT 11:31 AM, THE USER RECEIVED A CGM ALERT, INDICATING THEIR GLUCOSE READING (73 MG/DL) WAS BELOW THE USER THRESHOLD (75 MG/DL). AT 11:36 AM, A CGM ALERT (CGM LOW ALERT) FOR A READING OF 55 MG/DL WAS ENUNCIATED. FROM 11:37 AM ONWARDS, THE SCREEN TURNED ON EVERY 3 MINUTES AND GAVE AN AUDIBLE ALARM SOUND TO INDICATE THE PUMP WAS STILL IN AN ALARM STATE, AND ALSO INDICATED IT WAS STILL IN A CGM ALERT STATE. FROM 11:51 AM TO 1:31 PM, THE USER¿S BG STAYED AT 40 MG/DL OR BELOW. BASED ON THE ANALYSIS, THE CUSTOMER'S GLUCOSE READINGS ARE OBSERVED TO BE DECREASING TO HYPOGLYCEMIC LEVELS BEGINNING AT 10:31AM ON (B)(6) 2022, EVEN THOUGH INSULIN DELIVERY WAS SUSPENDED AT 8:24 AM DUE TO THE ALARM STATE. THE PUMP WAS NOT IN USE AT THE TIME OF THE LOW BLOOD SUGAR."
+        }
+      ],
+      "number_patients_in_event": "",
+      "distributor_name": "",
+      "manufacturer_g1_address_1": "",
+      "distributor_zip_code": "",
+      "manufacturer_contact_postal_code": "92121",
+      "manufacturer_contact_exchange": "858",
+      "manufacturer_contact_pcountry": "",
+      "suppl_dates_fda_received": "09/30/2022"
+    },
+    {
+      "manufacturer_contact_zip_ext": "",
+      "manufacturer_g1_address_2": "",
+      "event_location": "",
+      "report_to_fda": "Y",
+      "manufacturer_contact_t_name": "",
+      "manufacturer_contact_state": "CA",
+      "manufacturer_link_flag": "Y",
+      "manufacturer_contact_address_2": "",
+      "manufacturer_g1_city": "",
+      "manufacturer_contact_address_1": "",
+      "manufacturer_contact_pcity": "85840114",
+      "event_type": "Death",
+      "report_number": "3013756811-2022-17286",
+      "type_of_report": [
+        "Initial submission"
+      ],
+      "product_problem_flag": "N",
+      "date_received": "20220302",
+      "manufacturer_address_2": "",
+      "pma_pmn_number": "K201214",
+      "date_of_event": "20220129",
+      "reprocessed_and_reused_flag": "N",
+      "manufacturer_address_1": "",
+      "exemption_number": "",
+      "manufacturer_contact_zip_code": "92121",
+      "reporter_occupation_code": "OTHER",
+      "manufacturer_contact_plocal": "8584011451",
+      "noe_summarized": "1",
+      "manufacturer_contact_l_name": "TRIER",
+      "source_type": [
+        "Health Professional"
+      ],
+      "distributor_zip_code_ext": "",
+      "manufacturer_g1_postal_code": "",
+      "manufacturer_g1_state": "",
+      "reporter_country_code": "US",
+      "manufacturer_contact_area_code": "858",
+      "date_added": "20220302",
+      "manufacturer_contact_f_name": "MICK",
+      "device_date_of_manufacturer": "20211001",
+      "previous_use_code": "R",
+      "device": [
+        {
+          "device_event_key": "",
+          "implant_flag": "",
+          "date_removed_flag": "",
+          "device_sequence_number": "1873127",
+          "implant_date_year": "",
+          "date_removed_year": "",
+          "serviced_by_3rd_party_flag": "Y",
+          "date_received": "20220302",
+          "brand_name": "T:SLIM X2 INSULIN PUMP WITH CONTROL-IQ TECHNOLOGY",
+          "generic_name": "ALTERNATE CONTROLLER ENABLED INFUSION PUMP",
+          "manufacturer_d_name": "TANDEM DIABETES CARE",
+          "manufacturer_d_address_1": "11075 ROSELLE STREET",
+          "manufacturer_d_address_2": "",
+          "manufacturer_d_city": "SAN DIEGO",
+          "manufacturer_d_state": "CA",
+          "manufacturer_d_zip_code": "92121",
+          "manufacturer_d_zip_code_ext": "",
+          "manufacturer_d_country": "US",
+          "manufacturer_d_postal_code": "92121",
+          "device_operator": "",
+          "model_number": "1002717",
+          "catalog_number": "1006402",
+          "lot_number": "",
+          "other_id_number": "",
+          "device_availability": "No",
+          "device_report_product_code": "QFG",
+          "device_age_text": "",
+          "device_evaluated_by_manufacturer": "R",
+          "combination_product_flag": "N",
+          "udi_di": "00850006613762",
+          "udi_public": "00850006613762",
+          "openfda": {
+            "registration_number": [
+              "3013756811"
+            ],
+            "fei_number": [
+              "3013756811"
+            ],
+            "device_name": "Alternate Controller Enabled Insulin Infusion Pump",
+            "medical_specialty_description": "Clinical Chemistry",
+            "regulation_number": "880.5730",
+            "device_class": "2"
+          }
+        }
+      ],
+      "product_problems": [
+        "Adverse Event Without Identified Device or Use Problem",
+        "Adverse Event Without Identified Device or Use Problem"
+      ],
+      "reporter_state_code": "",
+      "manufacturer_zip_code": "",
+      "suppl_dates_mfr_received": "",
+      "mfr_report_type": "Thirty-Day",
+      "manufacturer_contact_country": "US",
+      "date_changed": "20250801",
+      "health_professional": "",
+      "summary_report_flag": "N",
+      "manufacturer_g1_zip_code_ext": "",
+      "manufacturer_contact_extension": "",
+      "manufacturer_city": "",
+      "manufacturer_contact_phone_number": "8584",
+      "patient": [
+        {
+          "patient_sequence_number": "1",
+          "date_received": "20220302",
+          "sequence_number_treatment": [
+            ""
+          ],
+          "sequence_number_outcome": [
+            "Death"
+          ],
+          "patient_age": "67 YR",
+          "patient_sex": "Female",
+          "patient_weight": "61 KG",
+          "patient_ethnicity": "Non Hispanic",
+          "patient_race": "",
+          "patient_problems": [
+            "Hypoglycemia",
+            "Hypoglycemia"
+          ]
+        }
+      ],
+      "distributor_city": "",
+      "date_report": "20220302",
+      "initial_report_to_fda": "Yes",
+      "distributor_state": "",
+      "event_key": "",
+      "manufacturer_g1_country": "",
+      "manufacturer_contact_city": "SAN DIEGO",
+      "mdr_report_key": "13653587",
+      "removal_correction_number": "",
+      "number_devices_in_event": "",
+      "date_manufacturer_received": "20220131",
+      "manufacturer_name": "",
+      "report_source_code": "Manufacturer report",
+      "remedial_action": [
+        ""
+      ],
+      "manufacturer_g1_zip_code": "",
+      "report_to_manufacturer": "",
+      "manufacturer_zip_code_ext": "",
+      "manufacturer_g1_name": "",
+      "adverse_event_flag": "Y",
+      "distributor_address_1": "",
+      "manufacturer_state": "",
+      "distributor_address_2": "",
+      "manufacturer_postal_code": "",
+      "single_use_flag": "N",
+      "manufacturer_country": "",
+      "mdr_text": [
+        {
+          "mdr_text_key": "286453049",
+          "text_type_code": "Description of Event or Problem",
+          "patient_sequence_number": "0",
+          "text": "IT WAS REPORTED THAT THE CUSTOMER PASSED AWAY. REPORTEDLY THE CUSTOMER HAD A BLOOD GLUCOSE (BG) OF 29 MG/DL AND LOST CONSCIOUSNESS, AND THE FAMILY DID NOT HAVE ANY GLUCAGON AVAILABLE AT THE TIME OF THE EVENT. CAUSE OF DEATH WAS REPORTED AS UNKNOWN. NO ADDITIONAL INFORMATION WAS PROVIDED. PUMP DATA REVIEW WAS PERFORMED BY TANDEM. ON (B)(6) 2022, AFTER 5:56 PM, THE CONTINUOUS GLUCOSE MONITOR (CGM) WAS NO LONGER ACTIVE, AND CONTROL-IQ TECHNOLOGY WAS NOT IN USE. ON (B)(6) 2022, THE CGM WAS NEVER ACTIVE, AND CONTROL-IQ TECHNOLOGY WAS NEVER IN USE. ALL BASAL RATES WERE DELIVERED BASED OFF THE USER¿S PERSONAL PROFILE. NO SETTINGS CHANGES WERE MADE. BASED ON THE REVIEW CONDUCTED, THERE IS NO EVIDENCE THAT THE PUMP EXPERIENCED A MALFUNCTION OR FAILURE."
+        },
+        {
+          "mdr_text_key": "286453052",
+          "text_type_code": "Additional Manufacturer Narrative",
+          "patient_sequence_number": "0",
+          "text": "NO PRODUCT WAS RETURNED FOR EVALUATION. SHOULD NEW RELEVANT INFORMATION BECOME AVAILABLE, A SUPPLEMENTAL REPORT WILL BE SUBMITTED."
+        }
+      ],
+      "number_patients_in_event": "",
+      "distributor_name": "",
+      "manufacturer_g1_address_1": "",
+      "distributor_zip_code": "",
+      "manufacturer_contact_postal_code": "92121",
+      "manufacturer_contact_exchange": "858",
+      "manufacturer_contact_pcountry": "",
+      "suppl_dates_fda_received": ""
+    },
+    {
+      "manufacturer_contact_zip_ext": "",
+      "manufacturer_g1_address_2": "",
+      "event_location": "",
+      "report_to_fda": "Y",
+      "manufacturer_contact_t_name": "",
+      "manufacturer_contact_state": "CA",
+      "manufacturer_link_flag": "Y",
+      "manufacturer_contact_address_2": "",
+      "manufacturer_g1_city": "",
+      "manufacturer_contact_address_1": "",
+      "manufacturer_contact_pcity": "85840114",
+      "event_type": "Death",
+      "report_number": "3013756811-2022-28299",
+      "type_of_report": [
+        "Initial submission",
+        "Followup"
+      ],
+      "product_problem_flag": "N",
+      "date_received": "20220309",
+      "manufacturer_address_2": "",
+      "pma_pmn_number": "K201214",
+      "date_of_event": "20220128",
+      "reprocessed_and_reused_flag": "N",
+      "manufacturer_address_1": "",
+      "exemption_number": "",
+      "manufacturer_contact_zip_code": "92121",
+      "reporter_occupation_code": "OTHER",
+      "manufacturer_contact_plocal": "8584011451",
+      "noe_summarized": "1",
+      "manufacturer_contact_l_name": "TRIER",
+      "source_type": [
+        "Company representation"
+      ],
+      "distributor_zip_code_ext": "",
+      "manufacturer_g1_postal_code": "",
+      "manufacturer_g1_state": "",
+      "reporter_country_code": "US",
+      "manufacturer_contact_area_code": "858",
+      "date_added": "20220309",
+      "manufacturer_contact_f_name": "MICK",
+      "device_date_of_manufacturer": "20210501",
+      "previous_use_code": "R",
+      "device": [
+        {
+          "device_event_key": "",
+          "implant_flag": "",
+          "date_removed_flag": "",
+          "device_sequence_number": "2539114",
+          "implant_date_year": "",
+          "date_removed_year": "",
+          "serviced_by_3rd_party_flag": "Y",
+          "date_received": "20220309",
+          "brand_name": "T:SLIM X2 INSULIN PUMP WITH CONTROL-IQ TECHNOLOGY",
+          "generic_name": "ALTERNATE CONTROLLER ENABLED INFUSION PUMP",
+          "manufacturer_d_name": "TANDEM DIABETES CARE",
+          "manufacturer_d_address_1": "11075 ROSELLE STREET",
+          "manufacturer_d_address_2": "",
+          "manufacturer_d_city": "SAN DIEGO",
+          "manufacturer_d_state": "CA",
+          "manufacturer_d_zip_code": "92121",
+          "manufacturer_d_zip_code_ext": "",
+          "manufacturer_d_country": "US",
+          "manufacturer_d_postal_code": "92121",
+          "device_operator": "",
+          "model_number": "1000354",
+          "catalog_number": "1006408",
+          "lot_number": "",
+          "other_id_number": "",
+          "device_availability": "Yes",
+          "device_report_product_code": "QFG",
+          "device_age_text": "DA",
+          "device_evaluated_by_manufacturer": "R",
+          "combination_product_flag": "N",
+          "udi_di": "00850006613793",
+          "udi_public": "00850006613793",
+          "openfda": {
+            "registration_number": [
+              "3013756811"
+            ],
+            "fei_number": [
+              "3013756811"
+            ],
+            "device_name": "Alternate Controller Enabled Insulin Infusion Pump",
+            "medical_specialty_description": "Clinical Chemistry",
+            "regulation_number": "880.5730",
+            "device_class": "2"
+          }
+        }
+      ],
+      "product_problems": [
+        "Adverse Event Without Identified Device or Use Problem",
+        "Adverse Event Without Identified Device or Use Problem"
+      ],
+      "reporter_state_code": "MA",
+      "manufacturer_zip_code": "",
+      "suppl_dates_mfr_received": "01/20/2023",
+      "mfr_report_type": "Thirty-Day",
+      "manufacturer_contact_country": "US",
+      "date_changed": "20250731",
+      "health_professional": "N",
+      "summary_report_flag": "N",
+      "manufacturer_g1_zip_code_ext": "",
+      "manufacturer_contact_extension": "",
+      "manufacturer_city": "",
+      "manufacturer_contact_phone_number": "8584",
+      "patient": [
+        {
+          "patient_sequence_number": "1",
+          "date_received": "20220309",
+          "sequence_number_treatment": [
+            ""
+          ],
+          "sequence_number_outcome": [
+            "Death"
+          ],
+          "patient_age": "33 YR",
+          "patient_sex": "Male",
+          "patient_weight": "",
+          "patient_ethnicity": "Non Hispanic",
+          "patient_race": "",
+          "patient_problems": [
+            "Insufficient Information",
+            "Insufficient Information"
+          ]
+        }
+      ],
+      "distributor_city": "",
+      "date_report": "20230124",
+      "initial_report_to_fda": "Yes",
+      "distributor_state": "",
+      "event_key": "",
+      "manufacturer_g1_country": "",
+      "manufacturer_contact_city": "SAN DIEGO",
+      "mdr_report_key": "13715624",
+      "removal_correction_number": "",
+      "number_devices_in_event": "",
+      "date_manufacturer_received": "20220207",
+      "manufacturer_name": "",
+      "report_source_code": "Manufacturer report",
+      "remedial_action": [
+        ""
+      ],
+      "manufacturer_g1_zip_code": "",
+      "report_to_manufacturer": "",
+      "manufacturer_zip_code_ext": "",
+      "manufacturer_g1_name": "",
+      "adverse_event_flag": "Y",
+      "distributor_address_1": "",
+      "manufacturer_state": "",
+      "distributor_address_2": "",
+      "manufacturer_postal_code": "",
+      "single_use_flag": "N",
+      "manufacturer_country": "",
+      "mdr_text": [
+        {
+          "mdr_text_key": "286911610",
+          "text_type_code": "Additional Manufacturer Narrative",
+          "patient_sequence_number": "0",
+          "text": "THE DEVICE IS EXPECTED TO BE RETURNED; HOWEVER, THE DEVICE HAS NOT YET BEEN RECEIVED. A SUPPLEMENTAL REPORT WILL BE SUBMITTED IF THE DEVICE IS RECEIVED AND EVALUATION IS PERFORMED."
+        },
+        {
+          "mdr_text_key": "286911611",
+          "text_type_code": "Description of Event or Problem",
+          "patient_sequence_number": "0",
+          "text": "IT WAS REPORTED THAT THE CUSTOMER PASSED AWAY. CAUSE OF DEATH WAS NOT PROVIDED. NO ADDITIONAL INFORMATION WAS PROVIDED. THE PUMP IS EXPECTED TO BE RETURNED FOR EVALUATION AND A PUMP DATA REVIEW WILL BE PERFORMED. FOLLOW UP REPORT WILL BE SUBMITTED ACCORDINGLY."
+        }
+      ],
+      "number_patients_in_event": "",
+      "distributor_name": "",
+      "manufacturer_g1_address_1": "",
+      "distributor_zip_code": "",
+      "manufacturer_contact_postal_code": "92121",
+      "manufacturer_contact_exchange": "858",
+      "manufacturer_contact_pcountry": "",
+      "suppl_dates_fda_received": "01/24/2023"
+    },
+    {
+      "manufacturer_contact_zip_ext": "",
+      "manufacturer_g1_address_2": "",
+      "event_location": "",
+      "report_to_fda": "Y",
+      "manufacturer_contact_t_name": "",
+      "manufacturer_contact_state": "CA",
+      "manufacturer_link_flag": "Y",
+      "manufacturer_contact_address_2": "",
+      "manufacturer_g1_city": "",
+      "manufacturer_contact_address_1": "",
+      "manufacturer_contact_pcity": "85840114",
+      "event_type": "Death",
+      "report_number": "3013756811-2022-51935",
+      "type_of_report": [
+        "Initial submission"
+      ],
+      "product_problem_flag": "N",
+      "date_received": "20220507",
+      "manufacturer_address_2": "",
+      "pma_pmn_number": "K201214",
+      "date_of_event": "20220401",
+      "reprocessed_and_reused_flag": "N",
+      "manufacturer_address_1": "",
+      "exemption_number": "",
+      "manufacturer_contact_zip_code": "92121",
+      "reporter_occupation_code": "OTHER",
+      "manufacturer_contact_plocal": "8584011451",
+      "noe_summarized": "1",
+      "manufacturer_contact_l_name": "TRIER",
+      "source_type": [
+        "Health Professional"
+      ],
+      "distributor_zip_code_ext": "",
+      "manufacturer_g1_postal_code": "",
+      "manufacturer_g1_state": "",
+      "reporter_country_code": "US",
+      "manufacturer_contact_area_code": "858",
+      "date_added": "20220507",
+      "manufacturer_contact_f_name": "MICK",
+      "device_date_of_manufacturer": "20220101",
+      "previous_use_code": "R",
+      "device": [
+        {
+          "device_event_key": "",
+          "implant_flag": "",
+          "date_removed_flag": "",
+          "device_sequence_number": "1295419",
+          "implant_date_year": "",
+          "date_removed_year": "",
+          "serviced_by_3rd_party_flag": "Y",
+          "date_received": "20220507",
+          "brand_name": "T:SLIM X2 INSULIN PUMP WITH CONTROL-IQ TECHNOLOGY",
+          "generic_name": "ALTERNATE CONTROLLER ENABLED INFUSION PUMP",
+          "manufacturer_d_name": "TANDEM DIABETES CARE",
+          "manufacturer_d_address_1": "11075 ROSELLE STREET",
+          "manufacturer_d_address_2": "",
+          "manufacturer_d_city": "SAN DIEGO",
+          "manufacturer_d_state": "CA",
+          "manufacturer_d_zip_code": "92121",
+          "manufacturer_d_zip_code_ext": "",
+          "manufacturer_d_country": "US",
+          "manufacturer_d_postal_code": "92121",
+          "device_operator": "",
+          "model_number": "1002717",
+          "catalog_number": "1006404",
+          "lot_number": "",
+          "other_id_number": "",
+          "device_availability": "No",
+          "device_report_product_code": "QFG",
+          "device_age_text": "",
+          "device_evaluated_by_manufacturer": "R",
+          "combination_product_flag": "N",
+          "udi_di": "00850006613779",
+          "udi_public": "00850006613779",
+          "openfda": {
+            "device_name": "Alternate Controller Enabled Insulin Infusion Pump",
+            "medical_specialty_description": "Clinical Chemistry",
+            "regulation_number": "880.5730",
+            "device_class": "2"
+          }
+        }
+      ],
+      "product_problems": [
+        "Adverse Event Without Identified Device or Use Problem",
+        "Adverse Event Without Identified Device or Use Problem"
+      ],
+      "reporter_state_code": "OR",
+      "manufacturer_zip_code": "",
+      "suppl_dates_mfr_received": "",
+      "mfr_report_type": "Thirty-Day",
+      "manufacturer_contact_country": "US",
+      "date_changed": "20250801",
+      "health_professional": "",
+      "summary_report_flag": "N",
+      "manufacturer_g1_zip_code_ext": "",
+      "manufacturer_contact_extension": "",
+      "manufacturer_city": "",
+      "manufacturer_contact_phone_number": "8584",
+      "patient": [
+        {
+          "patient_sequence_number": "1",
+          "date_received": "20220507",
+          "sequence_number_treatment": [
+            ""
+          ],
+          "sequence_number_outcome": [
+            "Death"
+          ],
+          "patient_age": "68 YR",
+          "patient_sex": "Female",
+          "patient_weight": "",
+          "patient_ethnicity": "Non Hispanic",
+          "patient_race": "",
+          "patient_problems": [
+            "Insufficient Information",
+            "Insufficient Information"
+          ]
+        }
+      ],
+      "distributor_city": "",
+      "date_report": "20220406",
+      "initial_report_to_fda": "Yes",
+      "distributor_state": "",
+      "event_key": "",
+      "manufacturer_g1_country": "",
+      "manufacturer_contact_city": "SAN DIEGO",
+      "mdr_report_key": "14323851",
+      "removal_correction_number": "",
+      "number_devices_in_event": "",
+      "date_manufacturer_received": "20220406",
+      "manufacturer_name": "",
+      "report_source_code": "Manufacturer report",
+      "remedial_action": [
+        ""
+      ],
+      "manufacturer_g1_zip_code": "",
+      "report_to_manufacturer": "",
+      "manufacturer_zip_code_ext": "",
+      "manufacturer_g1_name": "",
+      "adverse_event_flag": "Y",
+      "distributor_address_1": "",
+      "manufacturer_state": "",
+      "distributor_address_2": "",
+      "manufacturer_postal_code": "",
+      "single_use_flag": "N",
+      "manufacturer_country": "",
+      "mdr_text": [
+        {
+          "mdr_text_key": "291192202",
+          "text_type_code": "Description of Event or Problem",
+          "patient_sequence_number": "0",
+          "text": "IT WAS REPORTED THAT THE CUSTOMER PASSED AWAY. CAUSE OF DEATH WAS NOT PROVIDED. NO ADDITIONAL INFORMATION WAS PROVIDED. THE PUMP DATA IS EXPECTED TO BE UPLOADED FOR INVESTIGATION AND A PUMP DATA REVIEW WILL BE PERFORMED. FOLLOW UP REPORT WILL BE SUBMITTED ACCORDINGLY."
+        },
+        {
+          "mdr_text_key": "291192203",
+          "text_type_code": "Additional Manufacturer Narrative",
+          "patient_sequence_number": "0",
+          "text": "NO PRODUCT WAS RETURNED FOR EVALUATION. SHOULD NEW RELEVANT INFORMATION BECOME AVAILABLE, A SUPPLEMENTAL REPORT WILL BE SUBMITTED."
+        }
+      ],
+      "number_patients_in_event": "",
+      "distributor_name": "",
+      "manufacturer_g1_address_1": "",
+      "distributor_zip_code": "",
+      "manufacturer_contact_postal_code": "92121",
+      "manufacturer_contact_exchange": "858",
+      "manufacturer_contact_pcountry": "",
+      "suppl_dates_fda_received": ""
+    },
+    {
+      "manufacturer_contact_zip_ext": "",
+      "manufacturer_g1_address_2": "",
+      "event_location": "",
+      "report_to_fda": "Y",
+      "manufacturer_contact_t_name": "",
+      "manufacturer_contact_state": "CA",
+      "manufacturer_link_flag": "Y",
+      "manufacturer_contact_address_2": "",
+      "manufacturer_g1_city": "",
+      "manufacturer_contact_address_1": "",
+      "manufacturer_contact_pcity": "85840114",
+      "event_type": "Death",
+      "report_number": "3013756811-2022-51968",
+      "type_of_report": [
+        "Initial submission",
+        "Followup"
+      ],
+      "product_problem_flag": "N",
+      "date_received": "20220523",
+      "manufacturer_address_2": "",
+      "pma_pmn_number": "K201214",
+      "date_of_event": "20220404",
+      "reprocessed_and_reused_flag": "N",
+      "manufacturer_address_1": "",
+      "exemption_number": "",
+      "manufacturer_contact_zip_code": "92121",
+      "reporter_occupation_code": "OTHER",
+      "manufacturer_contact_plocal": "8584011451",
+      "noe_summarized": "1",
+      "manufacturer_contact_l_name": "TRIER",
+      "source_type": [
+        "Health Professional",
+        "Company representation"
+      ],
+      "distributor_zip_code_ext": "",
+      "manufacturer_g1_postal_code": "",
+      "manufacturer_g1_state": "",
+      "reporter_country_code": "US",
+      "manufacturer_contact_area_code": "858",
+      "date_added": "20220523",
+      "manufacturer_contact_f_name": "MICK",
+      "device_date_of_manufacturer": "20180701",
+      "previous_use_code": "R",
+      "device": [
+        {
+          "device_event_key": "",
+          "implant_flag": "",
+          "date_removed_flag": "",
+          "device_sequence_number": "218495",
+          "implant_date_year": "",
+          "date_removed_year": "",
+          "serviced_by_3rd_party_flag": "Y",
+          "date_received": "20220523",
+          "brand_name": "T:SLIM X2 INSULIN PUMP WITH CONTROL-IQ TECHNOLOGY",
+          "generic_name": "ALTERNATE CONTROLLER ENABLED INFUSION PUMP",
+          "manufacturer_d_name": "TANDEM DIABETES CARE",
+          "manufacturer_d_address_1": "11075 ROSELLE STREET",
+          "manufacturer_d_address_2": "",
+          "manufacturer_d_city": "SAN DIEGO",
+          "manufacturer_d_state": "CA",
+          "manufacturer_d_zip_code": "92121",
+          "manufacturer_d_zip_code_ext": "",
+          "manufacturer_d_country": "US",
+          "manufacturer_d_postal_code": "92121",
+          "device_operator": "",
+          "model_number": "1000096",
+          "catalog_number": "1000885",
+          "lot_number": "",
+          "other_id_number": "",
+          "device_availability": "No",
+          "device_report_product_code": "QFG",
+          "device_age_text": "DA",
+          "device_evaluated_by_manufacturer": "R",
+          "combination_product_flag": "N",
+          "udi_di": "00853052007257",
+          "udi_public": "00853052007257",
+          "openfda": {
+            "registration_number": [
+              "3013756811"
+            ],
+            "fei_number": [
+              "3013756811"
+            ],
+            "device_name": "Alternate Controller Enabled Insulin Infusion Pump",
+            "medical_specialty_description": "Clinical Chemistry",
+            "regulation_number": "880.5730",
+            "device_class": "2"
+          }
+        }
+      ],
+      "product_problems": [
+        "Adverse Event Without Identified Device or Use Problem",
+        "Adverse Event Without Identified Device or Use Problem"
+      ],
+      "reporter_state_code": "NY",
+      "manufacturer_zip_code": "",
+      "suppl_dates_mfr_received": "01/24/2023",
+      "mfr_report_type": "Thirty-Day",
+      "manufacturer_contact_country": "US",
+      "date_changed": "20250807",
+      "health_professional": "N",
+      "summary_report_flag": "N",
+      "manufacturer_g1_zip_code_ext": "",
+      "manufacturer_contact_extension": "",
+      "manufacturer_city": "",
+      "manufacturer_contact_phone_number": "8584",
+      "patient": [
+        {
+          "patient_sequence_number": "1",
+          "date_received": "20220523",
+          "sequence_number_treatment": [
+            ""
+          ],
+          "sequence_number_outcome": [
+            "Death"
+          ],
+          "patient_age": "50 YR",
+          "patient_sex": "Female",
+          "patient_weight": "73 KG",
+          "patient_ethnicity": "Non Hispanic",
+          "patient_race": "",
+          "patient_problems": [
+            "Insufficient Information",
+            "Insufficient Information"
+          ]
+        }
+      ],
+      "distributor_city": "",
+      "date_report": "20230130",
+      "initial_report_to_fda": "Yes",
+      "distributor_state": "",
+      "event_key": "",
+      "manufacturer_g1_country": "",
+      "manufacturer_contact_city": "SAN DIEGO",
+      "mdr_report_key": "14475530",
+      "removal_correction_number": "",
+      "number_devices_in_event": "",
+      "date_manufacturer_received": "20220423",
+      "manufacturer_name": "",
+      "report_source_code": "Manufacturer report",
+      "remedial_action": [
+        ""
+      ],
+      "manufacturer_g1_zip_code": "",
+      "report_to_manufacturer": "",
+      "manufacturer_zip_code_ext": "",
+      "manufacturer_g1_name": "",
+      "adverse_event_flag": "Y",
+      "distributor_address_1": "",
+      "manufacturer_state": "",
+      "distributor_address_2": "",
+      "manufacturer_postal_code": "",
+      "single_use_flag": "N",
+      "manufacturer_country": "",
+      "mdr_text": [
+        {
+          "mdr_text_key": "292468793",
+          "text_type_code": "Additional Manufacturer Narrative",
+          "patient_sequence_number": "0",
+          "text": "NO PRODUCT WAS RETURNED FOR EVALUATION. SHOULD NEW RELEVANT INFORMATION BECOME AVAILABLE, A SUPPLEMENTAL REPORT WILL BE SUBMITTED."
+        },
+        {
+          "mdr_text_key": "292468794",
+          "text_type_code": "Description of Event or Problem",
+          "patient_sequence_number": "0",
+          "text": "IT WAS REPORTED THAT THE CUSTOMER PASSED AWAY. CAUSE OF DEATH WAS NOT PROVIDED. MULTIPLE FOLLOW UP ATTEMPTS WERE MADE TO OBTAIN ADDITIONAL INFORMATION; HOWEVER, NO ADDITIONAL INFORMATION WAS RECEIVED. REVIEW OF THE PUMP DATA BY TANDEM CONCLUDED THAT THERE WAS NO MALFUNCTION OR FAILURE OF THE DEVICE."
+        },
+        {
+          "mdr_text_key": "333561492",
+          "text_type_code": "Additional Manufacturer Narrative",
+          "patient_sequence_number": "0",
+          "text": "CORRECTION: UPDATED TYPE OF INVESTIGATION CODE."
+        }
+      ],
+      "number_patients_in_event": "",
+      "distributor_name": "",
+      "manufacturer_g1_address_1": "",
+      "distributor_zip_code": "",
+      "manufacturer_contact_postal_code": "92121",
+      "manufacturer_contact_exchange": "858",
+      "manufacturer_contact_pcountry": "",
+      "suppl_dates_fda_received": "01/30/2023"
+    },
+    {
+      "manufacturer_contact_zip_ext": "",
+      "manufacturer_g1_address_2": "",
+      "event_location": "",
+      "report_to_fda": "Y",
+      "manufacturer_contact_t_name": "",
+      "manufacturer_contact_state": "CA",
+      "manufacturer_link_flag": "Y",
+      "manufacturer_contact_address_2": "",
+      "manufacturer_g1_city": "",
+      "manufacturer_contact_address_1": "",
+      "manufacturer_contact_pcity": "85840114",
+      "event_type": "Death",
+      "report_number": "3013756811-2022-51967",
+      "type_of_report": [
+        "Initial submission"
+      ],
+      "product_problem_flag": "N",
+      "date_received": "20220525",
+      "manufacturer_address_2": "",
+      "pma_pmn_number": "K201214",
+      "date_of_event": "20220421",
+      "reprocessed_and_reused_flag": "N",
+      "manufacturer_address_1": "",
+      "exemption_number": "",
+      "manufacturer_contact_zip_code": "92121",
+      "reporter_occupation_code": "OTHER",
+      "manufacturer_contact_plocal": "8584011451",
+      "noe_summarized": "1",
+      "manufacturer_contact_l_name": "TRIER",
+      "source_type": [
+        "Health Professional"
+      ],
+      "distributor_zip_code_ext": "",
+      "manufacturer_g1_postal_code": "",
+      "manufacturer_g1_state": "",
+      "reporter_country_code": "US",
+      "manufacturer_contact_area_code": "858",
+      "date_added": "20220526",
+      "manufacturer_contact_f_name": "MICK",
+      "device_date_of_manufacturer": "20181101",
+      "previous_use_code": "R",
+      "device": [
+        {
+          "device_event_key": "",
+          "implant_flag": "",
+          "date_removed_flag": "",
+          "device_sequence_number": "342588",
+          "implant_date_year": "",
+          "date_removed_year": "",
+          "serviced_by_3rd_party_flag": "Y",
+          "date_received": "20220525",
+          "brand_name": "T:SLIM X2 INSULIN PUMP WITH CONTROL-IQ TECHNOLOGY",
+          "generic_name": "ALTERNATE CONTROLLER ENABLED INFUSION PUMP",
+          "manufacturer_d_name": "TANDEM DIABETES CARE",
+          "manufacturer_d_address_1": "11075 ROSELLE STREET",
+          "manufacturer_d_address_2": "",
+          "manufacturer_d_city": "SAN DIEGO",
+          "manufacturer_d_state": "CA",
+          "manufacturer_d_zip_code": "92121",
+          "manufacturer_d_zip_code_ext": "",
+          "manufacturer_d_country": "US",
+          "manufacturer_d_postal_code": "92121",
+          "device_operator": "",
+          "model_number": "1002717",
+          "catalog_number": "1000886",
+          "lot_number": "",
+          "other_id_number": "",
+          "device_availability": "No",
+          "device_report_product_code": "QFG",
+          "device_age_text": "",
+          "device_evaluated_by_manufacturer": "R",
+          "combination_product_flag": "N",
+          "udi_di": "00853052007264",
+          "udi_public": "00853052007264",
+          "openfda": {
+            "registration_number": [
+              "3013756811"
+            ],
+            "fei_number": [
+              "3013756811"
+            ],
+            "device_name": "Alternate Controller Enabled Insulin Infusion Pump",
+            "medical_specialty_description": "Clinical Chemistry",
+            "regulation_number": "880.5730",
+            "device_class": "2"
+          }
+        }
+      ],
+      "product_problems": [
+        "Adverse Event Without Identified Device or Use Problem",
+        "Adverse Event Without Identified Device or Use Problem"
+      ],
+      "reporter_state_code": "",
+      "manufacturer_zip_code": "",
+      "suppl_dates_mfr_received": "",
+      "mfr_report_type": "Thirty-Day",
+      "manufacturer_contact_country": "US",
+      "date_changed": "20250807",
+      "health_professional": "",
+      "summary_report_flag": "N",
+      "manufacturer_g1_zip_code_ext": "",
+      "manufacturer_contact_extension": "",
+      "manufacturer_city": "",
+      "manufacturer_contact_phone_number": "8584",
+      "patient": [
+        {
+          "patient_sequence_number": "1",
+          "date_received": "20220525",
+          "sequence_number_treatment": [
+            ""
+          ],
+          "sequence_number_outcome": [
+            "Death"
+          ],
+          "patient_age": "49 YR",
+          "patient_sex": "Male",
+          "patient_weight": "",
+          "patient_ethnicity": "Non Hispanic",
+          "patient_race": "",
+          "patient_problems": [
+            "Insufficient Information",
+            "Insufficient Information"
+          ]
+        }
+      ],
+      "distributor_city": "",
+      "date_report": "20220425",
+      "initial_report_to_fda": "Yes",
+      "distributor_state": "",
+      "event_key": "",
+      "manufacturer_g1_country": "",
+      "manufacturer_contact_city": "SAN DIEGO",
+      "mdr_report_key": "14501683",
+      "removal_correction_number": "",
+      "number_devices_in_event": "",
+      "date_manufacturer_received": "20220425",
+      "manufacturer_name": "",
+      "report_source_code": "Manufacturer report",
+      "remedial_action": [
+        ""
+      ],
+      "manufacturer_g1_zip_code": "",
+      "report_to_manufacturer": "",
+      "manufacturer_zip_code_ext": "",
+      "manufacturer_g1_name": "",
+      "adverse_event_flag": "Y",
+      "distributor_address_1": "",
+      "manufacturer_state": "",
+      "distributor_address_2": "",
+      "manufacturer_postal_code": "",
+      "single_use_flag": "N",
+      "manufacturer_country": "",
+      "mdr_text": [
+        {
+          "mdr_text_key": "292685638",
+          "text_type_code": "Additional Manufacturer Narrative",
+          "patient_sequence_number": "0",
+          "text": "NO PRODUCT WAS RETURNED FOR EVALUATION. SHOULD NEW RELEVANT INFORMATION BECOME AVAILABLE, A SUPPLEMENTAL REPORT WILL BE SUBMITTED."
+        },
+        {
+          "mdr_text_key": "292685639",
+          "text_type_code": "Description of Event or Problem",
+          "patient_sequence_number": "0",
+          "text": "IT WAS REPORTED THAT THE CUSTOMER PASSED AWAY. CAUSE OF DEATH IS UNKNOWN. AN AUTOPSY IS IN PROGRESS AND CAUSE OF DEATH HAS NOT YET BEEN ESTABLISHED. THE PUMP DATA IS EXPECTED TO BE UPLOADED FOR INVESTIGATION. FOLLOW UP REPORT WILL BE SUBMITTED ACCORDINGLY."
+        }
+      ],
+      "number_patients_in_event": "",
+      "distributor_name": "",
+      "manufacturer_g1_address_1": "",
+      "distributor_zip_code": "",
+      "manufacturer_contact_postal_code": "92121",
+      "manufacturer_contact_exchange": "858",
+      "manufacturer_contact_pcountry": "",
+      "suppl_dates_fda_received": ""
+    }
+  ]
+}
