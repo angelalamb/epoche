@@ -13,6 +13,29 @@ so far. Nothing below claims a capability the code doesn't have.*
 
 ---
 
+## Eval dataset
+
+`data/eval/complaints.jsonl` — 20 hand-authored cases, labels traceable to the
+KB per case's `governing_rule`.
+
+| | |
+|---|---|
+| Cases | 20 |
+| Distribution | `{reportable: 8, not_reportable: 7, escalate: 5}` |
+| Always-guess baseline | 40% (8/20, the largest class) |
+| Validator (`evals/validate_cases.py`) | 0 errors, 1 warning (intentional — see below) |
+
+The one warning is deliberate: C-018 puts a failure mode below its SOP-001
+Sec 4.5.1 band (Failure to Sense, 1.81%, "not likely") but the circumstances
+are unrepresentative of the historical profile, so criterion E is UNRESOLVED
+anyway per the band's carve-out. `validate_cases.py` flags this as a
+band-coherence warning rather than an error on purpose -- exactly one case is
+supposed to trigger it, to prove the carve-out is exercised rather than
+theoretical. Zero warnings across the set would mean the carve-out isn't
+being tested; more than one would need investigating.
+
+---
+
 ## Complaint register — field mapping
 
 SOP-007 Sec 2 specifies the register in controlled field labels, not code
