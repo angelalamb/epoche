@@ -52,6 +52,9 @@ but the record does not say enough either way under its standard
 criterion at all, given the status of the criteria that precede it in that \
 sequence -- distinct from "unresolved," which means the sequence was reached \
 but not resolved
+- "not_excluded": causation only -- the retrieved procedure resolves this \
+criterion forward after investigation produces no affirmative evidence of \
+exclusion, per SOP-001 §4.3, rather than leaving it unresolved
 
 Do not infer a status the retrieved procedure would not support. Cite the \
 specific complaint text you relied on for each status."""
@@ -59,7 +62,9 @@ specific complaint text you relied on for each status."""
 
 class _ElementAssessmentOut(BaseModel):
     element: str
-    status: str = Field(description="one of: established, excluded, unresolved, not_assessed")
+    status: str = Field(
+        description="one of: established, excluded, unresolved, not_assessed, not_excluded"
+    )
     evidence: str
 
 
