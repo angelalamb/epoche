@@ -24,7 +24,7 @@ logger = logging.getLogger(__name__)
 PROCEDURE_QUERY = (
     "reportability determination criteria A through F: death, serious injury, "
     "causation, malfunction, recurrence prong, remedial action -- status "
-    "established, excluded, or unresolved"
+    "established, excluded, unresolved, or not assessed"
 )
 PROCEDURE_RETRIEVAL_K = 4
 

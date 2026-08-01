@@ -17,7 +17,13 @@ ElementName = Literal[
 
 Decision = Literal["reportable", "not_reportable", "escalate"]
 Clock = Literal["5_day", "30_day"]
-ElementStatus = Literal["established", "excluded", "unresolved"]
+ElementStatus = Literal[
+    "established",
+    "excluded",
+    "unresolved",
+    "not_assessed",  # criterion not reached by the SOP-001 Sec 4 sequence (SOP-007 Sec 2.2)
+    "not_excluded",  # criterion C after investigation, per SOP-001 Sec 4.3
+]
 
 
 class ElementAssessment(TypedDict):
