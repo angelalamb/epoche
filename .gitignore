@@ -23,3 +23,9 @@ data/devices.sqlite
 
 # Local tool config
 .claude/
+
+BUILD_PLAN.md
+
+data/narratives.txt
+data/eval/drafts/
+data/openfda_cache/
