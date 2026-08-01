@@ -33,7 +33,7 @@ def draft_narrative(state: ComplaintState) -> dict:
         f"Decision rationale:\n{state['rationale']}"
     )
 
-    llm = ChatAnthropic(model=MODEL_NAME, temperature=0)
+    llm = ChatAnthropic(model=MODEL_NAME)  # type: ignore[call-arg]
     response = llm.invoke([("system", _SYSTEM_PROMPT), ("human", human_prompt)])
 
     logger.info("draft_narrative complaint_id=%s", state.get("complaint_id"))

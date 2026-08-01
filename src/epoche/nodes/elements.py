@@ -11,6 +11,7 @@ the KB decorative.
 """
 
 import logging
+from typing import cast
 
 from langchain_anthropic import ChatAnthropic
 from pydantic import BaseModel, Field
@@ -45,7 +46,12 @@ own treatment of criteria A and B as a single fact:
 For each key, decide status as one of:
 - "established": the retrieved procedure's standard for this criterion is met
 - "excluded": the retrieved procedure affirmatively rules it out
-- "unresolved": the record does not say enough either way under that standard
+- "unresolved": the retrieved procedure's sequence does reach this criterion, \
+but the record does not say enough either way under its standard
+- "not_assessed": the retrieved procedure's own sequence does not reach this \
+criterion at all, given the status of the criteria that precede it in that \
+sequence -- distinct from "unresolved," which means the sequence was reached \
+but not resolved
 
 Do not infer a status the retrieved procedure would not support. Cite the \
 specific complaint text you relied on for each status."""
@@ -53,7 +59,7 @@ specific complaint text you relied on for each status."""
 
 class _ElementAssessmentOut(BaseModel):
     element: str
-    status: str = Field(description="one of: established, excluded, unresolved")
+    status: str = Field(description="one of: established, excluded, unresolved, not_assessed")
     evidence: str
 
 
@@ -84,12 +90,17 @@ def extract_elements(state: ComplaintState) -> dict:
     logger.debug("extract_elements enter complaint_id=%s", state.get("complaint_id"))
 
     procedure_text = fetch_kb_texts(state["definition_docs"])
-    llm = ChatAnthropic(model=MODEL_NAME, temperature=0).with_structured_output(_ElementsOut)
-    result = llm.invoke(
-        [
-            ("system", _SYSTEM_PROMPT),
-            ("human", _build_user_prompt(state, procedure_text)),
-        ]
+    llm = ChatAnthropic(model=MODEL_NAME).with_structured_output(  # type: ignore[call-arg]
+        _ElementsOut, method="json_schema"
+    )
+    result = cast(
+        _ElementsOut,
+        llm.invoke(
+            [
+                ("system", _SYSTEM_PROMPT),
+                ("human", _build_user_prompt(state, procedure_text)),
+            ]
+        ),
     )
 
     elements: dict[ElementName, ElementAssessment] = {}

@@ -7,6 +7,7 @@ applies whatever sequence the retrieved text actually states.
 """
 
 import logging
+from typing import cast
 
 from langchain_anthropic import ChatAnthropic
 from pydantic import BaseModel, Field
@@ -47,8 +48,10 @@ def decide(state: ComplaintState) -> dict:
         f"Element assessments:\n{elements_summary}\n\nKnowledge base excerpts:\n{kb_text}"
     )
 
-    llm = ChatAnthropic(model=MODEL_NAME, temperature=0).with_structured_output(_DecisionOut)
-    result = llm.invoke([("system", _SYSTEM_PROMPT), ("human", human_prompt)])
+    llm = ChatAnthropic(model=MODEL_NAME).with_structured_output(  # type: ignore[call-arg]
+        _DecisionOut, method="json_schema"
+    )
+    result = cast(_DecisionOut, llm.invoke([("system", _SYSTEM_PROMPT), ("human", human_prompt)]))
 
     decision: Decision = result.decision  # type: ignore[assignment]
     logger.info("decide complaint_id=%s decision=%s", state.get("complaint_id"), decision)
