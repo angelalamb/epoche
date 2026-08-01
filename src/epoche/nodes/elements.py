@@ -66,6 +66,10 @@ class _ElementAssessmentOut(BaseModel):
         description="one of: established, excluded, unresolved, not_assessed, not_excluded"
     )
     evidence: str
+    kb_citation: str = Field(
+        description="the specific SOP section relied on, e.g. 'SOP-003 §3.1' "
+        "or 'SOP-002 §2.11 limb (c)'"
+    )
 
 
 class _ElementsOut(BaseModel):
@@ -116,7 +120,7 @@ def extract_elements(state: ComplaintState) -> dict:
             element=name,
             status=assessment.status if assessment else "unresolved",  # type: ignore[typeddict-item]
             evidence=assessment.evidence if assessment else "not assessed",
-            kb_citation=None,
+            kb_citation=assessment.kb_citation if assessment else None,
         )
 
     logger.info(
