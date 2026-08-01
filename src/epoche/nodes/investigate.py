@@ -54,7 +54,7 @@ def investigate(state: ComplaintState) -> dict:
         logger.warning("investigate called with no unresolved element id=%s", complaint_id)
         return {"iteration": iteration}
 
-    llm = ChatAnthropic(model=MODEL_NAME, temperature=0).bind_tools(_TOOLS)
+    llm = ChatAnthropic(model=MODEL_NAME).bind_tools(_TOOLS)  # type: ignore[call-arg]
     human_prompt = (
         f"Unresolved element: {gap}\n"
         f"Evidence so far: {state['elements'][gap]['evidence']}\n"
@@ -76,7 +76,24 @@ def investigate(state: ComplaintState) -> dict:
 
     call = response.tool_calls[0]
     tool = _TOOLS_BY_NAME[call["name"]]
-    result = tool.invoke(call["args"])
+    try:
+        result = tool.invoke(call["args"])
+    except Exception as exc:
+        logger.error(
+            "tool call failed complaint_id=%s tool=%s args=%s error=%s",
+            complaint_id,
+            call["name"],
+            call["args"],
+            exc,
+        )
+        step = InvestigationStep(
+            iteration=iteration,
+            gap=gap,
+            tool_used=call["name"],
+            query=str(call["args"]),
+            result=f"ERROR: tool call failed -- {exc}",
+        )
+        return {"investigation_log": [step], "iteration": iteration}
 
     step = InvestigationStep(
         iteration=iteration,
