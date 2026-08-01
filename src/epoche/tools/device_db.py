@@ -49,6 +49,20 @@ def _load_all() -> dict[str, DeviceProfile]:
     return json.loads(DEVICES_DB_PATH.read_text())
 
 
+def get_device_profile(model_number: str) -> DeviceProfile:
+    """Look up a device profile by model number. Plain function, not a tool --
+    used internally by other tools (e.g. search_precedent resolving product_code)
+    so a model_number typo raises DeviceNotFoundError instead of silently
+    producing a wrong openFDA query.
+    """
+    devices = _load_all()
+    profile = devices.get(model_number)
+    if profile is None:
+        logger.error("device not found model_number=%s", model_number)
+        raise DeviceNotFoundError(model_number)
+    return profile
+
+
 @tool
 def lookup_device(model_number: str) -> DeviceProfile:
     """Look up a Kettleborough device's documented failure modes and severity profile.
@@ -56,10 +70,6 @@ def lookup_device(model_number: str) -> DeviceProfile:
     Use this to resolve the recurrence-severity element: it returns the
     per-failure-mode injury share and SOP-001 Sec 4.5.1 severity classification.
     """
-    devices = _load_all()
-    profile = devices.get(model_number)
-    if profile is None:
-        logger.error("device not found model_number=%s", model_number)
-        raise DeviceNotFoundError(model_number)
+    profile = get_device_profile(model_number)
     logger.debug("device lookup model_number=%s kb_doc_id=%s", model_number, profile["kb_doc_id"])
     return profile

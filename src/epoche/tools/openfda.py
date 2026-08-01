@@ -16,6 +16,7 @@ import httpx
 from langchain_core.tools import tool
 
 from epoche.config import OPENFDA_CACHE_DIR, Settings
+from epoche.tools.device_db import get_device_profile
 
 logger = logging.getLogger(__name__)
 
@@ -136,7 +137,7 @@ class PrecedentCounts(TypedDict):
 
 
 @tool
-def search_precedent(product_code: str, failure_mode: str) -> PrecedentCounts:
+def search_precedent(model_number: str, failure_mode: str) -> PrecedentCounts:
     """Look up the historical event-type distribution for a device failure mode.
 
     Use this to resolve the recurrence-severity element: grounds the "would
@@ -144,6 +145,11 @@ def search_precedent(product_code: str, failure_mode: str) -> PrecedentCounts:
     historical event counts rather than model intuition. Caveat: these counts
     are themselves conditioned on prior reportability decisions under Sec 803.50,
     so treat as evidence, not proof (see BUILD_PLAN.md Sec 6 circularity note).
+
+    Takes ``model_number``, not a product code -- the code is resolved from the
+    device record so it can never be a KB document id or other wrong value
+    passed by mistake (a real failure mode observed in testing: the model
+    passed "DEV-001", a document id, where the code "QFG" belonged).
 
     ``failure_mode`` must be an exact product_problems.exact term (e.g.
     "Obstruction of Flow") -- the coded taxonomy, not narrative free text. The
@@ -154,22 +160,18 @@ def search_precedent(product_code: str, failure_mode: str) -> PrecedentCounts:
     injury share -- see data/aggregates/FINDINGS.md). Quoted phrase search on
     mdr_text.text 404s; that is not a concern here since this field does
     support quoted exact-match search.
+
+    Raises OpenFDAError on a failed lookup rather than returning zero counts --
+    "no precedent found" and "the lookup failed" are different facts, and
+    silently converting the latter into the former let a failed call be cited
+    as reinforcing evidence for a decision (see README design notes).
     """
+    product_code = get_device_profile(model_number)["product_code"]
     search = (
         f"device.device_report_product_code:{product_code}"
         f'+AND+product_problems.exact:"{failure_mode}"'
     )
-    try:
-        payload = fetch("event", search=search, count="event_type.exact")
-    except OpenFDAError:
-        logger.warning(
-            "search_precedent no precedent found product_code=%s failure_mode=%s",
-            product_code,
-            failure_mode,
-        )
-        return PrecedentCounts(
-            failure_mode=failure_mode, malfunction=0, injury=0, death=0, injury_share=0.0
-        )
+    payload = fetch("event", search=search, count="event_type.exact")
     counts = {row["term"]: row["count"] for row in payload.get("results", [])}
     malfunction = counts.get("Malfunction", 0)
     injury = counts.get("Injury", 0)
@@ -177,7 +179,8 @@ def search_precedent(product_code: str, failure_mode: str) -> PrecedentCounts:
     total = malfunction + injury + death
     injury_share = injury / total if total else 0.0
     logger.debug(
-        "search_precedent product_code=%s failure_mode=%s injury_share=%.4f",
+        "search_precedent model_number=%s product_code=%s failure_mode=%s injury_share=%.4f",
+        model_number,
         product_code,
         failure_mode,
         injury_share,
