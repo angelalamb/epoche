@@ -7,9 +7,9 @@ to close the gap.
 
 MDR reportability triage agent for medical device complaints under 21 CFR 803.
 
-*This README is a work in progress. Quickstart, the Mermaid graph diagram, and
-design notes are not written yet -- what follows is only the sections required
-so far. Nothing below claims a capability the code doesn't have.*
+*This README is a work in progress. Quickstart and the Mermaid graph diagram
+are not written yet -- what follows is only the sections required so far.
+Nothing below claims a capability the code doesn't have.*
 
 ---
 
@@ -82,3 +82,75 @@ field, and Sec 2.4's Escalation Trigger / Adjudicator / Adjudication Outcome /
 Remand Count fields are also not yet implemented -- there is no state field
 capturing reporter type, and the graph's `escalate` node does not yet
 structure adjudication outcomes beyond the free-text `human_override` note.
+
+---
+
+## Design notes
+
+**Loop starvation in the investigation step.** A bounded ReAct loop with a
+fixed element ordering starves later gaps when an earlier one is
+unanswerable: if causation stays unresolved across every attempt, every
+iteration goes to chasing it and criterion F never gets a turn before the
+cap hits. The fix was tracking which gaps had already been attempted this
+run and rotating to the next untried one, not raising the cap -- the cap is
+a deliberate constraint tied to the filing clock, not a knob to tune around
+a starvation bug.
+
+**Tool failures raise, they don't return empty data.** An openFDA 404 used
+to come back as an empty result, which the model read as an all-zero
+precedent count and cited as evidence the failure mode had no history.
+"No precedent found" and "precedent lookup failed" are different facts, and
+only one of them is safe to reason from -- tool errors now propagate as
+errors.
+
+**The KB is the policy layer, and it's meant to be edited.** SOP-003 §3.1 is
+the clearest example: a one-paragraph carve-out for complaints with no
+identified failure mode fixed two cases outright, and in C-004 it went
+further than expected -- criterion F now resolves straight from the
+retrieved text in `extract_elements`, so the case no longer needs an
+investigation tool call at all. Changing the agent's behaviour didn't
+require changing the agent's code.
+
+---
+
+## What I'd improve with more time
+
+**SOP-001 §7.1 leaves the clock unset when criterion F is unresolved.** An
+unresolved F escalates rather than getting assigned a schedule, but SOP-004
+§8's own posture is to file on the shorter, more protective schedule when a
+question is open rather than wait on it. Defaulting F-unresolved to 5
+working days instead of leaving the filing deadline blank would make the
+escalation path consistent with the asymmetry the rest of the procedure
+already assumes.
+
+**`ask_reporter`'s fixture matching is stricter than the questions the model
+actually asks.** The tool only answers questions worded close to a small
+canned set, so a reasonable, well-formed follow-up regularly comes back "no
+fixture answer" and burns an investigation attempt for nothing. This showed
+up in seven of the twenty sanity-pass cases, and it's the direct cause of
+two that still don't resolve correctly (C-007, C-009) -- both exhaust the
+investigation cap chasing a question a live reporter would have just
+answered.
+
+**C-001 and C-007 were built to discriminate the 30-day/5-day clock choice,
+and that test has never actually run.** Both cases hit the investigation cap
+and escalate before reaching a clock-bearing decision, for reasons unrelated
+to the clock question itself. The pair's designed purpose -- telling the two
+schedules apart -- is still untested; a version of either case that resolves
+before the cap would close the gap.
+
+**The quoted-phrase 404 on `mdr_text.text` is narrower than the code
+documents it as.** It was confirmed against `"free flow"` specifically, but
+two later queries against different phrases, run while sourcing eval cases
+against real MAUDE records, worked cleanly. `search_precedent` avoids
+quoted-phrase search everywhere on the strength of one confirmed case --
+worth re-testing against a wider set of phrases before assuming the
+workaround is needed universally.
+
+**Redaction's category list is validated against Faker fixtures, not
+against the shape of real complaint intake text.** The six categories (MRN,
+SSN, phone, email, DOB, person name) catch everything the synthetic dataset
+injects, by construction. Real intake text is likelier to also carry postal
+addresses, insurance or policy numbers, or a device serial number tied to
+one patient -- none of which this pass has ever been asked to catch, because
+the eval set never included one.
