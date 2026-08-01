@@ -4,16 +4,17 @@
 |---|---|
 | **Document** | SOP-003 |
 | **Owner** | Post-Market Surveillance |
-| **Revision** | 2 |
+| **Revision** | 3 |
 | **Effective** | 2026-01-15 |
 | **Review cycle** | Annual |
 | **Approved by** | Complaint Review Board |
-| **Supersedes** | Rev 1 (2026-01-15) |
+| **Supersedes** | Rev 2 (2026-01-15) |
 
 ### Revision history
 
 | Rev | Date | Change | Approved |
 |---|---|---|---|
+| 3 | 2026-01-15 | §3.1 extended: criterion F is also EXCLUDED where no device failure mode is identified, whether none is alleged or none can be determined from the record. Closes a gap where a complaint with no failure mode at all defaulted to UNRESOLVED despite indicating even less installed-base risk than a single known-mode report. | CRB |
 | 2 | 2026-01-15 | §3.1 added: a single complaint reporting an already-documented failure mode does not by itself indicate remedial action is required, closing a gap that left criterion F UNRESOLVED for every isolated report. | CRB |
 | 1 | 2026-01-15 | Initial issue, concurrent with SOP-001 Rev 4 and the introduction of criterion F. | CRB |
 
@@ -112,6 +113,13 @@ Criterion F is UNRESOLVED where the complaint indicates, or the record
 leaves open, that the failure extends beyond the individual device — for
 example a defect attributed to a firmware or software version, a
 manufacturing lot, or a pattern of similar reports.
+
+Criterion F is also EXCLUDED where the complaint identifies no device
+failure mode, whether because none is alleged or because none can be
+identified from the record. Absence of an identified failure mode is not an
+open question as to installed-base scope; the assessment under this section
+requires a positive indication that a defect extends beyond the individual
+device.
 
 ---
 
