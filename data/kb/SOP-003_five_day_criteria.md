@@ -4,16 +4,17 @@
 |---|---|
 | **Document** | SOP-003 |
 | **Owner** | Post-Market Surveillance |
-| **Revision** | 1 |
+| **Revision** | 2 |
 | **Effective** | 2026-01-15 |
 | **Review cycle** | Annual |
 | **Approved by** | Complaint Review Board |
-| **Supersedes** | None (initial issue) |
+| **Supersedes** | Rev 1 (2026-01-15) |
 
 ### Revision history
 
 | Rev | Date | Change | Approved |
 |---|---|---|---|
+| 2 | 2026-01-15 | §3.1 added: a single complaint reporting an already-documented failure mode does not by itself indicate remedial action is required, closing a gap that left criterion F UNRESOLVED for every isolated report. | CRB |
 | 1 | 2026-01-15 | Initial issue, concurrent with SOP-001 Rev 4 and the introduction of criterion F. | CRB |
 
 ### Related documents
@@ -100,6 +101,17 @@ or not any individual report involved a death or serious injury.
 well-characterised, already-mitigated cause does not establish condition (a).
 A malfunction causing no injury may establish it, where the pattern indicates
 a systemic defect. See SOP-001 §7 and SOP-002 §2.10.
+
+### 3.1 Single-complaint default
+
+A single complaint reporting a failure mode already documented in the
+applicable device profile does not by itself indicate that remedial action
+is required. Criterion F is EXCLUDED in such cases.
+
+Criterion F is UNRESOLVED where the complaint indicates, or the record
+leaves open, that the failure extends beyond the individual device — for
+example a defect attributed to a firmware or software version, a
+manufacturing lot, or a pattern of similar reports.
 
 ---
 
