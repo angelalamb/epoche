@@ -49,15 +49,16 @@ LOG_FORMAT = "%(asctime)s | %(levelname)-8s | %(name)s | %(message)s"
 
 
 class Settings(BaseSettings):
-    """Environment-sourced configuration. Loaded once at the CLI entry point."""
+    """The one setting not read implicitly by an SDK from the environment.
+
+    Anthropic and LangSmith read their own env vars directly once `load_dotenv()`
+    has run; this exists only because openfda.py needs to opt into the key
+    explicitly (the request is unauthenticated without it).
+    """
 
     model_config = SettingsConfigDict(env_file=".env", extra="ignore")
 
-    anthropic_api_key: str | None = None
     openfda_api_key: str | None = None
-    langsmith_api_key: str | None = None
-    langsmith_tracing: bool = False
-    langsmith_project: str = "epoche"
 
 
 def configure_logging(level: int = logging.INFO) -> None:
