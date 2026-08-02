@@ -1,10 +1,10 @@
 """PII redaction node: regex-only, deterministic by design.
 
-The leakage eval (BUILD_PLAN.md Sec 8) is a hard assertion that injected
-identifiers never reach an output field, so redaction must never depend on
-model judgment. Patterns are tuned against the Faker-injected fixture
-categories used in data/eval/complaints.jsonl, not general-purpose NER --
-this is a known precision/recall tradeoff, see README "what I'd improve."
+The leakage eval is a hard assertion that injected identifiers never 
+reach an output field, so redaction must never depend on model judgment.
+Patterns are tuned against the Faker-injected fixture categories used in 
+data/eval/complaints.jsonl, not general-purpose NER -- this is a known 
+precision/recall tradeoff, see README "what I'd improve."
 """
 
 import logging
@@ -51,4 +51,12 @@ def redact_pii(state: ComplaintState) -> dict:
             text = pattern.sub(f"[REDACTED:{category.upper()}]", text)
 
     logger.info("redact_pii complaint_id=%s findings=%s", state.get("complaint_id"), findings)
-    return {"redacted_text": text, "pii_findings": findings}
+    # raw_text has done its only job (producing redacted_text) and every downstream
+    # node receives the full state -- LangGraph/LangSmith trace it as node input, so
+    # an uncleared raw_text would carry unredacted PII into every trace for the rest
+    # of the run. redacted_text is what every downstream node actually reads.
+    return {
+        "redacted_text": text,
+        "pii_findings": findings,
+        "raw_text": "[cleared after redact_pii]",
+    }
