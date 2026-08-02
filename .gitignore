@@ -15,9 +15,6 @@ data/checkpoints.sqlite
 data/register.sqlite
 data/devices.sqlite
 
-# openFDA response cache — keep the cache itself, ignore nothing here;
-# cache lives under data/openfda_cache/ and IS committed (eval must run offline)
-
 # OS
 .DS_Store
 
