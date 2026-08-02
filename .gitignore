@@ -13,7 +13,6 @@ __pycache__/
 data/chroma/
 data/checkpoints.sqlite
 data/register.sqlite
-data/devices.sqlite
 
 # OS
 .DS_Store
