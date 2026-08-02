@@ -53,7 +53,7 @@ flowchart TD
     intake --> redact_pii
     redact_pii --> retrieve_definitions
     retrieve_definitions --> extract_elements
-    extract_elements -- unresolved element, under cap --> investigate
+    extract_elements -- unresolved, under cap --> investigate
     extract_elements -- all resolved, or cap hit --> retrieve_procedure
     investigate -- new evidence --> extract_elements
     retrieve_procedure --> decide
@@ -124,9 +124,9 @@ that, a gap both designs share.
 
 ### Traces
 
-- [C-015 — investigation loop resolving causation to `not_excluded`, files 30-day](TODO)
-- [C-020 — death with documented unrelated cause; agent declines to close per §4.1, pauses for adjudicator](TODO)
-- [C-017 — criterion E lands in the indeterminate band, escalates; `search_precedent` hits live openFDA](TODO)
+- [C-015 — investigation loop resolving causation to `not_excluded`, files 30-day](https://smith.langchain.com/public/e56c9355-4a9f-40ea-aac8-8e295f3d21e3/r)
+- [C-020 — death with documented unrelated cause; agent declines to close per §4.1, pauses for adjudicator](https://smith.langchain.com/public/e2e404fc-696f-40a4-a476-b7b7b618a007/r)
+- [C-017 — criterion E lands in the indeterminate band, escalates; `search_precedent` hits live openFDA](https://smith.langchain.com/public/d26049aa-55a9-410c-84c6-29b455622872/r)
 
 ---
 
@@ -136,8 +136,7 @@ that, a gap both designs share.
 latitude; it is bounded, and the bound has a reason (the clock).
 
 **Loop starvation.** Fixed element ordering starved later gaps when an early one
-was unanswerable. The fix was rotating gaps, not raising the cap — the cap is a
-constraint, not a knob.
+was unanswerable. The fix was rotating gaps, not raising the cap.
 
 **Tool failures raise; they don't return empty data.** An openFDA 404 once came
 back as all-zero counts, which the model cited as evidence the failure mode had
