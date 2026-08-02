@@ -5,6 +5,7 @@ import uuid
 from pathlib import Path
 
 import typer
+from dotenv import load_dotenv
 from langgraph.checkpoint.sqlite import SqliteSaver
 from langgraph.types import Command
 from rich.console import Console
@@ -49,6 +50,7 @@ def triage(
     complaint_id: str = typer.Option(None, help="Complaint id; generated if omitted."),
 ) -> None:
     """Run one complaint through the triage graph, prompting for adjudication on escalate."""
+    load_dotenv()
     configure_logging()
     ensure_data_dirs()
 
