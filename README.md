@@ -25,7 +25,7 @@ uv run python -m epoche.kb.ingest      # build the KB index (once, and after any
 
 echo "Patient reports the KM-100 pump alarmed and stopped delivering \
 insulin overnight; found unresponsive, taken to hospital." > /tmp/complaint.txt
-uv run epoche triage /tmp/complaint.txt
+uv run epoche /tmp/complaint.txt
 ```
 
 `.env` at the repo root:
