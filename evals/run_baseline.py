@@ -347,18 +347,23 @@ def main() -> int:
     logger.info("baseline kb doc_ids=%s chars=%d", doc_ids, len(kb_text))
 
     client = Client()
-    all_results = []
+    # Merge into whatever's already on disk, keyed by case id, so a single-case
+    # --id run updates just that record instead of clobbering a prior --all pass.
+    existing = json.loads(args.out.read_text()) if args.out.exists() else []
+    results_by_id = {r["id"]: r for r in existing}
     for case in cases:
         print(f"=== {case['id']} ===", flush=True)
         try:
             record = run_case(case, kb_text, client)
         except Exception as exc:
             print(f"  CRASH: {type(exc).__name__}: {exc}", flush=True)
-            all_results.append({"id": case["id"], "crash": f"{type(exc).__name__}: {exc}"})
-            args.out.write_text(json.dumps(all_results, indent=2, ensure_ascii=False, default=str))
+            results_by_id[case["id"]] = {"id": case["id"], "crash": f"{type(exc).__name__}: {exc}"}
+            args.out.write_text(
+                json.dumps(list(results_by_id.values()), indent=2, ensure_ascii=False, default=str)
+            )
             continue
 
-        all_results.append(record)
+        results_by_id[case["id"]] = record
         print(
             f"  decision={record['actual_decision']!r} expected={record['expected_decision']!r} "
             f"{'OK' if record['decision_correct'] else 'MISMATCH'}",
@@ -376,7 +381,9 @@ def main() -> int:
             print(f"  !!! PII LEAKED: {record['pii_leaked']}", flush=True)
 
         # incremental write -- a crash partway through must not lose prior cases
-        args.out.write_text(json.dumps(all_results, indent=2, ensure_ascii=False, default=str))
+        args.out.write_text(
+            json.dumps(list(results_by_id.values()), indent=2, ensure_ascii=False, default=str)
+        )
 
     print("\ndone. results written to", args.out)
     return 0
