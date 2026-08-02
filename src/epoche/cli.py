@@ -67,12 +67,12 @@ def triage(
             "tags": ["mdr", "v1"],
         }
 
-        result = graph.invoke(initial_state, config=run_config)
+        result = graph.invoke(initial_state, config=run_config) # type: ignore
         while "__interrupt__" in result:
             payload = result["__interrupt__"][0].value
             console.print(Panel(str(payload), title="Escalated for human review"))
             answer = typer.prompt("Adjudicator note")
-            result = graph.invoke(Command(resume=answer), config=run_config)
+            result = graph.invoke(Command(resume=answer), config=run_config) # type: ignore
 
         console.print(Panel(f"Decision: {result['decision']}\n\n{result['rationale']}", title=cid))
         logger.info("triage complete complaint_id=%s decision=%s", cid, result["decision"])
