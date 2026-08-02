@@ -2,9 +2,8 @@
 
 A bounded ReAct step. Given the next unresolved element not yet attempted
 this run, the model picks one tool call to close the gap. Capped by
-MAX_INVESTIGATION_ITERATIONS in the check_sufficiency router (BUILD_PLAN.md
-Sec 5) -- this node just executes one iteration and logs it; it does not
-loop internally.
+MAX_INVESTIGATION_ITERATIONS in the check_sufficiency router  -- this
+node just executes one iteration and logs it; it does not loop internally.
 """
 
 import logging
@@ -47,8 +46,8 @@ def _next_gap(state: ComplaintState) -> ElementName | None:
     unresolved = [name for name, a in state["elements"].items() if a["status"] == "unresolved"]
     for name in unresolved:
         if name not in already_targeted:
-            return name
-    return unresolved[0] if unresolved else None
+            return name # type: ignore
+    return unresolved[0] if unresolved else None # type: ignore
 
 
 def investigate(state: ComplaintState) -> dict:

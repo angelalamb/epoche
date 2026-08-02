@@ -1,7 +1,6 @@
 """StateGraph assembly ONLY -- no node logic lives here.
 
-A reader should understand the whole flow from this one file. Deterministic
-where the process must be auditable (redaction, clock, record), agentic only
+Deterministic where the process must be auditable (redaction, clock, record), agentic 
 in investigate -- a bounded ReAct loop, capped at MAX_INVESTIGATION_ITERATIONS.
 """
 

@@ -75,7 +75,7 @@ def record_decision(entry: RegisterEntry, register_entry_date: str) -> str:
     """Write a decided complaint's outcome to the register. Terminal side effect.
 
     Not exposed as an LLM tool -- the record node calls this directly, since
-    recordkeeping must always execute the same way (BUILD_PLAN.md Sec 5).
+    recordkeeping must always execute the same way.
     """
     conn = sqlite3.connect(REGISTER_DB_PATH)
     try:

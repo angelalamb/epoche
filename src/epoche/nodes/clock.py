@@ -1,4 +1,4 @@
-"""determine_clock node: plain arithmetic, no LLM (BUILD_PLAN.md Sec 6).
+"""determine_clock node: plain arithmetic, no LLM.
 
 Due-date math is deliberately not a tool call -- it is deterministic and
 auditable by inspection.

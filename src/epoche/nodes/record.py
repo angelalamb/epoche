@@ -2,7 +2,7 @@
 
 No LLM. Always executes the same way regardless of which branch (reportable /
 not_reportable / escalate) produced the decision -- recordkeeping must not be
-non-deterministic (BUILD_PLAN.md Sec 5).
+non-deterministic.
 """
 
 import logging

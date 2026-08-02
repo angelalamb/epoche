@@ -2,7 +2,7 @@
 
 Reads the KB text the retrieve_definitions node already fetched (definition_docs)
 rather than retrieving for itself -- retrieval is a separate, visible graph node
-so the diagram matches the code (BUILD_PLAN.md Sec 5).
+so the diagram matches the code.
 
 The system prompt names criteria A-F as identifiers only and does not restate
 what any of them mean -- that content lives in SOP-001/SOP-002 and is supplied
@@ -84,7 +84,7 @@ def _format_investigation_step(step: dict) -> str:
 
 
 def _build_user_prompt(state: ComplaintState, procedure_text: str) -> str:
-    log_lines = "\n".join(_format_investigation_step(step) for step in state["investigation_log"])
+    log_lines = "\n".join(_format_investigation_step(step) for step in state["investigation_log"]) # type: ignore
     profile = state.get("device_profile")
     return (
         f"Retrieved procedure:\n{procedure_text}\n\n"

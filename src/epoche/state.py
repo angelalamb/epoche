@@ -1,7 +1,6 @@
 """Graph state schema for the MDR reportability triage agent.
 
-Types only, no logic. See BUILD_PLAN.md Sec 4 for the design rationale:
-``investigation_log`` is the only reduced field; nothing else accumulates.
+Types only, no logic.
 """
 
 import operator

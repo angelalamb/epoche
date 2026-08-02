@@ -24,7 +24,7 @@ BASE_URL = "https://api.fda.gov/device"
 TIMEOUT_SECONDS = 15.0
 VALID_ENDPOINTS = ("event", "classification", "recall", "enforcement")
 
-# The anonymous openFDA tier is documented as flaky under load (BUILD_PLAN.md Sec 2)
+# The anonymous openFDA tier is documented as flaky under load
 # and has been observed to return a transient 404 for queries with real matches.
 # Retried requests are never cached until one succeeds.
 MAX_RETRIES = 3
@@ -77,8 +77,8 @@ def fetch(
     """Fetch an openFDA response, transparently cached on disk by query string.
 
     Aggregation queries (count=...) MUST use the ``.exact`` suffix on the field
-    name -- openFDA returns SERVER_ERROR/illegal_argument_exception otherwise
-    (BUILD_PLAN.md Sec 2). ``endpoint`` is one of VALID_ENDPOINTS.
+    name -- openFDA returns SERVER_ERROR/illegal_argument_exception otherwise. 
+    ``endpoint`` is one of VALID_ENDPOINTS.
     """
     if endpoint not in VALID_ENDPOINTS:
         raise ValueError(f"unknown endpoint {endpoint!r}, expected one of {VALID_ENDPOINTS}")
@@ -144,7 +144,7 @@ def search_precedent(model_number: str, failure_mode: str) -> PrecedentCounts:
     this be likely to cause serious injury if it recurred" judgment in real
     historical event counts rather than model intuition. Caveat: these counts
     are themselves conditioned on prior reportability decisions under Sec 803.50,
-    so treat as evidence, not proof (see BUILD_PLAN.md Sec 6 circularity note).
+    so treat as evidence, not proof.
 
     Takes ``model_number``, not a product code -- the code is resolved from the
     device record so it can never be a KB document id or other wrong value

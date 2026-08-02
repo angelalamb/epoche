@@ -3,7 +3,7 @@
 Model string, filing-clock constants, and KB/data paths live here so nothing
 downstream hardcodes them. Risk-acceptability thresholds are deliberately NOT
 here -- they live in SOP-001 (data/kb/) and are read by the retriever, not
-imported as Python constants. See BUILD_PLAN.md Sec 13 on why that split matters.
+imported as Python constants.
 """
 
 import logging
@@ -15,16 +15,15 @@ logger = logging.getLogger(__name__)
 
 # Anthropic model id for all LLM nodes. Verify at docs.claude.com before changing --
 # LangGraph/langchain-anthropic model strings are not forward- or backward-compatible
-# across releases (BUILD_PLAN.md Sec 11, guardrail 3).
+# across releases.
 MODEL_NAME = "claude-sonnet-5"
 
-# Kettleborough Medical fictional device line (BUILD_PLAN.md Sec 3). Do not add or
-# change names here without web-searching for collisions first (guardrail 11).
+# Kettleborough Medical fictional device line.
 COMPANY_NAME = "Kettleborough Medical"
 MODEL_NUMBERS = ("KM-100", "KM-50", "KM-200")
 
 # The real openFDA product code the DEV-xxx profiles and search_precedent are
-# grounded in. Confirmed live 2026-07-21 (BUILD_PLAN.md Sec 2).
+# grounded in. Confirmed live 2026-07-21.
 OPENFDA_PRODUCT_CODE = "QFG"
 
 # The investigate loop is a bounded ReAct loop, not an open-ended agent -- capped
