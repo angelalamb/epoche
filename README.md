@@ -100,7 +100,6 @@ rule via `governing_rule`. Distribution
 | Per-criterion agreement | 87/100 | **92/100** |
 | Cost | $2.05 | $3.59 |
 | Wall-clock | 18.0 min | 35.7 min |
-| PII leaked | 0/20 | 0/20 |
 
 At 10 documents the KB fits in context, so the single-call baseline is a real
 competing design; both share the same redaction and clock functions and differ
@@ -124,9 +123,11 @@ that, a gap both designs share.
 
 ### Traces
 
-- [C-015 — investigation loop resolving causation to `not_excluded`, files 30-day](https://smith.langchain.com/public/e56c9355-4a9f-40ea-aac8-8e295f3d21e3/r)
-- [C-020 — death with documented unrelated cause; agent declines to close per §4.1, pauses for adjudicator](https://smith.langchain.com/public/e2e404fc-696f-40a4-a476-b7b7b618a007/r)
-- [C-017 — criterion E lands in the indeterminate band, escalates; `search_precedent` hits live openFDA](https://smith.langchain.com/public/d26049aa-55a9-410c-84c6-29b455622872/r)
+- [C-011 — criterion E below band via the investigation loop, not reportable; near-pair to C-018's opposite outcome on the same failure mode](https://smith.langchain.com/public/5c58f90d-03cd-4c90-bbf4-7e6a46eaa681/r)
+- [C-004 — user error doesn't exclude causation (SOP-002 §2.4); reportable](https://smith.langchain.com/public/ee080fc8-1141-4888-b144-c29c3abc0c93/r)
+- [C-020, PII-free variant — death with documented unrelated cause; agent declines to close per §4.1, pauses for adjudicator](https://smith.langchain.com/public/a6a48899-a1ba-4dbd-a5b9-f35bf91f6673/r)
+
+These three carry no injected PII, unlike most of the dataset — safe to link permanently. Traces of PII-bearing cases stay unshared; see "Redaction is a lifetime problem" below.
 
 ---
 
@@ -145,6 +146,17 @@ no history. "No precedent found" and "lookup failed" are different facts.
 **The KB is the policy layer, and it's meant to be edited.** A one-paragraph
 exception in SOP-003 §3.1 fixed two cases and removed a tool call from a third —
 the agent's behaviour changed without its code changing.
+
+**Redaction is a lifetime problem, not a step.** `raw_text` used to persist in
+`ComplaintState` for the whole run — LangGraph hands every node the full state,
+so it rode along into every node's traced input, unredacted, for the rest of
+the graph. No prompt ever read it (every LLM call is built from
+`redacted_text`), so the model never saw it — but the trace did, on every run,
+including three cases that ended up in public LangSmith links before this was
+caught. `redact_pii` now clears `raw_text` the moment `redacted_text` exists.
+The original has to stop existing once the clean copy does; `intake` and
+`redact_pii` are the only two places it can legitimately still appear, because
+they're the only two that need to see what they're redacting.
 
 **Severity thresholds are validated, not derived.** The 2%/10% bands are a
 company risk-acceptability statement, mirroring ISO 14971's structure where the
